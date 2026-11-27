@@ -1,0 +1,13 @@
+config,model,mode,case,rep,product_pass,id_recall,primary_pass,id_set_ok,rot_ok,shift_ok,extra_ids,confidence,latency_s,rep_ids,gt_ids,error
+fx_kimik26,moonshotai/kimi-k2.6,two_split,136_step2,0,0,0,0,0,0,0,[],,104.57,[],[0],
+fx_kimik26,moonshotai/kimi-k2.6,two_split,136_step2,1,0,0,0,0,0,0,[],,115.45,[],[0],
+fx_kimik26,moonshotai/kimi-k2.6,two_split,659_step3,0,0,0,0,0,0,0,[1],6,374.35,[1],[0],
+fx_kimik26,moonshotai/kimi-k2.6,two_split,659_step3,1,0,0,0,0,0,0,[],,45.29,[],[0],
+fx_kimik26,moonshotai/kimi-k2.6,two_split,720_step4,0,0,0,0,0,0,0,[],,126.71,[],[1],
+fx_kimik26,moonshotai/kimi-k2.6,two_split,720_step4,1,0,0,0,0,0,0,[],,29.54,[],[1],
+fx_kimik26,moonshotai/kimi-k2.6,two_split,758_step5,0,0,0,0,0,0,0,[],,30.55,[],"[0, 1]",
+fx_kimik26,moonshotai/kimi-k2.6,two_split,758_step5,1,0,0,0,0,0,0,[],,97.09,[],"[0, 1]",
+fx_kimik26,moonshotai/kimi-k2.6,two_split,811_step6,0,0,0,0,0,0,1,[],,218.81,[],"[0, 1]",
+fx_kimik26,moonshotai/kimi-k2.6,two_split,811_step6,1,0,0,0,0,0,1,[],,118.54,[],"[0, 1]",
+fx_kimik26,moonshotai/kimi-k2.6,two_split,888_step16,0,0,0,0,0,0,0,[],8,581.26,[],"[0, 1]",
+fx_kimik26,moonshotai/kimi-k2.6,two_split,888_step16,1,0,0,0,0,0,0,[],,96.88,[],"[0, 1]",

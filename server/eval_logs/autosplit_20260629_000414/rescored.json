@@ -1,0 +1,188 @@
+{
+  "agg": {
+    "split": {
+      "n": 6,
+      "strict": 0,
+      "product": 0,
+      "id_recall": 2
+    },
+    "single": {
+      "n": 6,
+      "strict": 0,
+      "product": 0,
+      "id_recall": 0
+    }
+  },
+  "rows": [
+    {
+      "config": "split",
+      "case": "136_step2",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": true,
+      "extra_ids": [],
+      "rep_ids": [
+        0
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "split",
+      "case": "136_step2",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": true,
+      "extra_ids": [],
+      "rep_ids": [
+        0
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "split",
+      "case": "659_step3",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "split",
+      "case": "659_step3",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [
+        1
+      ],
+      "rep_ids": [
+        1
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "split",
+      "case": "720_step4",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        1
+      ]
+    },
+    {
+      "config": "split",
+      "case": "720_step4",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        1
+      ]
+    },
+    {
+      "config": "single",
+      "case": "758_step5",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "single",
+      "case": "758_step5",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "single",
+      "case": "811_step6",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "single",
+      "case": "811_step6",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "single",
+      "case": "888_step16",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "single",
+      "case": "888_step16",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    }
+  ]
+}

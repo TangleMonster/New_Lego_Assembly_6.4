@@ -1,0 +1,264 @@
+{
+  "summary": {
+    "model": "bytedance-seed/seed-2.0-lite",
+    "n": 10,
+    "judge_avg": 4.3,
+    "style_pass": 1.0,
+    "lang_match": 1.0,
+    "halluc_rate": 0.1,
+    "avg_latency": 6.35,
+    "errors": 0
+  },
+  "rows": [
+    {
+      "model": "bytedance-seed/seed-2.0-lite",
+      "step": 2,
+      "lang": "en",
+      "with_image": true,
+      "question": "What piece do I need for this step?",
+      "rep": 0,
+      "reply": "For this step, you need two orange 1x4 LEGO plates. You’ve already placed the first one on the front protruding row, so you just need the second orange 1x4 plate to add to the back row, which will leave the central well exposed just like the instructions say.",
+      "error": "",
+      "latency_s": 6.81,
+      "instructions": "Step 2.\nParts: Orange plate 1x4 x2.\nInstruction: Both horizontal: one centered on the front protruding 4-stud row, the other front-back symmetric on the back row; the central well stays exposed.",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 3,
+        "hallucination": true,
+        "comment": "The piece identification (two orange 1x4 plates) is correct, but the reply hallucinated that the user has already placed the first one, which cannot be confirmed from the instruction text alone."
+      }
+    },
+    {
+      "model": "bytedance-seed/seed-2.0-lite",
+      "step": 3,
+      "lang": "en",
+      "with_image": true,
+      "question": "Where exactly does the steering wheel go?",
+      "rep": 0,
+      "reply": "The light gray steering wheel mounts vertically, centered on the 4th column from the left of your base, with its round disc facing right.",
+      "error": "",
+      "latency_s": 4.36,
+      "instructions": "Step 3.\nParts: Lime smooth slope 1x2x2/3 x1; Light Gray steering wheel on 1x2 plate x1.\nInstruction: Steering wheel: vertical, centered, on the 4th column from the left, disc facing right. Lime smooth slope (seatback): vertical, centered, on the 4th column from the right, slope facing left. 2 empty columns between them. Locks head=left, tail=right.",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 5,
+        "hallucination": false,
+        "comment": "The reply accurately and specifically describes the steering wheel's position (4th column from left), orientation (vertical, centered), and facing direction (disc facing right), matching the instruction text exactly."
+      }
+    },
+    {
+      "model": "bytedance-seed/seed-2.0-lite",
+      "step": 5,
+      "lang": "en",
+      "with_image": true,
+      "question": "Does the orientation of these bricks matter?",
+      "rep": 0,
+      "reply": "Yep, orientation does matter here! The first trans-red 1x2 tile needs to lay flat horizontally over those back studs, while the second aligns front-to-back so the two end up as the mirrored, symmetric tail lights Step 5 calls for.",
+      "error": "",
+      "latency_s": 6.04,
+      "instructions": "Step 5.\nParts: Trans-Red flat tile 1x2 x2.\nInstruction: One horizontal on the 2 high studs behind the Step-4 pieces; another front-back symmetric at the front. Two tail lights, mirrored front-back.",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 4,
+        "hallucination": false,
+        "comment": "The reply correctly conveys that orientation matters and accurately describes horizontal placement for the back tile and front-back symmetry, consistent with the instruction text."
+      }
+    },
+    {
+      "model": "bytedance-seed/seed-2.0-lite",
+      "step": 16,
+      "lang": "en",
+      "with_image": true,
+      "question": "I can't find the piece for this step, what does it look like?",
+      "rep": 0,
+      "reply": "The piece you need is the exact same black 1x4 rounded plate you used back in Step 7. It's a thin, flat black piece that's 4 studs long, with smooth rounded ends along its longer edge.",
+      "error": "",
+      "latency_s": 5.77,
+      "instructions": "Step 16.\nParts: Black rounded plate 1x4 x1 (same part as Step 7).\nInstruction: Vertical, on top of the two Step-15 Lime slopes plus the hood rightmost column. (Same part as Step 7.)",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 5,
+        "hallucination": false,
+        "comment": "The reply correctly identifies the piece as the same black 1x4 rounded plate from Step 7 and accurately describes its appearance, fully grounded in the instruction text."
+      }
+    },
+    {
+      "model": "bytedance-seed/seed-2.0-lite",
+      "step": 6,
+      "lang": "en",
+      "with_image": false,
+      "question": "What does this step add to the car?",
+      "rep": 0,
+      "reply": "This step adds two lime green 2x1 45-degree slopes to your car's rear section. You'll place them symmetrically to the left of your tail lights on a lower layer, both angled to face left, to create a smooth sloped edge on that side of the build. Those are the only two parts you add in this step.",
+      "error": "",
+      "latency_s": 10.7,
+      "instructions": "Step 6.\nParts: Lime slope 45deg 2x1 x2.\nInstruction: Two horizontal, to the left of the tail lights on a lower level, slopes facing left; one front, one back (front-back symmetric).",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 5,
+        "hallucination": false,
+        "comment": "The reply accurately describes all key details from the instruction: lime color, 2x1 45-degree slopes, quantity of two, placement to the left of tail lights on a lower level, facing left, and front-back symmetry."
+      }
+    },
+    {
+      "model": "bytedance-seed/seed-2.0-lite",
+      "step": 10,
+      "lang": "en",
+      "with_image": false,
+      "question": "I'm confused, can you explain this step more simply?",
+      "rep": 0,
+      "reply": "Grab both of your orange 1x2 jumper plates first. Stand the first one upright right on top of the two sloped pieces you added in step 9, then stand the second one upright to the right of the first, but on a lower layer and centered. If you switch your AR camera to the left rear view, that’ll make lining it up really easy.",
+      "error": "",
+      "latency_s": 4.93,
+      "instructions": "Step 10.\nParts: Orange jumper plate 1x2 (1 center stud) x2.\nInstruction: One vertical on top of the two Step-9 slopes; the other vertical, centered, to the right of the first on a lower level. (PDF camera to LeftRear; judge by the fixed frame.)",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 4,
+        "hallucination": false,
+        "comment": "The reply accurately restates the instruction in simpler terms and correctly mentions the left rear camera view, though 'stand upright' may slightly misrepresent 'vertical' orientation for a jumper plate."
+      }
+    },
+    {
+      "model": "bytedance-seed/seed-2.0-lite",
+      "step": 4,
+      "lang": "en",
+      "with_image": false,
+      "question": "How many steps are left?",
+      "rep": 0,
+      "reply": "I don’t have the full total number of build steps listed right now, but we work through them one by one for your AR LEGO build. Once you finish this current Step 4, I’ll walk you through exactly what comes next.",
+      "error": "",
+      "latency_s": 9.45,
+      "instructions": "Step 4.\nParts: Orange brick 2x2 x1; Lime inverted slope 45deg 2x2 x1.\nInstruction: Orange 2x2 brick to the right of the seatback. Lime inverted slope to the right of the orange brick, overhanging 1 row to the right with its slope hanging down to the right.",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 4,
+        "hallucination": false,
+        "comment": "The assistant honestly admits it doesn't know the total step count without fabricating a number, which is appropriate given the context only covers step 4."
+      }
+    },
+    {
+      "model": "bytedance-seed/seed-2.0-lite",
+      "step": 2,
+      "lang": "en",
+      "with_image": false,
+      "question": "What comes after this step?",
+      "rep": 0,
+      "reply": "I don’t have the specific details for the step after this one on hand right now, but I can help you double-check that you’ve completed Step 2 correctly if you’d like. Just let me know if you’re unsure about where to place those two orange 1x4 plates.",
+      "error": "",
+      "latency_s": 6.12,
+      "instructions": "Step 2.\nParts: Orange plate 1x4 x2.\nInstruction: Both horizontal: one centered on the front protruding 4-stud row, the other front-back symmetric on the back row; the central well stays exposed.",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 3,
+        "hallucination": false,
+        "comment": "The assistant honestly admits it doesn't have info about the next step and offers relevant help, which is appropriate given the context only covers Step 2."
+      }
+    },
+    {
+      "model": "bytedance-seed/seed-2.0-lite",
+      "step": 1,
+      "lang": "zh",
+      "with_image": false,
+      "question": "我们从哪里开始拼？",
+      "rep": 0,
+      "reply": "我们现在从第一步开始拼哦，先拿出那个6x10的黑色车载底座，把它的长轴横放，让四个轴连接器分别朝向前方和后方就可以啦。",
+      "error": "",
+      "latency_s": 5.1,
+      "instructions": "Step 1.\nParts: Black vehicle base 6x10 (4 connectors) x1.\nInstruction: Lay the 6x10 base with its long axis horizontal, the 4 axle connectors to the front and back; front and back each have a protruding 4-stud row. Head/tail are set at Step 3.",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 5,
+        "hallucination": false,
+        "comment": "The reply accurately describes taking the black 6x10 vehicle base, orienting it horizontally with the four axle connectors facing front and back, matching the instruction text exactly."
+      }
+    },
+    {
+      "model": "bytedance-seed/seed-2.0-lite",
+      "step": 3,
+      "lang": "zh",
+      "with_image": true,
+      "question": "方向盘应该装在哪个位置？",
+      "rep": 0,
+      "reply": "你要装的方向盘得垂直立着，居中安在从左数第4列，它的圆盘面朝右边就对啦。",
+      "error": "",
+      "latency_s": 4.18,
+      "instructions": "Step 3.\nParts: Lime smooth slope 1x2x2/3 x1; Light Gray steering wheel on 1x2 plate x1.\nInstruction: Steering wheel: vertical, centered, on the 4th column from the left, disc facing right. Lime smooth slope (seatback): vertical, centered, on the 4th column from the right, slope facing left. 2 empty columns between them. Locks head=left, tail=right.",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 5,
+        "hallucination": false,
+        "comment": "The reply correctly states the steering wheel should be placed vertically, centered, in the 4th column from the left, with the disc facing right, matching the instruction exactly."
+      }
+    }
+  ]
+}

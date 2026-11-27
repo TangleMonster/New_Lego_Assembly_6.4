@@ -1,0 +1,244 @@
+piece_name	fly_direction	sub-direction	subsub-direction
+30029_Black	top		
+3023_Red_1	top		
+3666_Dark Bluish Gray	top		
+3460_Black_1	top		
+3021_Yellow	top		
+3023_Red_2	top		
+3023_Red_3	top		
+1748_Yellow	top		
+36841_Black_1	top		
+36841_Black_2	top		
+3024_Yellow_1	bottom		
+3024_Yellow_2	bottom		
+41740_Yellow	top		
+99780_Yellow_1	bottom		
+99780_Yellow_2	bottom		
+85943_Black_1	top		
+99781_Red_1	top		
+99781_Red_2	top		
+3023_Red_4	right		
+3069_Dark Blue_1	right		
+3023_Red_5	left		
+3069_Dark Blue_2	left		
+32064_Yellow	back		
+3705_Black	left		
+65509_Black	bottom		
+17485_Red	top		
+6632_Black_1	right		
+6632_Black_2	right		
+6632_Black_3	left		
+89678_Red_2	right		
+89678_Red_1	left		
+54200_Black_1	left		
+54200_Black_2	right		
+65249_White_1	right	right	
+18986_Trans-Clear_1	left		
+4265c_Light Bluish Gray_1	left		
+93273_Black_1	bottom		
+65249_White_2	left	left	
+18986_Trans-Clear_2	right		
+4265c_Light Bluish Gray_2	right		
+93273_Black_2	bottom		
+34103_Black_1	top		
+34103_Black_2	top		
+79491_Black_1	top		
+79491_Black_2	top		
+48336_Black_1	top		
+3022_Red_1	top		
+44861_Black_1	top		
+44861_Black_2	top		
+87079_Dark Blue	top		
+3386_Black_1	top		
+3386_Black_2	top		
+48336_Black_2	top		
+77844_Dark Blue_1	right	right	
+3069_Dark Blue_3	right		
+29120_Dark Blue	right		
+35787_Dark Blue_1	right		
+77844_Dark Blue_2	left	left	
+3069_Dark Blue_4	left		
+29119_Dark Blue	left		
+35787_Dark Blue_2	left		
+43722_Black	bottom	bottom	
+3460_Black_2	top		
+25269_Black_1	top		
+43723_Black	bottom	bottom	
+3460_Black_3	top		
+25269_Black_2	top		
+3460_Black_4	bottom		
+2450_Black_1	bottom		
+2450_Black_2	bottom		
+3021_Black_1	bottom		
+3021_Black_2	bottom		
+3024_Black_1	top		
+3024_Black_2	top		
+5414_Black	top		
+5415_Black	top		
+65429_Black_1	top		
+65426_Black_1	top		
+33909_Black_1	top		
+33909_Black_2	top		
+35480_Black_1	top		
+35480_Black_2	top		
+33909_Black_3	top		
+33909_Black_4	top		
+79491_Black_3	top		
+79491_Black_4	top		
+3623_Dark Blue_1	top	top	
+24201_Black_1	bottom		
+3022_Dark Blue_1	top		
+3623_Dark Blue_2	top	top	
+24201_Black_2	bottom		
+3022_Dark Blue_2	top		
+35480_Black_3	top		
+35480_Black_4	top		
+48729b_Black_1	top		
+48729b_Black_2	top		
+3024_Dark Blue_1	top		
+3024_Dark Blue_2	top		
+20482_Black_1	top		
+20482_Black_2	top		
+6930_Dark Blue	top		
+6929_Dark Blue	top		
+3069_Dark Blue_5	top		
+3069_Dark Blue_6	top		
+23950_Dark Blue_1	top		
+23950_Dark Blue_2	top		
+4085d_Red_1	top	top	
+3505_Yellow	left		
+18744_Red	right		
+4085d_Red_2	top	top	
+3504_Yellow	right		
+30044_Yellow	top		
+47457_Yellow	top	top	
+99207_Yellow	top		
+87087_Yellow_1	top		
+87087_Yellow_2	top		
+85984_Yellow	top		
+3023_Red_6	front		
+3176_Yellow	front		
+66857_Yellow	front		
+36840_Yellow	back		
+4073_Yellow	back		
+3665_Dark Blue_1	right	right	
+11211_Dark Blue_1	right		
+3024_Dark Blue_3	right		
+5415_Dark Blue	right		
+3665_Dark Blue_2	left	left	
+11211_Dark Blue_2	left		
+3024_Dark Blue_4	left		
+5414_Dark Blue	left		
+3069_Dark Blue_7	top		
+3069_Dark Blue_8	top		
+5264_Black_1	top		
+5264_Black_2	top		
+3022_Red_2	top		
+35480_Yellow	top		
+15573_Black_1	top		
+36840_Black_1	top	top	
+53118pb02_Pearl Dark Gray	back		
+73825_Red_1	bottom		
+73825_Red_2	bottom		
+99780_Yellow_3	bottom		
+99780_Yellow_4	bottom		
+85943_Black_2	top		
+99781_Black_1	top		
+99781_Black_2	top		
+99563_Black_1	left		
+99563_Black_2	left		
+5404_Dark Blue_1	left		
+49668_Black_1	left		
+49668_Black_2	left		
+99563_Black_3	right		
+99563_Black_4	right		
+5404_Dark Blue_2	right		
+49668_Black_3	right		
+49668_Black_4	right		
+48183_Dark Blue	top		
+3069_Dark Blue_9	top		
+5520_Dark Blue	top		
+80179_Black_1	right		
+80179_Black_2	left		
+23443_Black_1	top	top	
+____flexiblesubmodel__rope__copy__10	front		
+23443_Black_2	back		
+48729b_Black_3	front		
+99563_Black_5	top		
+99207_Black_1	back	back	
+33909_Black_5	back		
+3023_Red_7	front		
+99780_Dark Bluish Gray	front		
+33909_Black_6	back		
+99207_Black_2	front		
+15573_Black_2	back		
+15573_Black_3	back		
+99563_Black_6	right		
+99563_Black_7	left		
+4865b_Black_1	top		left
+36840_Black_2	bottom		
+36840_Black_3	bottom		
+5092_Black_1	left		
+4865b_Black_2	top		right
+36840_Black_4	bottom		
+36840_Black_5	bottom		
+5091_Black_1	right		
+33909_Black_7	top		
+6806_Black	top		
+20482_Dark Bluish Gray	back		
+86996_Black	back		
+3070pb370_Black	back		
+93061_Black	top	top	
+64847_Black	top		
+3710_Black	top	front	
+32064_Black	top		
+3024_Dark Blue_5	top		
+3176_Black	top		
+77844_Black_1	bottom		
+77844_Black_2	bottom		
+24307_Black	top		
+24299_Black	top		
+1745_Black_1	top		
+15573_Black_4	top		
+1745_Black_2	top		
+1745_Black_3	top		
+15573_Black_5	top		
+54200_Yellow	top		
+6801_Yellow	top		
+11477_Black_1	top		
+11477_Black_2	top		
+65426_Black_2	bottom		
+65429_Black_2	bottom		
+5095_Black	top		
+5093_Black	top		
+99780_Black_1	bottom		bottom
+85861_Red_1	top		
+3070_Black_1	right		
+27263_Black_1	right		
+99780_Black_2	bottom		bottom
+85861_Red_2	top		
+3070_Black_2	left		
+27263_Black_2	left		
+5091_Black_2	top		
+5092_Black_2	top		
+6813_Black_1	left	left	
+3705_Red	left		
+6813_Black_2	right		
+3749_Tan_1	right		
+3749_Tan_2	left		
+3023_Black_1	right	right	
+29120_Black	right		
+3070_Black_3	right		
+3023_Black_2	left	left	
+29119_Black	left		
+3070_Black_4	left		
+105162pb03_Black_1	right	right	
+4740pb032_Black_1	right		
+105162pb03_Black_2	left	left	
+4740pb032_Black_2	left		
+85861_Red_3	right	right	
+4740pb032_Black_3	right		
+110100pb02_Black_1	right		
+85861_Red_4	left	left	
+4740pb032_Black_4	left		
+110100pb02_Black_2	left		

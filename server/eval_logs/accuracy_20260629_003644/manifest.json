@@ -1,0 +1,92 @@
+{
+  "timestamp": "20260629_003644",
+  "git_commit": "07c8c12",
+  "reps": 3,
+  "temperature": 0.0,
+  "groups": [
+    "promptfix"
+  ],
+  "cases": [
+    "136_step2",
+    "659_step3",
+    "720_step4",
+    "758_step5",
+    "811_step6",
+    "888_step16"
+  ],
+  "summaries": [
+    {
+      "config": "two_split_v2_old",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "two_split",
+      "note": "OLD 2-image prompt (control)",
+      "n_scored": 18,
+      "product_acc": 0.333,
+      "primary_acc": 0.167,
+      "id_recall": 0.5,
+      "id_acc": 0.333,
+      "rot_acc": 0.333,
+      "shift_acc": 0.389,
+      "avg_latency": 15.8,
+      "per_case_product": {
+        "136_step2": 1.0,
+        "659_step3": 0.0,
+        "720_step4": 1.0,
+        "758_step5": 0.0,
+        "811_step6": 0.0,
+        "888_step16": 0.0
+      },
+      "errors": []
+    },
+    {
+      "config": "two_split_v3_new",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "two_split",
+      "note": "NEW 2-image prompt (gizmo-honesty, symmetric-pair, shift-vs-rot gate, landmarks)",
+      "n_scored": 18,
+      "product_acc": 0.278,
+      "primary_acc": 0.222,
+      "id_recall": 0.444,
+      "id_acc": 0.333,
+      "rot_acc": 0.278,
+      "shift_acc": 0.5,
+      "avg_latency": 15.59,
+      "per_case_product": {
+        "136_step2": 0.33,
+        "659_step3": 0.0,
+        "720_step4": 1.0,
+        "758_step5": 0.0,
+        "811_step6": 0.0,
+        "888_step16": 0.33
+      },
+      "errors": []
+    },
+    {
+      "config": "composite_v_new",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "composite",
+      "note": "production single composite with the LIVE (fixed) production prompt",
+      "n_scored": 18,
+      "product_acc": 0.056,
+      "primary_acc": 0.0,
+      "id_recall": 0.056,
+      "id_acc": 0.0,
+      "rot_acc": 0.056,
+      "shift_acc": 0.0,
+      "avg_latency": 4.12,
+      "per_case_product": {
+        "136_step2": 0.33,
+        "659_step3": 0.0,
+        "720_step4": 0.0,
+        "758_step5": 0.0,
+        "811_step6": 0.0,
+        "888_step16": 0.0
+      },
+      "errors": [
+        "APIStatusError: Error code: 402 - {'error': {'message': 'Insufficient credits. Add more using https://openrouter.ai/settings/credits', 'code': 402}}",
+        "APIStatusError: Error code: 402 - {'error': {'message': 'Insufficient credits. Add more using https://openrouter.ai/settings/credits', 'code': 402}}",
+        "APIStatusError: Error code: 402 - {'error': {'message': 'Insufficient credits. Add more using https://openrouter.ai/settings/credits', 'code': 402}}"
+      ]
+    }
+  ]
+}

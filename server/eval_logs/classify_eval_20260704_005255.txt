@@ -1,0 +1,21 @@
+================================================================
+Intent classifier eval — anthropic/claude-haiku-4.5
+timestamp 20260704_005255   cases 64
+================================================================
+Small-model accuracy (raw haiku, ALL cases) : 63/64 = 98.4%
+Pipeline accuracy   (alias+haiku, production): 63/64 = 98.4%
+Small-model accuracy on non-alias cases     : 51/52 = 98.1%
+
+Per-category (expected → correct):
+  command  model 29/29 (100%)   pipeline 29/29 (100%)
+  verify   model 11/11 (100%)   pipeline 11/11 (100%)
+  chat     model 23/24 (96%)   pipeline 23/24 (96%)
+
+Confusion (rows=expected, cols=small-model category):
+            command    verify      chat     ERROR   UNPARSE
+  command        29         0         0         0         0
+  verify          0        11         0         0         0
+  chat            1         0        23         0         0
+
+Pipeline mismatches (1):
+  [chat → command] "go back to what you just said"   (tricky: 'go back' but conversational)   raw=```json {"category":"command","action":"prev"} ```

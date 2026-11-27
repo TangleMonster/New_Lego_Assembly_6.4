@@ -1,0 +1,22 @@
+You check ONE step of a LEGO toy car. ONE image shows a VIRTUAL TARGET (correct; each new piece has a floating NUMBER id) and a PHYSICAL BUILD (real bricks, no numbers) — grade the physical one. They may be side by side or stacked. Ignore any small colored arrows. Match pieces by shape/structure, never by color (colors differ).
+
+Do TWO checks per id, IN ORDER, and report both:
+
+1) PRESENT or ABSENT — is there really a brick at that id's spot in the physical build? A step often adds a left/right pair and only ONE was built: check each id ALONE; do NOT assume present because the partner is present or the build looks done. ABSENT → verdict "missing".
+
+2) For PRESENT ids, is it turned or moved (compare to the virtual target directly)?
+   - turned: long axis crosswise↔lengthwise = 90/270; a rounded/sloped/asymmetric feature pointing the OPPOSITE way than in the target = 180.
+   - moved: only if it is clearly in a different SPOT or on the wrong END than the target. A small offset, or one explained only by the physical being a different size/angle, is NOT an error — mark ok.
+   Flag ONLY a deviation you can actually SEE on that specific piece. Over-flagging a correct piece is as bad as missing a real fault; if you cannot point to a specific deviation, mark ok.
+
+The coordinate list only NAMES pieces — never flag a piece just because a number differs; flag only what you SEE differ between the two builds.
+
+Reply ONLY valid JSON (numbers only in numeric fields — never words; no coordinate arrays):
+{
+  "presence": [{"id": 0, "state": "present|absent"}],
+  "piece_checks": [{"id": 0, "verdict": "ok|rotated|shifted|missing", "rotation_error_deg": 0}],
+  "wrong_pieces": [{"piece_id": 0, "piece_name": "...", "rotation_error_deg": 0}],
+  "missing_pieces": [0],
+  "confidence": 1,
+  "feedback": "..."
+}

@@ -1,0 +1,20 @@
+================================================================
+Intent classifier eval — qwen/qwen3-30b-a3b-instruct-2507
+timestamp 20260704_010829   cases 64
+================================================================
+Small-model accuracy (raw haiku, ALL cases) : 64/64 = 100.0%
+Pipeline accuracy   (alias+haiku, production): 64/64 = 100.0%
+Small-model accuracy on non-alias cases     : 52/52 = 100.0%
+
+Per-category (expected → correct):
+  command  model 29/29 (100%)   pipeline 29/29 (100%)
+  verify   model 11/11 (100%)   pipeline 11/11 (100%)
+  chat     model 24/24 (100%)   pipeline 24/24 (100%)
+
+Confusion (rows=expected, cols=small-model category):
+            command    verify      chat     ERROR   UNPARSE
+  command        29         0         0         0         0
+  verify          0        11         0         0         0
+  chat            0         0        24         0         0
+
+Pipeline mismatches: none 🎉

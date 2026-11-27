@@ -1,0 +1,15 @@
+ASR benchmark — pass=latency  device=cuda compute=float16 beam=1
+seed=1234  GSC=0  FSC=250  (20260702_205949)
+
+NOTE: GSC = isolated words -> read kwHit%/wordAcc% (WER/CER inflate on 1-word
+      clips when a model adds filler). FSC = phrases -> read WER%/CER%.
+
+model                ds       n    WER%    CER%  kwHit%  wordAcc%    p50ms    p95ms     RTF  err
+------------------------------------------------------------------------------------------------
+base.en              fsc    250    4.17    1.78   86.00     84.80    143.5    178.4   0.058    0
+distil-medium.en     fsc    250    2.55    1.14   90.40     90.40    220.1    277.4   0.090    0
+distil-small.en      fsc    250    4.77    2.01   80.80     80.40    161.5    197.6   0.065    0
+medium.en            fsc    250    1.87    0.83   92.80     92.00    298.9    363.3   0.121    0
+small                fsc    250    1.87    1.00   93.60     92.80    193.9    228.4   0.078    0
+small.en             fsc    250    2.38    1.06   90.80     89.60    194.9    238.0   0.079    0
+tiny.en              fsc    250    5.28    2.25   83.20     82.40    126.9    175.6   0.054    0

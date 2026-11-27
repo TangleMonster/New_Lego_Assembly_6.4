@@ -1,0 +1,13 @@
+config,model,mode,case,rep,product_pass,id_recall,primary_pass,id_set_ok,rot_ok,shift_ok,extra_ids,confidence,latency_s,rep_ids,gt_ids,error
+ts_seed20lite,bytedance-seed/seed-2.0-lite,two_split,136_step2,0,1,1,0,0,1,1,[1],9,46.34,"[0, 1]",[0],
+ts_seed20lite,bytedance-seed/seed-2.0-lite,two_split,136_step2,1,1,1,0,0,1,0,[1],9,30.76,"[0, 1]",[0],
+ts_seed20lite,bytedance-seed/seed-2.0-lite,two_split,659_step3,0,0,0,0,0,0,0,[],8,33.26,[],[0],
+ts_seed20lite,bytedance-seed/seed-2.0-lite,two_split,659_step3,1,0,1,0,0,0,1,[1],9,31.62,"[0, 1]",[0],
+ts_seed20lite,bytedance-seed/seed-2.0-lite,two_split,720_step4,0,0,1,0,0,0,1,[0],9,32.82,"[0, 1]",[1],
+ts_seed20lite,bytedance-seed/seed-2.0-lite,two_split,720_step4,1,1,1,0,0,1,1,[0],9,28.27,"[0, 1]",[1],
+ts_seed20lite,bytedance-seed/seed-2.0-lite,two_split,758_step5,0,1,1,1,1,1,1,[],9,25.34,"[0, 1]","[0, 1]",
+ts_seed20lite,bytedance-seed/seed-2.0-lite,two_split,758_step5,1,1,1,1,1,1,1,[],9,25.89,"[0, 1]","[0, 1]",
+ts_seed20lite,bytedance-seed/seed-2.0-lite,two_split,811_step6,0,0,0,0,0,0,1,[],8,57.64,[],"[0, 1]",
+ts_seed20lite,bytedance-seed/seed-2.0-lite,two_split,811_step6,1,0,0,0,0,0,1,[],8,57.04,[],"[0, 1]",
+ts_seed20lite,bytedance-seed/seed-2.0-lite,two_split,888_step16,0,0,0,0,0,0,0,[],8,48.13,[1],"[0, 1]",
+ts_seed20lite,bytedance-seed/seed-2.0-lite,two_split,888_step16,1,0,1,1,1,0,1,[],8,36.99,"[0, 1]","[0, 1]",

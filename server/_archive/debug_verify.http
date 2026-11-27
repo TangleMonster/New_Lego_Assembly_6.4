@@ -1,0 +1,49 @@
+### Debug: placement error-detection on a FIXED screenshot (no headset/Unity).
+### PyCharm HTTP Client — click the green ▶ next to each request below.
+### Requires the server running the NEW code:  python -m uvicorn server:app --host 0.0.0.0 --port 8000
+### A real call hits the live VLM (~60s, costs tokens). Response: .result = verify output, .debug = prompt + raw reply.
+
+@host = http://localhost:8000
+
+### 1) Step 2, a kept capture in uploads/ (reuse one that actually exists on your disk)
+POST {{host}}/debug/verify-placement
+Content-Type: application/json
+
+{
+  "step": 2,
+  "image": "1780782952_metacam.jpg"
+}
+
+### 2) Default image — uses uploads/_last_crop.jpg (the last thing the VLM saw)
+POST {{host}}/debug/verify-placement
+Content-Type: application/json
+
+{
+  "step": 3
+}
+
+### 3) Send the full frame (skip cropping) — to rule out the crop hiding a model
+POST {{host}}/debug/verify-placement
+Content-Type: application/json
+
+{
+  "step": 2,
+  "image": "1780782952_metacam.jpg",
+  "crop_method": "off"
+}
+
+### 4) Prompt iteration — override the detection SYSTEM prompt verbatim, same fixed image
+POST {{host}}/debug/verify-placement
+Content-Type: application/json
+
+{
+  "step": 2,
+  "image": "1780782952_metacam.jpg",
+  "system_prompt": "You are a LEGO placement checker. Reply ONLY with JSON: {\"wrong_pieces\":[{\"piece_id\":0,\"piece_name\":\"x\",\"correct_coord\":[0,0,0],\"wrong_coord\":[0,0,0],\"rotation_error_deg\":0}],\"missing_pieces\":[],\"incorrect_placements\":[],\"required_actions\":[],\"confidence\":5,\"feedback\":\"...\"}"
+}
+
+### Inspect which steps have coordinates loaded
+GET {{host}}/coordinates
+
+### See exactly the crop bytes the VLM received on the last call
+GET {{host}}/last-crop

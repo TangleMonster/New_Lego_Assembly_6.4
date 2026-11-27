@@ -1,0 +1,533 @@
+{
+  "summary": {
+    "config": "ts_kimik26",
+    "model": "moonshotai/kimi-k2.6",
+    "mode": "two_split",
+    "note": "Moonshot vision → moonshot.cn",
+    "n_scored": 12,
+    "product_acc": 0.0,
+    "primary_acc": 0.0,
+    "id_recall": 0.0,
+    "id_acc": 0.0,
+    "rot_acc": 0.0,
+    "shift_acc": 0.167,
+    "avg_latency": 55.94,
+    "per_case_product": {
+      "136_step2": 0.0,
+      "659_step3": 0.0,
+      "720_step4": 0.0,
+      "758_step5": 0.0,
+      "811_step6": 0.0,
+      "888_step16": 0.0
+    },
+    "errors": []
+  },
+  "rows": [
+    {
+      "config": "ts_kimik26",
+      "model": "moonshotai/kimi-k2.6",
+      "mode": "two_split",
+      "case": "136_step2",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 27.72
+      },
+      "used": [
+        "_artifacts/splits/1781534136_virtual.jpg",
+        "_artifacts/splits/1781534136_physical.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "ts_kimik26",
+      "model": "moonshotai/kimi-k2.6",
+      "mode": "two_split",
+      "case": "136_step2",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 33.34
+      },
+      "used": [
+        "_artifacts/splits/1781534136_virtual.jpg",
+        "_artifacts/splits/1781534136_physical.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "ts_kimik26",
+      "model": "moonshotai/kimi-k2.6",
+      "mode": "two_split",
+      "case": "659_step3",
+      "rep": 0,
+      "score": {
+        "rep_ids": [
+          1
+        ],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [
+          1
+        ],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": 6,
+        "reported": [
+          {
+            "id": 1,
+            "rot": 90,
+            "wrong": [
+              -0.0002,
+              -20.0,
+              -79.8278
+            ]
+          }
+        ],
+        "latency_s": 398.18
+      },
+      "used": [
+        "_artifacts/splits/1781534659_virtual.jpg",
+        "_artifacts/splits/1781534659_physical.jpg"
+      ],
+      "error": "",
+      "raw": "```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"Steering wheel vertical, disc facing right (+x)\",\n      \"position\": \"Front/head, 4th column from left, centered\",\n      \"verdict\": \"missing\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"Target: long axis lengthwise (front-back); Physical: long axis crosswise (left-right)\",\n      \"position\": \"Target: tail section, 4th column from right; Physical: shifted forward toward head\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 90\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"85984_Lime_1\",\n      \"correct_coord\": [-0.0002, -50.0002, -79.8278],\n      \"wrong_coord\": [-0.0002, -20.0, -79.8278],\n      \"rotation_error_deg\": 90\n    }\n  ],\n  \"missing_pieces\": [\"3829c01_Light Gray\"],\n  \"incorrect_placements\": [\"id=1 rotated 90° (crosswise) and shifted forward ~1.5 studs\", \"id=0 steering wheel missing from front center\"],\n  \"required_actions\": [\"Add missing steering wheel (id=0) at front center, disc facing right\", \"Rotate lime slope (id=1) 90° so its long axis runs front-to-back\", \"Shift lime slope (id=1) back toward the tail section\"],\n  \"confidence\": 6,\n  \"feedback\": \"The steering wheel is missing. The lime seatback is turned sideways and sits too far forward. Recheck the instructions and reposition the seatback so it runs lengthwise.\"\n}\n```"
+    },
+    {
+      "config": "ts_kimik26",
+      "model": "moonshotai/kimi-k2.6",
+      "mode": "two_split",
+      "case": "659_step3",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 8.0
+      },
+      "used": [
+        "_artifacts/splits/1781534659_virtual.jpg",
+        "_artifacts/splits/1781534659_physical.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "ts_kimik26",
+      "model": "moonshotai/kimi-k2.6",
+      "mode": "two_split",
+      "case": "720_step4",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "1": false
+        },
+        "shift_detail": {
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 10.9
+      },
+      "used": [
+        "_artifacts/splits/1781534720_virtual.jpg",
+        "_artifacts/splits/1781534720_physical.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "ts_kimik26",
+      "model": "moonshotai/kimi-k2.6",
+      "mode": "two_split",
+      "case": "720_step4",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "1": false
+        },
+        "shift_detail": {
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 23.65
+      },
+      "used": [
+        "_artifacts/splits/1781534720_virtual.jpg",
+        "_artifacts/splits/1781534720_physical.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "ts_kimik26",
+      "model": "moonshotai/kimi-k2.6",
+      "mode": "two_split",
+      "case": "758_step5",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 8.94
+      },
+      "used": [
+        "_artifacts/splits/1781534758_virtual.jpg",
+        "_artifacts/splits/1781534758_physical.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "ts_kimik26",
+      "model": "moonshotai/kimi-k2.6",
+      "mode": "two_split",
+      "case": "758_step5",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 7.41
+      },
+      "used": [
+        "_artifacts/splits/1781534758_virtual.jpg",
+        "_artifacts/splits/1781534758_physical.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "ts_kimik26",
+      "model": "moonshotai/kimi-k2.6",
+      "mode": "two_split",
+      "case": "811_step6",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 31.31
+      },
+      "used": [
+        "_artifacts/splits/1781534811_virtual.jpg",
+        "_artifacts/splits/1781534811_physical.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "ts_kimik26",
+      "model": "moonshotai/kimi-k2.6",
+      "mode": "two_split",
+      "case": "811_step6",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 34.71
+      },
+      "used": [
+        "_artifacts/splits/1781534811_virtual.jpg",
+        "_artifacts/splits/1781534811_physical.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "ts_kimik26",
+      "model": "moonshotai/kimi-k2.6",
+      "mode": "two_split",
+      "case": "888_step16",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 7.94
+      },
+      "used": [
+        "_artifacts/splits/1781534888_virtual.jpg",
+        "_artifacts/splits/1781534888_physical.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "ts_kimik26",
+      "model": "moonshotai/kimi-k2.6",
+      "mode": "two_split",
+      "case": "888_step16",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 79.17
+      },
+      "used": [
+        "_artifacts/splits/1781534888_virtual.jpg",
+        "_artifacts/splits/1781534888_physical.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    }
+  ]
+}

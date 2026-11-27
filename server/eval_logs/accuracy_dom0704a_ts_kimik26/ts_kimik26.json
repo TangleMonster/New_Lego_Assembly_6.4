@@ -1,0 +1,567 @@
+{
+  "summary": {
+    "config": "ts_kimik26",
+    "model": "moonshotai/kimi-k2.6",
+    "mode": "two_split",
+    "note": "Moonshot vision → moonshot.cn",
+    "n_scored": 12,
+    "product_acc": 0.083,
+    "primary_acc": 0.167,
+    "id_recall": 0.167,
+    "id_acc": 0.167,
+    "rot_acc": 0.083,
+    "shift_acc": 0.25,
+    "avg_latency": 103.24,
+    "per_case_product": {
+      "136_step2": 0.5,
+      "659_step3": 0.0,
+      "720_step4": 0.0,
+      "758_step5": 0.0,
+      "811_step6": 0.0,
+      "888_step16": 0.0
+    },
+    "errors": []
+  },
+  "rows": [
+    {
+      "config": "ts_kimik26",
+      "model": "moonshotai/kimi-k2.6",
+      "mode": "two_split",
+      "case": "136_step2",
+      "rep": 0,
+      "score": {
+        "rep_ids": [
+          0
+        ],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": true,
+        "rot_ok": true,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": true
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": true,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": true
+        },
+        "product_pass": true,
+        "confidence": 7,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 90,
+            "wrong": [
+              -50.0,
+              -20.0,
+              -85.9834
+            ]
+          }
+        ],
+        "latency_s": 365.15
+      },
+      "used": [
+        "_artifacts/splits/1781534136_virtual.jpg",
+        "_artifacts/splits/1781534136_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"crosswise (vertical in frame); should be lengthwise/horizontal like target\",\n      \"position\": \"left side of chassis; should be on back row\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 90\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"lengthwise/horizontal in frame, matching target\",\n      \"position\": \"centered on front protruding row, matching target\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 0,\n      \"piece_name\": \"3710_Orange_2\",\n      \"correct_coord\": [50.0, -19.9999, -85.9834],\n      \"wrong_coord\": [-50.0, -20.0, -85.9834],\n      \"rotation_error_deg\": 90\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\n    \"Piece 0 (3710_Orange_2) is sitting on the left side of the chassis instead of the back row, and it is turned 90° crosswise rather than lengthwise.\"\n  ],\n  \"required_actions\": [\n    \"Remove the misplaced orange plate from the left side\",\n    \"Rotate it 90° so its long axis runs horizontal/lengthwise\",\n    \"Place it centered on the rear 4-stud row\"\n  ],\n  \"confidence\": 7,\n  \"feedback\": \"The front orange plate is perfect. The rear one has slipped to the left side and is turned sideways. Move it to the back row and line it up the same way as the front piece.\"\n}"
+    },
+    {
+      "config": "ts_kimik26",
+      "model": "moonshotai/kimi-k2.6",
+      "mode": "two_split",
+      "case": "136_step2",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 15.68
+      },
+      "used": [
+        "_artifacts/splits/1781534136_virtual.jpg",
+        "_artifacts/splits/1781534136_physical.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "ts_kimik26",
+      "model": "moonshotai/kimi-k2.6",
+      "mode": "two_split",
+      "case": "659_step3",
+      "rep": 0,
+      "score": {
+        "rep_ids": [
+          1
+        ],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [
+          1
+        ],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": 5,
+        "reported": [
+          {
+            "id": 1,
+            "rot": 0,
+            "wrong": [
+              -0.0002,
+              -30.0002,
+              -79.8278
+            ]
+          }
+        ],
+        "latency_s": 322.94
+      },
+      "used": [
+        "_artifacts/splits/1781534659_virtual.jpg",
+        "_artifacts/splits/1781534659_physical.jpg"
+      ],
+      "error": "",
+      "raw": "```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"steering wheel disc facing tail (right), mounted on 1x2 plate crosswise — consistent with target\",\n      \"position\": \"head end, upper area of chassis — appears aligned with 4th column from head\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"1x2 slope crosswise (width-wise), cannot visually confirm slope direction due to photo angle/blur\",\n      \"position\": \"centered laterally, but sits noticeably closer to the steering wheel than the required 2 empty stud columns; appears shifted forward by ~1 stud\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"85984_Lime_1\",\n      \"correct_coord\": [-0.0002, -50.0002, -79.8278],\n      \"wrong_coord\": [-0.0002, -30.0002, -79.8278],\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Lime seatback is shifted forward toward the steering wheel by roughly one stud (about 20 units), closing the required 2-column gap.\"],\n  \"required_actions\": [\"Move the lime 1x2 slope one stud rearward (toward the tail) to restore the two empty stud columns between it and the steering wheel.\"],\n  \"confidence\": 5,\n  \"feedback\": \"Almost there! The lime seatback just needs to slide one stud toward the rear so the spacing matches the instructions. Steering wheel looks good.\"\n}\n```"
+    },
+    {
+      "config": "ts_kimik26",
+      "model": "moonshotai/kimi-k2.6",
+      "mode": "two_split",
+      "case": "659_step3",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 32.49
+      },
+      "used": [
+        "_artifacts/splits/1781534659_virtual.jpg",
+        "_artifacts/splits/1781534659_physical.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "ts_kimik26",
+      "model": "moonshotai/kimi-k2.6",
+      "mode": "two_split",
+      "case": "720_step4",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "1": false
+        },
+        "shift_detail": {
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 10.06
+      },
+      "used": [
+        "_artifacts/splits/1781534720_virtual.jpg",
+        "_artifacts/splits/1781534720_physical.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "ts_kimik26",
+      "model": "moonshotai/kimi-k2.6",
+      "mode": "two_split",
+      "case": "720_step4",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "1": false
+        },
+        "shift_detail": {
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 10.65
+      },
+      "used": [
+        "_artifacts/splits/1781534720_virtual.jpg",
+        "_artifacts/splits/1781534720_physical.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "ts_kimik26",
+      "model": "moonshotai/kimi-k2.6",
+      "mode": "two_split",
+      "case": "758_step5",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 42.57
+      },
+      "used": [
+        "_artifacts/splits/1781534758_virtual.jpg",
+        "_artifacts/splits/1781534758_physical.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "ts_kimik26",
+      "model": "moonshotai/kimi-k2.6",
+      "mode": "two_split",
+      "case": "758_step5",
+      "rep": 1,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": true,
+        "rot_ok": false,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": true,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 7,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 90,
+            "wrong": [
+              -30,
+              50,
+              -99.9
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 90,
+            "wrong": [
+              30,
+              50,
+              -99.9
+            ]
+          }
+        ],
+        "latency_s": 296.72
+      },
+      "used": [
+        "_artifacts/splits/1781534758_virtual.jpg",
+        "_artifacts/splits/1781534758_physical.jpg"
+      ],
+      "error": "",
+      "raw": "```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"Target: long axis horizontal (widthwise); Build: long axis vertical (lengthwise)\",\n      \"position\": \"Target: rear-left; Build: front-left\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 90\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"Target: long axis horizontal (widthwise); Build: long axis vertical (lengthwise)\",\n      \"position\": \"Target: rear-right; Build: front-right\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 90\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 0,\n      \"piece_name\": \"3069a_Trans-Red_1\",\n      \"correct_coord\": [-30.0002, -100.0002, -99.9255],\n      \"wrong_coord\": [-30, 50, -99.9],\n      \"rotation_error_deg\": 90\n    },\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3069a_Trans-Red_2\",\n      \"correct_coord\": [30.0, -100.0001, -99.9255],\n      \"wrong_coord\": [30, 50, -99.9],\n      \"rotation_error_deg\": 90\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"0\", \"1\"],\n  \"required_actions\": [\n    \"Move the left trans-red 1x2 tile from the front to the rear-left corner and rotate it 90° so it runs horizontally.\",\n    \"Move the right trans-red 1x2 tile from the front to the rear-right corner and rotate it 90° so it runs horizontally.\"\n  ],\n  \"confidence\": 7,\n  \"feedback\": \"Both tail lights are sitting near the steering wheel at the front and are turned 90°. They belong at the rear corners, lying horizontally across the back.\"\n}\n```"
+    },
+    {
+      "config": "ts_kimik26",
+      "model": "moonshotai/kimi-k2.6",
+      "mode": "two_split",
+      "case": "811_step6",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 47.31
+      },
+      "used": [
+        "_artifacts/splits/1781534811_virtual.jpg",
+        "_artifacts/splits/1781534811_physical.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "ts_kimik26",
+      "model": "moonshotai/kimi-k2.6",
+      "mode": "two_split",
+      "case": "811_step6",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 43.16
+      },
+      "used": [
+        "_artifacts/splits/1781534811_virtual.jpg",
+        "_artifacts/splits/1781534811_physical.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "ts_kimik26",
+      "model": "moonshotai/kimi-k2.6",
+      "mode": "two_split",
+      "case": "888_step16",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 26.89
+      },
+      "used": [
+        "_artifacts/splits/1781534888_virtual.jpg",
+        "_artifacts/splits/1781534888_physical.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "ts_kimik26",
+      "model": "moonshotai/kimi-k2.6",
+      "mode": "two_split",
+      "case": "888_step16",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 25.24
+      },
+      "used": [
+        "_artifacts/splits/1781534888_virtual.jpg",
+        "_artifacts/splits/1781534888_physical.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    }
+  ]
+}

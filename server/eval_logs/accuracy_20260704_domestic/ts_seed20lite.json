@@ -1,0 +1,749 @@
+{
+  "summary": {
+    "config": "ts_seed20lite",
+    "model": "bytedance-seed/seed-2.0-lite",
+    "mode": "two_split",
+    "note": "ByteDance Doubao/Seed → Volcengine Ark",
+    "n_scored": 12,
+    "product_acc": 0.333,
+    "primary_acc": 0.333,
+    "id_recall": 0.833,
+    "id_acc": 0.417,
+    "rot_acc": 0.333,
+    "shift_acc": 0.833,
+    "avg_latency": 27.01,
+    "per_case_product": {
+      "136_step2": 1.0,
+      "659_step3": 0.0,
+      "720_step4": 0.0,
+      "758_step5": 1.0,
+      "811_step6": 0.0,
+      "888_step16": 0.0
+    },
+    "errors": []
+  },
+  "rows": [
+    {
+      "config": "ts_seed20lite",
+      "model": "bytedance-seed/seed-2.0-lite",
+      "mode": "two_split",
+      "case": "136_step2",
+      "rep": 0,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": true,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": true
+        },
+        "shift_detail": {
+          "0": true
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [
+          1
+        ],
+        "fault_class_detail": {
+          "0": true
+        },
+        "product_pass": true,
+        "confidence": 8,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 90,
+            "wrong": [
+              10.0,
+              -60.0,
+              -85.9834
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 90,
+            "wrong": [
+              -40.0,
+              -10.0,
+              -85.9834
+            ]
+          }
+        ],
+        "latency_s": 25.06
+      },
+      "used": [
+        "_artifacts/splits/1781534136_virtual.jpg",
+        "_artifacts/splits/1781534136_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"Virtual long axis aligned with black base length; physical long axis crosses the black base, rotated 90deg CCW\", \"position\": \"Virtual: right side of black base; physical: front cross position of the black base, shifted from correct location\", \"verdict\": \"shifted, rotated\", \"rotation_error_deg\": 90},\n    {\"id\": 1, \"orientation\": \"Virtual long axis aligned with black base length; physical long axis crosses the black base, rotated 90deg CCW\", \"position\": \"Virtual: left side of black base; physical: left side but offset, misaligned to correct position\", \"verdict\": \"shifted, rotated\", \"rotation_error_deg\": 90}\n  ],\n  \"wrong_pieces\": [\n    {\"piece_id\": 0, \"piece_name\": \"3710_Orange_1\", \"correct_coord\": [50.0000, -19.9999, -85.9834], \"wrong_coord\": [10.0, -60.0, -85.9834], \"rotation_error_deg\": 90},\n    {\"piece_id\": 1, \"piece_name\": \"3710_Orange_2\", \"correct_coord\": [-50.0005, -20.0000, -85.9834], \"wrong_coord\": [-40.0, -10.0, -85.9834], \"rotation_error_deg\": 90}\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Both orange 1x4 plates are rotated 90 degrees from their required orientation, with piece 0 shifted to the front cross position of the black base instead of its correct right side location.\"],\n  \"required_actions\": [\"Reorient both orange plates to align their long axis with the black base's main length, then place them symmetrically on the left and right sides of the central well to keep the middle section exposed.\"],\n  \"confidence\": 8,\n  \"feedback\": \"Your two orange 1x4 plates are rotated incorrectly, with one shifted. Reorient them to run along the black base's length, placed symmetrically on either side of the central well.\"\n}"
+    },
+    {
+      "config": "ts_seed20lite",
+      "model": "bytedance-seed/seed-2.0-lite",
+      "mode": "two_split",
+      "case": "136_step2",
+      "rep": 1,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": true,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": true
+        },
+        "shift_detail": {
+          "0": true
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [
+          1
+        ],
+        "fault_class_detail": {
+          "0": true
+        },
+        "product_pass": true,
+        "confidence": 9,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 90,
+            "wrong": [
+              -20,
+              -60,
+              -85.9834
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 90,
+            "wrong": [
+              -30,
+              -40,
+              -85.9834
+            ]
+          }
+        ],
+        "latency_s": 22.29
+      },
+      "used": [
+        "_artifacts/splits/1781534136_virtual.jpg",
+        "_artifacts/splits/1781534136_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"Virtual long axis runs front-back along base length; physical long axis runs left-right crosswise, rotated 90° CCW\", \"position\": \"Virtual position is right edge of black base; physical position is upper cross-row of the base, shifted inward\", \"verdict\": \"rotated and shifted\", \"rotation_error_deg\": 90},\n    {\"id\": 1, \"orientation\": \"Virtual long axis runs front-back along base length; physical long axis runs left-right crosswise, rotated 90° CCW\", \"position\": \"Virtual position is left edge of black base; physical position is lower cross-row of the base, shifted inward\", \"verdict\": \"rotated and shifted\", \"rotation_error_deg\": 90}\n  ],\n  \"wrong_pieces\": [\n    {\"piece_id\": 0, \"piece_name\": \"3710_Orange_1\", \"correct_coord\": [50.0000, -19.9999, -85.9834], \"wrong_coord\": [-20, -60, -85.9834], \"rotation_error_deg\": 90},\n    {\"piece_id\": 1, \"piece_name\": \"3710_Orange_2\", \"correct_coord\": [-50.0005, -20.0000, -85.9834], \"wrong_coord\": [-30, -40, -85.9834], \"rotation_error_deg\": 90}\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Both orange 1x4 plates are rotated 90 degrees and shifted inward, covering the required exposed central well\"],\n  \"required_actions\": [\"Reorient each orange plate to align its long axis with the black base's length, then place one on the left edge and one on the right edge of the base to leave the central well exposed\"],\n  \"confidence\": 9,\n  \"feedback\": \"Your two orange 1x4 plates are rotated 90° and shifted inwards, covering the central well. Move them to the left/right edges aligned with the base's length.\"\n}"
+    },
+    {
+      "config": "ts_seed20lite",
+      "model": "bytedance-seed/seed-2.0-lite",
+      "mode": "two_split",
+      "case": "659_step3",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": 9,
+        "reported": [],
+        "latency_s": 32.57
+      },
+      "used": [
+        "_artifacts/splits/1781534659_virtual.jpg",
+        "_artifacts/splits/1781534659_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"1x2 gray steering wheel plate aligned to car centerline, disc facing the car's rear as instructed\", \"position\": \"centered on the car's centerline, forward of the lime seatback, 2 empty columns between the two pieces\", \"verdict\": \"ok\", \"rotation_error_deg\": 0},\n    {\"id\": 1, \"orientation\": \"lime 1x2 slope aligned to car centerline, slope facing the car's front as instructed\", \"position\": \"centered on the car's centerline, rear of the steering wheel, matching required spacing\", \"verdict\": \"ok\", \"rotation_error_deg\": 0}\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 9,\n  \"feedback\": \"Perfect! Both pieces added in this step are correctly positioned and oriented, fully following the step's placement instructions.\"\n}"
+    },
+    {
+      "config": "ts_seed20lite",
+      "model": "bytedance-seed/seed-2.0-lite",
+      "mode": "two_split",
+      "case": "659_step3",
+      "rep": 1,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": true
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [
+          1
+        ],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": 9,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 180,
+            "wrong": [
+              -0.0002,
+              -50.0002,
+              -79.8278
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 180,
+            "wrong": [
+              -0.0002,
+              9.881,
+              -95.2524
+            ]
+          }
+        ],
+        "latency_s": 29.32
+      },
+      "used": [
+        "_artifacts/splits/1781534659_virtual.jpg",
+        "_artifacts/splits/1781534659_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"Virtual: disc faces right, horizontal axis; Physical: disc faces left, 180 degrees rotated\", \"position\": \"Virtual: upper center of car base; Physical: lower center, swapped to lime piece's correct location\", \"verdict\": \"shifted, rotated\", \"rotation_error_deg\": 180},\n    {\"id\": 1, \"orientation\": \"Virtual: slope faces left, horizontal axis; Physical: slope faces right, 180 degrees rotated\", \"position\": \"Virtual: lower center of car base; Physical: upper center, swapped to steering wheel's correct location\", \"verdict\": \"shifted, rotated\", \"rotation_error_deg\": 180}\n  ],\n  \"wrong_pieces\": [\n    {\"piece_id\": 0, \"piece_name\": \"3829c01_Light Gray\", \"correct_coord\": [-0.0002, 9.8810, -95.2524], \"wrong_coord\": [-0.0002, -50.0002, -79.8278], \"rotation_error_deg\": 180},\n    {\"piece_id\": 1, \"piece_name\": \"85984_Lime_1\", \"correct_coord\": [-0.0002, -50.0002, -79.8278], \"wrong_coord\": [-0.0002, 9.8810, -95.2524], \"rotation_error_deg\": 180}\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"The steering wheel and lime seatback are swapped along the car's length, both rotated 180 degrees from their target orientation\"],\n  \"required_actions\": [\"Swap the two pieces to their correct positions, rotate each 180 degrees to match the target's orientation requirements\"],\n  \"confidence\": 9,\n  \"feedback\": \"Your light gray steering wheel and lime seatback are swapped in position, and both are rotated 180 degrees. Move them to their correct spots and reorient to match the virtual target.\"\n}"
+    },
+    {
+      "config": "ts_seed20lite",
+      "model": "bytedance-seed/seed-2.0-lite",
+      "mode": "two_split",
+      "case": "720_step4",
+      "rep": 0,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": true,
+        "rot_detail": {
+          "1": false
+        },
+        "shift_detail": {
+          "1": true
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [
+          0
+        ],
+        "fault_class_detail": {
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 8,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 0,
+            "wrong": [
+              -0.0002,
+              40.0,
+              -93.9737
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 180,
+            "wrong": [
+              -0.0002,
+              120.0,
+              -93.9737
+            ]
+          }
+        ],
+        "latency_s": 28.19
+      },
+      "used": [
+        "_artifacts/splits/1781534720_virtual.jpg",
+        "_artifacts/splits/1781534720_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"2x2 square, no axis rotation error\", \"position\": \"Correct mid-under-seat position in virtual; placed at the rear end of the physical build's car, shifted along the car's long axis\", \"verdict\": \"shifted\", \"rotation_error_deg\": 0},\n    {\"id\": 1, \"orientation\": \"Virtual inverted slope facing right; physical brick placed inverted with studs up, rotated 180 degrees\", \"position\": \"Correct rear-mid position in virtual; placed at the front end of the physical car, shifted along the long axis\", \"verdict\": \"shifted and rotated\", \"rotation_error_deg\": 180}\n  ],\n  \"wrong_pieces\": [\n    {\"piece_id\": 0, \"piece_name\": \"3003_Orange\", \"correct_coord\": [-0.0002, -80.0000, -93.9737], \"wrong_coord\": [-0.0002, 40.0000, -93.9737], \"rotation_error_deg\": 0},\n    {\"piece_id\": 1, \"piece_name\": \"3660_Lime\", \"correct_coord\": [-0.0002, -119.9735, -93.9737], \"wrong_coord\": [-0.0002, 120.0000, -93.9737], \"rotation_error_deg\": 180}\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Orange 2x2 brick is shifted to the rear of the car instead of its center under the seat\", \"Lime inverted slope is shifted to the front of the car and rotated 180 degrees, placed incorrectly as an upright studded brick\"],\n  \"required_actions\": [\"Move the orange 2x2 brick to the center of the build directly below the steering seat assembly\", \"Reposition and rotate the lime inverted slope to sit directly under the orange brick, with its slope overhanging the rear of the car as instructed\"],\n  \"confidence\": 8,\n  \"feedback\": \"Reposition both pieces to their correct central positions under the steering seat, and rotate the lime slope to its proper inverted overhanging orientation to match the build instructions.\"\n}"
+    },
+    {
+      "config": "ts_seed20lite",
+      "model": "bytedance-seed/seed-2.0-lite",
+      "mode": "two_split",
+      "case": "720_step4",
+      "rep": 1,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "1": false
+        },
+        "shift_detail": {
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [
+          0
+        ],
+        "fault_class_detail": {
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 8,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 0,
+            "wrong": [
+              -0.0002,
+              -119.9735,
+              -93.9737
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 180,
+            "wrong": [
+              -0.0002,
+              -40.0,
+              -93.9737
+            ]
+          }
+        ],
+        "latency_s": 27.98
+      },
+      "used": [
+        "_artifacts/splits/1781534720_virtual.jpg",
+        "_artifacts/splits/1781534720_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"Square 2x2 brick, symmetric, orientation correct in itself\", \"position\": \"Occupies the rear end of the chassis, where the lime piece should be; shifted 40 units along the car's length from its correct center position\", \"verdict\": \"shifted\", \"rotation_error_deg\": 0},\n    {\"id\": 1, \"orientation\": \"Lime slope rotated 180 degrees, its overhang faces the front of the car instead of the rear as required\", \"position\": \"Occupies the front end of the chassis, where the orange brick should not be; shifted 40 units along the car's length\", \"verdict\": \"rotated and shifted\", \"rotation_error_deg\": 180}\n  ],\n  \"wrong_pieces\": [\n    {\"piece_id\": 0, \"piece_name\": \"3003_Orange\", \"correct_coord\": [-0.0002, -80.0000, -93.9737], \"wrong_coord\": [-0.0002, -119.9735, -93.9737], \"rotation_error_deg\": 0},\n    {\"piece_id\": 1, \"piece_name\": \"3660_Lime\", \"correct_coord\": [-0.0002, -119.9735, -93.9737], \"wrong_coord\": [-0.0002, -40.0000, -93.9737], \"rotation_error_deg\": 180}\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Orange 2x2 brick and lime slope are swapped along the car's length, lime slope is rotated 180 degrees from required orientation\"],\n  \"required_actions\": [\"Swap the positions of the orange 2x2 brick and lime slope, rotate the lime slope 180 degrees so its overhang faces the car's rear as instructed\"],\n  \"confidence\": 8,\n  \"feedback\": \"Your orange 2x2 brick and lime slope are swapped along the car's length, and the lime slope is rotated 180. Move and reorient them to match the step instructions.\"\n}"
+    },
+    {
+      "config": "ts_seed20lite",
+      "model": "bytedance-seed/seed-2.0-lite",
+      "mode": "two_split",
+      "case": "758_step5",
+      "rep": 0,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": true,
+        "rot_ok": true,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": true,
+          "1": true
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": true,
+        "case_pass": true,
+        "id_recall": true,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": true,
+          "1": true
+        },
+        "product_pass": true,
+        "confidence": 9,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 0,
+            "wrong": [
+              -30.0002,
+              100.0002,
+              -99.9255
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 0,
+            "wrong": [
+              30.0,
+              100.0001,
+              -99.9255
+            ]
+          }
+        ],
+        "latency_s": 19.17
+      },
+      "used": [
+        "_artifacts/splits/1781534758_virtual.jpg",
+        "_artifacts/splits/1781534758_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"Long axis aligned with car length, matches target orientation\", \"position\": \"Virtual: left rear of car; Physical: left front of car, shifted to opposite end\", \"verdict\": \"shifted\", \"rotation_error_deg\": 0},\n    {\"id\": 1, \"orientation\": \"Long axis aligned with car length, matches target orientation\", \"position\": \"Virtual: right rear of car; Physical: right front of car, shifted to opposite end\", \"verdict\": \"shifted\", \"rotation_error_deg\": 0}\n  ],\n  \"wrong_pieces\": [\n    {\"piece_id\": 0, \"piece_name\": \"3069a_Trans-Red_1\", \"correct_coord\": [-30.0002, -100.0002, -99.9255], \"wrong_coord\": [-30.0002, 100.0002, -99.9255], \"rotation_error_deg\": 0},\n    {\"piece_id\": 1, \"piece_name\": \"3069a_Trans-Red_2\", \"correct_coord\": [30.0000, -100.0001, -99.9255], \"wrong_coord\": [30.0000, 100.0001, -99.9255], \"rotation_error_deg\": 0}\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Both trans-red 1x2 tail light tiles are placed at the front of the car instead of their target rear positions\"],\n  \"required_actions\": [\"Move both trans-red 1x2 tiles from the front of the build to the left and right rear studs, matching the virtual target placement\"],\n  \"confidence\": 9,\n  \"feedback\": \"Your two trans-red tail light tiles are shifted to the front of the car instead of the rear. Move them to the correct left/right rear positions to fix this.\"\n}"
+    },
+    {
+      "config": "ts_seed20lite",
+      "model": "bytedance-seed/seed-2.0-lite",
+      "mode": "two_split",
+      "case": "758_step5",
+      "rep": 1,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": true,
+        "rot_ok": true,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": true,
+          "1": true
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": true,
+        "case_pass": true,
+        "id_recall": true,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": true,
+          "1": true
+        },
+        "product_pass": true,
+        "confidence": 9,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 0,
+            "wrong": [
+              -30.0002,
+              100.0001,
+              -99.9255
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 0,
+            "wrong": [
+              30.0,
+              100.0002,
+              -99.9255
+            ]
+          }
+        ],
+        "latency_s": 24.21
+      },
+      "used": [
+        "_artifacts/splits/1781534758_virtual.jpg",
+        "_artifacts/splits/1781534758_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"long axis aligned to car's front-back axis in both images\", \"position\": \"physically placed at front left (steering wheel end) instead of correct rear left\", \"verdict\": \"shifted\", \"rotation_error_deg\": 0},\n    {\"id\": 1, \"orientation\": \"long axis aligned to car's front-back axis in both images\", \"position\": \"physically placed at front right (steering wheel end) instead of correct rear right\", \"verdict\": \"shifted\", \"rotation_error_deg\": 0}\n  ],\n  \"wrong_pieces\": [\n    {\"piece_id\": 0, \"piece_name\": \"3069a_Trans-Red_1\", \"correct_coord\": [-30.0002, -100.0002, -99.9255], \"wrong_coord\": [-30.0002, 100.0001, -99.9255], \"rotation_error_deg\": 0},\n    {\"piece_id\": 1, \"piece_name\": \"3069a_Trans-Red_2\", \"correct_coord\": [30.0000, -100.0001, -99.9255], \"wrong_coord\": [30.0000, 100.0002, -99.9255], \"rotation_error_deg\": 0}\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Both trans-red 1x2 tail light pieces are placed at the car's front (steering wheel end) instead of their intended rear positions\"],\n  \"required_actions\": [\"Move both trans-red 1x2 tiles from the front of the build to the rear, aligning them to the left and right rear studs as shown in the virtual target\"],\n  \"confidence\": 9,\n  \"feedback\": \"Your two trans-red 1x2 tail light pieces are shifted to the wrong end of the car. Move them to the rear of the build to match the reference placement.\"\n}"
+    },
+    {
+      "config": "ts_seed20lite",
+      "model": "bytedance-seed/seed-2.0-lite",
+      "mode": "two_split",
+      "case": "811_step6",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 8,
+        "reported": [],
+        "latency_s": 42.66
+      },
+      "used": [
+        "_artifacts/splits/1781534811_virtual.jpg",
+        "_artifacts/splits/1781534811_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"Long axis aligned front-back (vertical in frame), matches virtual target orientation\", \"position\": \"Left of the central orange brick, same section as correct coordinates\", \"verdict\": \"ok\", \"rotation_error_deg\": 0},\n    {\"id\": 1, \"orientation\": \"Long axis aligned front-back (vertical in frame), matches virtual target orientation\", \"position\": \"Right of the central orange brick, same section as correct coordinates\", \"verdict\": \"ok\", \"rotation_error_deg\": 0}\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 8,\n  \"feedback\": \"Both lime slope pieces added in this step are correctly positioned and oriented, matching the virtual target requirements.\"\n}"
+    },
+    {
+      "config": "ts_seed20lite",
+      "model": "bytedance-seed/seed-2.0-lite",
+      "mode": "two_split",
+      "case": "811_step6",
+      "rep": 1,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": true,
+        "rot_ok": false,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 9,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 90,
+            "wrong": [
+              -30.0002,
+              -60.0268,
+              -93.9737
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 90,
+            "wrong": [
+              30.0,
+              -60.0267,
+              -93.9737
+            ]
+          }
+        ],
+        "latency_s": 20.52
+      },
+      "used": [
+        "_artifacts/splits/1781534811_virtual.jpg",
+        "_artifacts/splits/1781534811_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"Virtual piece had left-right horizontal long axis; physical piece has front-back vertical long axis, sloped face incorrectly oriented up\", \"position\": \"Correct left-side section near the build's center, no shift\", \"verdict\": \"rotated\", \"rotation_error_deg\": 90},\n    {\"id\": 1, \"orientation\": \"Virtual piece had left-right horizontal long axis; physical piece has front-back vertical long axis, sloped face incorrectly oriented up\", \"position\": \"Correct right-side section near the build's center, no shift\", \"verdict\": \"rotated\", \"rotation_error_deg\": 90}\n  ],\n  \"wrong_pieces\": [\n    {\"piece_id\": 0, \"piece_name\": \"3040_Lime_1\", \"correct_coord\": [-30.0002, -60.0268, -93.9737], \"wrong_coord\": [-30.0002, -60.0268, -93.9737], \"rotation_error_deg\": 90},\n    {\"piece_id\": 1, \"piece_name\": \"3040_Lime_2\", \"correct_coord\": [30.0000, -60.0267, -93.9737], \"wrong_coord\": [30.0000, -60.0267, -93.9737], \"rotation_error_deg\": 90}\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Both lime 2x1 slopes are rotated 90 degrees from their required horizontal orientation\"],\n  \"required_actions\": [\"Rotate each lime slope 90 degrees clockwise to set their long axis to left-right with sloped faces facing left, as instructed\"],\n  \"confidence\": 9,\n  \"feedback\": \"Your two lime 2x1 slopes are rotated 90 degrees. Rotate each to align their long axis left-right, with sloped faces pointing left to match the build step.\"\n}"
+    },
+    {
+      "config": "ts_seed20lite",
+      "model": "bytedance-seed/seed-2.0-lite",
+      "mode": "two_split",
+      "case": "888_step16",
+      "rep": 0,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": true,
+        "rot_ok": false,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": true,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 8,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 180,
+            "wrong": [
+              15,
+              -15,
+              -93.9737
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 180,
+            "wrong": [
+              -15,
+              -15,
+              -93.9737
+            ]
+          }
+        ],
+        "latency_s": 25.93
+      },
+      "used": [
+        "_artifacts/splits/1781534888_virtual.jpg",
+        "_artifacts/splits/1781534888_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"Virtual lime slope faces the build's front; physical slope faces rear, rotated 180°\", \"position\": \"Correctly sits right of center under the black 1x4 plate; physical piece is shifted above the correct center\", \"verdict\": \"rotated and shifted\", \"rotation_error_deg\": 180},\n    {\"id\": 1, \"orientation\": \"Virtual lime slope faces the build's front; physical slope faces rear, rotated 180°\", \"position\": \"Correctly sits left of center under the black 1x4 plate; physical piece is shifted above the correct center\", \"verdict\": \"rotated and shifted\", \"rotation_error_deg\": 180}\n  ],\n  \"wrong_pieces\": [\n    {\"piece_id\": 0, \"piece_name\": \"3040_Lime_5\", \"correct_coord\": [30.0000, 20.0274, -93.9737], \"wrong_coord\": [15, -15, -93.9737], \"rotation_error_deg\": 180},\n    {\"piece_id\": 1, \"piece_name\": \"3040_Lime_6\", \"correct_coord\": [-30.0002, 20.0272, -93.9737], \"wrong_coord\": [-15, -15, -93.9737], \"rotation_error_deg\": 180}\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Both lime slope pieces are placed on top of the required black 1x4 plate, rotated 180° from their correct front-facing orientation.\"],\n  \"required_actions\": [\"Reposition both lime slopes under the black 1x4 plate, rotate them 180° to align their sloped faces toward the build's front.\"],\n  \"confidence\": 8,\n  \"feedback\": \"Your two lime slopes are rotated 180° and shifted; move them under the black 1x4 plate to match the target build.\"\n}"
+    },
+    {
+      "config": "ts_seed20lite",
+      "model": "bytedance-seed/seed-2.0-lite",
+      "mode": "two_split",
+      "case": "888_step16",
+      "rep": 1,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": true,
+        "rot_ok": false,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": true,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 8,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 180,
+            "wrong": [
+              -30.0002,
+              -20.0272,
+              -93.9737
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 180,
+            "wrong": [
+              30.0,
+              -20.0274,
+              -93.9737
+            ]
+          }
+        ],
+        "latency_s": 26.28
+      },
+      "used": [
+        "_artifacts/splits/1781534888_virtual.jpg",
+        "_artifacts/splits/1781534888_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"Lime slope facing opposite direction, rotated 180 from target\", \"position\": \"Swapped to the left side of the build instead of the right rear side\", \"verdict\": \"rotated and shifted\", \"rotation_error_deg\": 180},\n    {\"id\": 1, \"orientation\": \"Lime slope facing opposite direction, rotated 180 from target\", \"position\": \"Swapped to the right side of the build instead of the left rear side\", \"verdict\": \"rotated and shifted\", \"rotation_error_deg\": 180}\n  ],\n  \"wrong_pieces\": [\n    {\"piece_id\": 0, \"piece_name\": \"3040_Lime_5\", \"correct_coord\": [30.0000, 20.0274, -93.9737], \"wrong_coord\": [-30.0002, -20.0272, -93.9737], \"rotation_error_deg\": 180},\n    {\"piece_id\": 1, \"piece_name\": \"3040_Lime_6\", \"correct_coord\": [-30.0002, 20.0272, -93.9737], \"wrong_coord\": [30.0000, -20.0274, -93.9737], \"rotation_error_deg\": 180}\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Both lime slope pieces are swapped to opposite sides of the car and rotated 180 degrees, reversing their slope direction\"],\n  \"required_actions\": [\"Swap the two lime pieces to their correct sides and rotate them 180 degrees to align their slopes with the build structure\"],\n  \"confidence\": 8,\n  \"feedback\": \"Your two lime slope pieces are swapped and rotated 180 degrees. Move them back to their correct sides and orient them properly to match the reference build.\"\n}"
+    }
+  ]
+}

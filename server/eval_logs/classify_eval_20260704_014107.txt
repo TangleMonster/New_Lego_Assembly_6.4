@@ -1,0 +1,53 @@
+================================================================
+Intent classifier eval — stepfun/step-3.5-flash
+timestamp 20260704_014107   cases 64
+================================================================
+Small-model accuracy (raw haiku, ALL cases) : 26/64 = 40.6%
+Pipeline accuracy   (alias+haiku, production): 32/64 = 50.0%
+Model-call latency (non-alias cases)         : avg 127333ms  p95 300290ms
+Small-model accuracy on non-alias cases     : 20/52 = 38.5%
+
+Per-category (expected → correct):
+  command  model 13/29 (45%)   pipeline 19/29 (66%)
+  verify   model 3/11 (27%)   pipeline 3/11 (27%)
+  chat     model 10/24 (42%)   pipeline 10/24 (42%)
+
+Confusion (rows=expected, cols=small-model category):
+            command    verify      chat     ERROR   UNPARSE
+  command        13         0         0         7         9
+  verify          0         3         0         7         1
+  chat            0         0        10         9         5
+
+Pipeline mismatches (32):
+  [command → UNPARSED] "move on to the next one"   (natural)
+  [command → ERROR] "back one step"   (natural)   ERR=TypeError: 'NoneType' object is not subscriptable
+  [command → ERROR] "take me to the last step"   (natural)   ERR=TypeError: 'NoneType' object is not subscriptable
+  [command → ERROR] "spin it right"   (natural)   ERR=TypeError: 'NoneType' object is not subscriptable
+  [command → UNPARSED] "rotate the model to the right"   (natural)
+  [command → ERROR] "toggle the labels"   (natural)   ERR=TypeError: 'NoneType' object is not subscriptable
+  [command → UNPARSED] "hide the id labels"   (natural)
+  [command → ERROR] "show the current step again"   (natural)   ERR=TypeError: 'NoneType' object is not subscriptable
+  [command → UNPARSED] "repeat that"   (natural)
+  [verify → ERROR] "verify"   (alias-ish)   ERR=TypeError: 'NoneType' object is not subscriptable
+  [verify → ERROR] "check my build"   ERR=TypeError: 'NoneType' object is not subscriptable
+  [verify → ERROR] "is this right?"   ERR=TypeError: 'NoneType' object is not subscriptable
+  [verify → ERROR] "did I do this correctly?"   ERR=TypeError: 'NoneType' object is not subscriptable
+  [verify → ERROR] "verify this step"   ERR=TypeError: 'NoneType' object is not subscriptable
+  [verify → ERROR] "check if my placement is correct"   ERR=TypeError: 'NoneType' object is not subscriptable
+  [verify → UNPARSED] "can you check whether this matches?"
+  [chat → ERROR] "how many steps are left?"   ERR=TypeError: 'NoneType' object is not subscriptable
+  [chat → ERROR] "what is this part called?"   ERR=TypeError: 'NoneType' object is not subscriptable
+  [chat → ERROR] "this is hard"   ERR=TypeError: 'NoneType' object is not subscriptable
+  [chat → UNPARSED] "what comes next?"   (tricky: question, not a 'next' command)
+  [chat → ERROR] "what's the next piece I need?"   (tricky: contains 'next' but is a question)   ERR=TypeError: 'NoneType' object is not subscriptable
+  [chat → ERROR] "is the next step hard?"   (tricky: 'next' + question)   ERR=TypeError: 'NoneType' object is not subscriptable
+  [chat → UNPARSED] "go back to what you just said"   (tricky: 'go back' but conversational)
+  [chat → ERROR] "how do I rotate this thing?"   (tricky: 'rotate' but asking how)   ERR=TypeError: 'NoneType' object is not subscriptable
+  [chat → ERROR] "should I check this now?"   (tricky: 'check' but asking advice)   ERR=TypeError: 'NoneType' object is not subscriptable
+  [chat → UNPARSED] "did the previous step have a red brick?"   (tricky: 'previous' but a question)
+  [command → UNPARSED] "checks out, move on"   (tricky: 'check' substring but means next)
+  [chat → ERROR] "which way do I rotate this piece?"   (held-out: question w/ 'rotate')   ERR=TypeError: 'NoneType' object is not subscriptable
+  [chat → UNPARSED] "remind me what the previous step was"   (held-out: 'previous step' but a request)
+  [chat → ERROR] "what's the point of checking now?"   (held-out: 'check' but a question)   ERR=TypeError: 'NoneType' object is not subscriptable
+  [chat → UNPARSED] "tell me when to go back"   (held-out: 'go back' but conversational)
+  [verify → ERROR] "is my model assembled correctly?"   (held-out: clear verify question)   ERR=TypeError: 'NoneType' object is not subscriptable

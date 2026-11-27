@@ -1,0 +1,451 @@
+{
+  "summary": {
+    "config": "composite_gpt",
+    "model": "openai/gpt-5.5",
+    "mode": "composite",
+    "note": "",
+    "n_scored": 12,
+    "primary_acc": 0.167,
+    "id_acc": 0.167,
+    "rot_acc": 0.167,
+    "shift_acc": 0.333,
+    "avg_latency": 25.22,
+    "per_case_primary": {
+      "136_step2": 1.0,
+      "659_step3": 0.0,
+      "720_step4": 0.0,
+      "758_step5": 0.0,
+      "811_step6": 0.0,
+      "888_step16": 0.0
+    },
+    "errors": []
+  },
+  "rows": [
+    {
+      "config": "composite_gpt",
+      "model": "openai/gpt-5.5",
+      "mode": "composite",
+      "case": "136_step2",
+      "rep": 0,
+      "score": {
+        "rep_ids": [
+          0
+        ],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": true,
+        "rot_ok": true,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": true
+        },
+        "shift_detail": {
+          "0": true
+        },
+        "primary_pass": true,
+        "case_pass": true,
+        "confidence": 8,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 90,
+            "wrong": [
+              10,
+              -100,
+              -85.9834
+            ]
+          }
+        ],
+        "latency_s": 22.03
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534136_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"crosswise vs target lengthwise\",\n      \"position\": \"physical orange 1x4 is placed across the rear/top of the chassis instead of lengthwise along the right long edge of the central channel\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 90\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"lengthwise vs target lengthwise\",\n      \"position\": \"sits along the left long edge of the central channel in the middle section, aligned with the target\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 0,\n      \"piece_name\": \"3710_Orange_1\",\n      \"correct_coord\": [\n        50.0,\n        -19.9999,\n        -85.9834\n      ],\n      \"wrong_coord\": [\n        10,\n        -100,\n        -85.9834\n      ],\n      \"rotation_error_deg\": 90\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\n    \"Piece 0 is rotated crosswise and shifted to the rear/top of the chassis instead of running lengthwise along the right side of the central channel.\"\n  ],\n  \"required_actions\": [\n    \"Move orange 1x4 plate 0 to the open right long edge of the central channel, aligned front-to-back and matching the left plate.\"\n  ],\n  \"confidence\": 8,\n  \"feedback\": \"One orange side plate is correct, but the other has been placed crosswise at the rear. Move it to the opposite long edge of the central channel and rotate it lengthwise.\"\n}"
+    },
+    {
+      "config": "composite_gpt",
+      "model": "openai/gpt-5.5",
+      "mode": "composite",
+      "case": "136_step2",
+      "rep": 1,
+      "score": {
+        "rep_ids": [
+          0
+        ],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": true,
+        "rot_ok": true,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": true
+        },
+        "shift_detail": {
+          "0": true
+        },
+        "primary_pass": true,
+        "case_pass": true,
+        "confidence": 8,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 90,
+            "wrong": [
+              0.0,
+              -70.0,
+              -85.9834
+            ]
+          }
+        ],
+        "latency_s": 22.09
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534136_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"crosswise on the physical build vs lengthwise along the right long edge in the target\",\n      \"position\": \"sits across the central channel near one end instead of along the right side middle section\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 90\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"lengthwise along the left long edge vs target\",\n      \"position\": \"sits on the left side of the central channel in the middle section, matching the target\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 0,\n      \"piece_name\": \"3710_Orange_1\",\n      \"correct_coord\": [50.0, -19.9999, -85.9834],\n      \"wrong_coord\": [0.0, -70.0, -85.9834],\n      \"rotation_error_deg\": 90\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\n    \"Piece 0 should be lengthwise on the right side of the central channel, but it is placed crosswise across the channel near the end.\"\n  ],\n  \"required_actions\": [\n    \"Move the crosswise orange 1×4 plate to the empty right-side long edge position and rotate it lengthwise to mirror the other orange plate.\"\n  ],\n  \"confidence\": 8,\n  \"feedback\": \"One orange 1×4 plate is correct. The other is turned crosswise and placed at the end instead of lengthwise along the opposite side of the central channel.\"\n}"
+    },
+    {
+      "config": "composite_gpt",
+      "model": "openai/gpt-5.5",
+      "mode": "composite",
+      "case": "659_step3",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": 7,
+        "reported": [],
+        "latency_s": 21.69
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534659_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"steering wheel/base facing front vs target\",\n      \"position\": \"centered in the central channel toward the front, matching the target\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"slope-facing-down-toward-front vs target\",\n      \"position\": \"centered directly behind the steering-wheel base in the central channel, matching the target\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 7,\n  \"feedback\": \"Both Step 3 pieces appear centered in the channel and in the correct front-to-back order. The lime slope also appears to face the correct direction.\"\n}"
+    },
+    {
+      "config": "composite_gpt",
+      "model": "openai/gpt-5.5",
+      "mode": "composite",
+      "case": "659_step3",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": 8,
+        "reported": [],
+        "latency_s": 15.07
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534659_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"steering-wheel base faces toward the front vs target\",\n      \"position\": \"inside the central channel toward the front, centered on the centerline, adjacent to the lime slope behind it\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"slope-facing-front-low-end vs target\",\n      \"position\": \"inside the central channel directly behind the steering-wheel base, centered on the centerline\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 8,\n  \"feedback\": \"Both Step 3 pieces appear centered in the channel and in the correct front-to-back order. The steering-wheel base is forward, with the lime slope directly behind it facing the right way.\"\n}"
+    },
+    {
+      "config": "composite_gpt",
+      "model": "openai/gpt-5.5",
+      "mode": "composite",
+      "case": "720_step4",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "1": false
+        },
+        "shift_detail": {
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 27.24
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534720_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "composite_gpt",
+      "model": "openai/gpt-5.5",
+      "mode": "composite",
+      "case": "720_step4",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "1": false
+        },
+        "shift_detail": {
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 29.93
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534720_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "composite_gpt",
+      "model": "openai/gpt-5.5",
+      "mode": "composite",
+      "case": "758_step5",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 28.34
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534758_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "composite_gpt",
+      "model": "openai/gpt-5.5",
+      "mode": "composite",
+      "case": "758_step5",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 31.66
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534758_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "composite_gpt",
+      "model": "openai/gpt-5.5",
+      "mode": "composite",
+      "case": "811_step6",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 31.63
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534811_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "composite_gpt",
+      "model": "openai/gpt-5.5",
+      "mode": "composite",
+      "case": "811_step6",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": 7,
+        "reported": [],
+        "latency_s": 19.37
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534811_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"slope-facing-outward/down to the left vs target\",\n      \"position\": \"on the left side of the rear hump, flanking the central stack at the same front-back row as the target\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"slope-facing-outward/down to the right vs target\",\n      \"position\": \"on the right side of the rear hump, flanking the central stack at the same front-back row as the target\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 7,\n  \"feedback\": \"Both lime slopes appear correctly placed, mirrored left-right, and facing outward/down as shown in the target.\"\n}"
+    },
+    {
+      "config": "composite_gpt",
+      "model": "openai/gpt-5.5",
+      "mode": "composite",
+      "case": "888_step16",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": 7,
+        "reported": [],
+        "latency_s": 22.39
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534888_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"slope-facing-down-toward-front vs target\",\n      \"position\": \"physical right-side lime slope sits at the front shell side, aligned with the matching target position on the right side of the centerline\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"slope-facing-down-toward-front vs target\",\n      \"position\": \"physical left-side lime slope sits at the front shell side, symmetric to id 0 and aligned front-to-back with the target\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 7,\n  \"feedback\": \"Both lime slope bricks appear present, mirrored left-to-right, and sloping down toward the front as shown in the target.\"\n}"
+    },
+    {
+      "config": "composite_gpt",
+      "model": "openai/gpt-5.5",
+      "mode": "composite",
+      "case": "888_step16",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 31.16
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534888_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    }
+  ]
+}

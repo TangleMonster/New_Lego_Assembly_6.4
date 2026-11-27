@@ -1,0 +1,13 @@
+config,model,mode,case,rep,product_pass,id_recall,primary_pass,id_set_ok,rot_ok,shift_ok,extra_ids,confidence,latency_s,rep_ids,gt_ids,error
+fx_glm46v,z-ai/glm-4.6v,two_split,136_step2,0,0,0,0,0,0,0,[],8,187.76,[],[0],
+fx_glm46v,z-ai/glm-4.6v,two_split,136_step2,1,1,1,1,1,1,0,[],8,114.57,[0],[0],
+fx_glm46v,z-ai/glm-4.6v,two_split,659_step3,0,0,0,0,0,0,0,[],7,114.02,[],[0],
+fx_glm46v,z-ai/glm-4.6v,two_split,659_step3,1,0,0,0,0,0,0,[1],6,129.62,[1],[0],
+fx_glm46v,z-ai/glm-4.6v,two_split,720_step4,0,0,0,0,0,0,0,[],6,121.16,[],[1],
+fx_glm46v,z-ai/glm-4.6v,two_split,720_step4,1,0,1,0,1,0,0,[],8,87.28,[1],[1],
+fx_glm46v,z-ai/glm-4.6v,two_split,758_step5,0,0,1,0,1,0,0,[],6,123.76,"[0, 1]","[0, 1]",
+fx_glm46v,z-ai/glm-4.6v,two_split,758_step5,1,1,1,0,1,1,0,[],6,148.07,"[0, 1]","[0, 1]",
+fx_glm46v,z-ai/glm-4.6v,two_split,811_step6,0,1,1,1,1,1,1,[],8,119.49,"[0, 1]","[0, 1]",
+fx_glm46v,z-ai/glm-4.6v,two_split,811_step6,1,1,1,1,1,1,1,[],7,90.16,"[0, 1]","[0, 1]",
+fx_glm46v,z-ai/glm-4.6v,two_split,888_step16,0,0,0,0,0,0,0,[],7,114.37,[],"[0, 1]",
+fx_glm46v,z-ai/glm-4.6v,two_split,888_step16,1,0,0,0,0,0,0,[],8,141.86,[1],"[0, 1]",

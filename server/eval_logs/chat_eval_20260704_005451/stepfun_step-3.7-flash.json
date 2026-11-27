@@ -1,0 +1,264 @@
+{
+  "summary": {
+    "model": "stepfun/step-3.7-flash",
+    "n": 10,
+    "judge_avg": 2.6,
+    "style_pass": 0.5,
+    "lang_match": 0.9,
+    "halluc_rate": 0.1,
+    "avg_latency": 7.04,
+    "errors": 0
+  },
+  "rows": [
+    {
+      "model": "stepfun/step-3.7-flash",
+      "step": 2,
+      "lang": "en",
+      "with_image": true,
+      "question": "What piece do I need for this step?",
+      "rep": 0,
+      "reply": "You need two orange 1x4 plates. Place them horizontally on the front and back rows of the dark blue piece, keeping the center well exposed.",
+      "error": "",
+      "latency_s": 5.71,
+      "instructions": "Step 2.\nParts: Orange plate 1x4 x2.\nInstruction: Both horizontal: one centered on the front protruding 4-stud row, the other front-back symmetric on the back row; the central well stays exposed.",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 5,
+        "hallucination": false,
+        "comment": "The reply correctly identifies the pieces (two orange 1x4 plates) and accurately summarizes their placement, consistent with the instruction text."
+      }
+    },
+    {
+      "model": "stepfun/step-3.7-flash",
+      "step": 3,
+      "lang": "en",
+      "with_image": true,
+      "question": "Where exactly does the steering wheel go?",
+      "rep": 0,
+      "reply": "",
+      "error": "",
+      "latency_s": 9.88,
+      "instructions": "Step 3.\nParts: Lime smooth slope 1x2x2/3 x1; Light Gray steering wheel on 1x2 plate x1.\nInstruction: Steering wheel: vertical, centered, on the 4th column from the left, disc facing right. Lime smooth slope (seatback): vertical, centered, on the 4th column from the right, slope facing left. 2 empty columns between them. Locks head=left, tail=right.",
+      "style": {
+        "nonempty": false,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": false,
+        "lang_match": true,
+        "style_pass": false
+      },
+      "judge": {
+        "helpfulness": 1,
+        "hallucination": false,
+        "comment": "no reply (error)"
+      }
+    },
+    {
+      "model": "stepfun/step-3.7-flash",
+      "step": 5,
+      "lang": "en",
+      "with_image": true,
+      "question": "Does the orientation of these bricks matter?",
+      "rep": 0,
+      "reply": "",
+      "error": "",
+      "latency_s": 7.93,
+      "instructions": "Step 5.\nParts: Trans-Red flat tile 1x2 x2.\nInstruction: One horizontal on the 2 high studs behind the Step-4 pieces; another front-back symmetric at the front. Two tail lights, mirrored front-back.",
+      "style": {
+        "nonempty": false,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": false,
+        "lang_match": true,
+        "style_pass": false
+      },
+      "judge": {
+        "helpfulness": 1,
+        "hallucination": false,
+        "comment": "no reply (error)"
+      }
+    },
+    {
+      "model": "stepfun/step-3.7-flash",
+      "step": 16,
+      "lang": "en",
+      "with_image": true,
+      "question": "I can't find the piece for this step, what does it look like?",
+      "rep": 0,
+      "reply": "The piece is a black 1x4 plate with rounded edges on the ends. It's the long black rectangular piece currently standing vertically in the center of the left vehicle with the number 10 on it.",
+      "error": "",
+      "latency_s": 10.75,
+      "instructions": "Step 16.\nParts: Black rounded plate 1x4 x1 (same part as Step 7).\nInstruction: Vertical, on top of the two Step-15 Lime slopes plus the hood rightmost column. (Same part as Step 7.)",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 2,
+        "hallucination": true,
+        "comment": "The piece description (black rounded plate 1x4) is correct, but claiming it's 'standing vertically in the center of the left vehicle with the number 10 on it' is a hallucination not supported by the instruction text."
+      }
+    },
+    {
+      "model": "stepfun/step-3.7-flash",
+      "step": 6,
+      "lang": "en",
+      "with_image": false,
+      "question": "What does this step add to the car?",
+      "rep": 0,
+      "reply": "This step adds two lime 2x1 45-degree slope bricks, positioned horizontally to the left of the tail lights on the car's lower level with their slopes facing left, one at the front and one at the back to maintain front-back symmetry.",
+      "error": "",
+      "latency_s": 1.43,
+      "instructions": "Step 6.\nParts: Lime slope 45deg 2x1 x2.\nInstruction: Two horizontal, to the left of the tail lights on a lower level, slopes facing left; one front, one back (front-back symmetric).",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 5,
+        "hallucination": false,
+        "comment": "The reply accurately and completely describes what is added in this step, directly matching the instruction text."
+      }
+    },
+    {
+      "model": "stepfun/step-3.7-flash",
+      "step": 10,
+      "lang": "en",
+      "with_image": false,
+      "question": "I'm confused, can you explain this step more simply?",
+      "rep": 0,
+      "reply": "Sure thing! First, take one of the orange 1x2 jumper plates and stand it straight up on top of the two sloped pieces you added in the last step. Then take the second orange jumper plate, stand it straight up too, and place it centered to the right of the first one, sitting lower on the base level below the first plate.",
+      "error": "",
+      "latency_s": 6.36,
+      "instructions": "Step 10.\nParts: Orange jumper plate 1x2 (1 center stud) x2.\nInstruction: One vertical on top of the two Step-9 slopes; the other vertical, centered, to the right of the first on a lower level. (PDF camera to LeftRear; judge by the fixed frame.)",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 4,
+        "hallucination": false,
+        "comment": "The reply simplifies the instruction reasonably well, correctly identifying the two orange jumper plates and their relative positions (one on top of the Step-9 slopes, the other to the right and lower), though 'stand it straight up' is a slightly odd phrasing for a plate placement but not technically wrong given 'vertical' in the instructions."
+      }
+    },
+    {
+      "model": "stepfun/step-3.7-flash",
+      "step": 4,
+      "lang": "en",
+      "with_image": false,
+      "question": "How many steps are left?",
+      "rep": 0,
+      "reply": "",
+      "error": "",
+      "latency_s": 2.5,
+      "instructions": "Step 4.\nParts: Orange brick 2x2 x1; Lime inverted slope 45deg 2x2 x1.\nInstruction: Orange 2x2 brick to the right of the seatback. Lime inverted slope to the right of the orange brick, overhanging 1 row to the right with its slope hanging down to the right.",
+      "style": {
+        "nonempty": false,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": false,
+        "lang_match": true,
+        "style_pass": false
+      },
+      "judge": {
+        "helpfulness": 1,
+        "hallucination": false,
+        "comment": "no reply (error)"
+      }
+    },
+    {
+      "model": "stepfun/step-3.7-flash",
+      "step": 2,
+      "lang": "en",
+      "with_image": false,
+      "question": "What comes after this step?",
+      "rep": 0,
+      "reply": "",
+      "error": "",
+      "latency_s": 12.61,
+      "instructions": "Step 2.\nParts: Orange plate 1x4 x2.\nInstruction: Both horizontal: one centered on the front protruding 4-stud row, the other front-back symmetric on the back row; the central well stays exposed.",
+      "style": {
+        "nonempty": false,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": false,
+        "lang_match": true,
+        "style_pass": false
+      },
+      "judge": {
+        "helpfulness": 1,
+        "hallucination": false,
+        "comment": "no reply (error)"
+      }
+    },
+    {
+      "model": "stepfun/step-3.7-flash",
+      "step": 1,
+      "lang": "zh",
+      "with_image": false,
+      "question": "我们从哪里开始拼？",
+      "rep": 0,
+      "reply": "我们从黑色的6x10车辆底座开始，把它长边水平放好，4个轴连接器分别朝前和朝后，前后各有一个突出的4 stud行。车头和车尾的部分后面再装。",
+      "error": "",
+      "latency_s": 10.12,
+      "instructions": "Step 1.\nParts: Black vehicle base 6x10 (4 connectors) x1.\nInstruction: Lay the 6x10 base with its long axis horizontal, the 4 axle connectors to the front and back; front and back each have a protruding 4-stud row. Head/tail are set at Step 3.",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 5,
+        "hallucination": false,
+        "comment": "The reply accurately describes starting with the black 6x10 vehicle base, orienting it horizontally with axle connectors front and back, and notes head/tail are set later, matching the instruction text exactly."
+      }
+    },
+    {
+      "model": "stepfun/step-3.7-flash",
+      "step": 3,
+      "lang": "zh",
+      "with_image": true,
+      "question": "方向盘应该装在哪个位置？",
+      "rep": 0,
+      "reply": "",
+      "error": "",
+      "latency_s": 3.09,
+      "instructions": "Step 3.\nParts: Lime smooth slope 1x2x2/3 x1; Light Gray steering wheel on 1x2 plate x1.\nInstruction: Steering wheel: vertical, centered, on the 4th column from the left, disc facing right. Lime smooth slope (seatback): vertical, centered, on the 4th column from the right, slope facing left. 2 empty columns between them. Locks head=left, tail=right.",
+      "style": {
+        "nonempty": false,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": false,
+        "lang_match": false,
+        "style_pass": false
+      },
+      "judge": {
+        "helpfulness": 1,
+        "hallucination": false,
+        "comment": "no reply (error)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+kind	node	piece_name	fly_direction
+reveal	step_01	65202_Black	top
+reveal	step_02	3710_Orange_1	top
+reveal	step_02	3710_Orange_2	top
+reveal	step_03	85984_Lime_1	top
+reveal	step_03	3829c01_Light Gray	top
+reveal	step_04	3003_Orange	top
+reveal	step_04	3660_Lime	top
+reveal	step_05	3069a_Trans-Red_1	top
+reveal	step_05	3069a_Trans-Red_2	top
+reveal	step_06	3040_Lime_1	top
+reveal	step_06	3040_Lime_2	top
+reveal	step_07	77845_Black_1	top
+reveal	step_07	3022_Black	top
+reveal	step_08	60470b_Black	top
+reveal	step_09	3040_Lime_3	top
+reveal	step_09	3040_Lime_4	top
+reveal	step_10	15573_Orange_1	top
+reveal	step_10	15573_Orange_2	top
+reveal	step_11	64225_Lime	top
+reveal	step_12	98834_Black	back
+reveal	step_13	11477_Black	top
+reveal	step_14_01_01	18980_Black	bottom
+reveal	step_14_01_02	44126_Lime	top
+reveal	step_14_01_03	54200_Orange_1	top
+reveal	step_14_01_03	54200_Orange_2	top
+slide	step_14_01		top
+reveal	step_15	3040_Lime_5	top
+reveal	step_15	3040_Lime_6	top
+reveal	step_16	77845_Black_2	top
+reveal	step_17	85984_Lime_2	top
+reveal	step_17	15573_Orange_3	top
+reveal	step_18	4045_Lime_1	top
+reveal	step_18	4045_Lime_2	top
+reveal	step_19_01_01	11208_Light Bluish Gray_1	left
+reveal	step_19_01_01	11209_Black_1	left
+reveal	step_19_02_01	11208_Light Bluish Gray_2	right
+reveal	step_19_02_01	11209_Black_2	right
+reveal	step_19_03_01	11208_Light Bluish Gray_3	left
+reveal	step_19_03_01	11209_Black_3	left
+reveal	step_19_04_01	11208_Light Bluish Gray_4	right
+reveal	step_19_04_01	11209_Black_4	right
+slide	step_19_01		left
+slide	step_19_02		right
+slide	step_19_03		left
+slide	step_19_04		right

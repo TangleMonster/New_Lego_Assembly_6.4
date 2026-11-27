@@ -1,0 +1,427 @@
+{
+  "summary": {
+    "config": "composite_gemini",
+    "model": "google/gemini-2.5-pro",
+    "mode": "composite",
+    "note": "",
+    "n_scored": 12,
+    "primary_acc": 0.0,
+    "id_acc": 0.0,
+    "rot_acc": 0.0,
+    "shift_acc": 0.167,
+    "avg_latency": 17.73,
+    "per_case_primary": {
+      "136_step2": 0.0,
+      "659_step3": 0.0,
+      "720_step4": 0.0,
+      "758_step5": 0.0,
+      "811_step6": 0.0,
+      "888_step16": 0.0
+    },
+    "errors": []
+  },
+  "rows": [
+    {
+      "config": "composite_gemini",
+      "model": "google/gemini-2.5-pro",
+      "mode": "composite",
+      "case": "136_step2",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 18.38
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534136_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": "```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"lengthwise vs target lengthwise\",\n      \"position\": \"right side of chassis vs target right side\",\n      \"verdict\": \"ok\",\n"
+    },
+    {
+      "config": "composite_gemini",
+      "model": "google/gemini-2.5-pro",
+      "mode": "composite",
+      "case": "136_step2",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 17.83
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534136_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": "```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"lengthwise vs target lengthwise\",\n      \"position\": \"right side of chassis vs target right side\",\n      \"verdict\": \"ok\",\n"
+    },
+    {
+      "config": "composite_gemini",
+      "model": "google/gemini-2.5-pro",
+      "mode": "composite",
+      "case": "659_step3",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 17.96
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534659_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": "```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"post for steering wheel is vertical, matches target\",\n      \"position\": \"in the front part of the central channel, matches target\",\n      \""
+    },
+    {
+      "config": "composite_gemini",
+      "model": "google/gemini-2.5-pro",
+      "mode": "composite",
+      "case": "659_step3",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 16.23
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534659_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": "```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"The steering wheel base is placed with its post up, which is correct.\",\n      \"position\": \"It is in the front of the central channel"
+    },
+    {
+      "config": "composite_gemini",
+      "model": "google/gemini-2.5-pro",
+      "mode": "composite",
+      "case": "720_step4",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "1": false
+        },
+        "shift_detail": {
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 17.6
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534720_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": "```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"crosswise (symmetric piece)\",\n      \"position\": \"The physical piece is at the rear of the car, whereas the target piece is in the"
+    },
+    {
+      "config": "composite_gemini",
+      "model": "google/gemini-2.5-pro",
+      "mode": "composite",
+      "case": "720_step4",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "1": false
+        },
+        "shift_detail": {
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 16.91
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534720_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": "```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"crosswise (symmetric piece)\",\n      \"position\": \"The physical piece is at the rear of the car, whereas the target piece is in the"
+    },
+    {
+      "config": "composite_gemini",
+      "model": "google/gemini-2.5-pro",
+      "mode": "composite",
+      "case": "758_step5",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 14.94
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534758_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": "```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"The 1x2 tile's long axis is crosswise, matching the target.\",\n      \"position\": \"The piece is placed on the left side of"
+    },
+    {
+      "config": "composite_gemini",
+      "model": "google/gemini-2.5-pro",
+      "mode": "composite",
+      "case": "758_step5",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 15.82
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534758_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": "```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"The piece is a 1x2 tile, placed lengthwise (front-to-back), which matches the target.\",\n      \"position\": \"The piece is"
+    },
+    {
+      "config": "composite_gemini",
+      "model": "google/gemini-2.5-pro",
+      "mode": "composite",
+      "case": "811_step6",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 17.05
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534811_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": "```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"slope-facing-inward vs target slope-facing-outward\",\n      \"position\": \"correct location on the left side of the rear section\",\n"
+    },
+    {
+      "config": "composite_gemini",
+      "model": "google/gemini-2.5-pro",
+      "mode": "composite",
+      "case": "811_step6",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 15.54
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534811_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": "```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"The slope faces inward toward the center of the car. In the target, it faces outward to the left.\",\n      \"position\": \"The piece is"
+    },
+    {
+      "config": "composite_gemini",
+      "model": "google/gemini-2.5-pro",
+      "mode": "composite",
+      "case": "888_step16",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 16.5
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534888_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": "```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"slope faces backward, target faces forward\",\n      \"position\": \"correct, on the right side of the front assembly\",\n      \"verdict"
+    },
+    {
+      "config": "composite_gemini",
+      "model": "google/gemini-2.5-pro",
+      "mode": "composite",
+      "case": "888_step16",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 27.99
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534888_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": "```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"Slope faces forward, same as target.\",\n      \"position\": \"The piece is placed on the rear of the car, on top of the black 2"
+    }
+  ]
+}

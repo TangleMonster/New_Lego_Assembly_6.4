@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8108697abf00544a82f1b0293bbb731, type: 3}
+  m_Name: Profile_car_easy
+  m_EditorClassIdentifier: Lego.Core::Lego.Core.Config.LegoModelProfile
+  displayName: Car (easy)
+  serverModelId: car_easy
+  flyInConfig: {fileID: 11400000, guid: 53864de412adb7e40ab2f27bb82a314b, type: 2}
+  flyInCsvPhysicalFrame: 1
+  correctionConfig: {fileID: 11400000, guid: fe86229fe3217994cbd290dd315cbe6b, type: 2}
+  practiceNeutralGuidance: 1
+  viewpointConfig: {fileID: 11400000, guid: 56461d617a63fe0498763935a154e188, type: 2}
+  markerId: 0
+  boardPositionOffset: {x: 0.11, y: 0.11, z: 0.02}
+  boardScale: {x: 1, y: 1, z: 1}
+  boardRotationEuler: {x: 90, y: 0, z: 180}
+  modelFrontLocal: {x: 0, y: 0, z: -1}
+  modelRightLocal: {x: -1, y: 0, z: 0}
+  modelUpLocal: {x: 0, y: 1, z: 0}

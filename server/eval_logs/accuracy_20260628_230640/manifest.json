@@ -1,0 +1,103 @@
+{
+  "timestamp": "20260628_230640",
+  "git_commit": "07c8c12",
+  "reps": 2,
+  "temperature": 0.0,
+  "groups": [
+    "probe2"
+  ],
+  "cases": [
+    "136_step2",
+    "659_step3",
+    "720_step4",
+    "758_step5",
+    "811_step6",
+    "888_step16"
+  ],
+  "summaries": [
+    {
+      "config": "composite_prod",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "composite",
+      "note": "control: production single composited crop",
+      "n_scored": 12,
+      "primary_acc": 0.0,
+      "id_acc": 0.167,
+      "rot_acc": 0.25,
+      "shift_acc": 0.167,
+      "avg_latency": 15.27,
+      "per_case_primary": {
+        "136_step2": 0.0,
+        "659_step3": 0.0,
+        "720_step4": 0.0,
+        "758_step5": 0.0,
+        "811_step6": 0.0,
+        "888_step16": 0.0
+      },
+      "errors": []
+    },
+    {
+      "config": "concat_baseline",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "concat",
+      "note": "the two hi-res halves in ONE side-by-side image (same pixels/angle as two_split)",
+      "n_scored": 12,
+      "primary_acc": 0.0,
+      "id_acc": 0.083,
+      "rot_acc": 0.0,
+      "shift_acc": 0.167,
+      "avg_latency": 14.89,
+      "per_case_primary": {
+        "136_step2": 0.0,
+        "659_step3": 0.0,
+        "720_step4": 0.0,
+        "758_step5": 0.0,
+        "811_step6": 0.0,
+        "888_step16": 0.0
+      },
+      "errors": []
+    },
+    {
+      "config": "concat_2img_sys",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "concat",
+      "note": "same concat image but with the 2-image audit prompt",
+      "n_scored": 12,
+      "primary_acc": 0.0,
+      "id_acc": 0.25,
+      "rot_acc": 0.0,
+      "shift_acc": 0.167,
+      "avg_latency": 15.5,
+      "per_case_primary": {
+        "136_step2": 0.0,
+        "659_step3": 0.0,
+        "720_step4": 0.0,
+        "758_step5": 0.0,
+        "811_step6": 0.0,
+        "888_step16": 0.0
+      },
+      "errors": []
+    },
+    {
+      "config": "two_split_audit",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "two_split",
+      "note": "control: the SAME two halves as TWO separate images (the proven lever)",
+      "n_scored": 12,
+      "primary_acc": 0.167,
+      "id_acc": 0.417,
+      "rot_acc": 0.333,
+      "shift_acc": 0.417,
+      "avg_latency": 15.61,
+      "per_case_primary": {
+        "136_step2": 0.0,
+        "659_step3": 0.0,
+        "720_step4": 1.0,
+        "758_step5": 0.0,
+        "811_step6": 0.0,
+        "888_step16": 0.0
+      },
+      "errors": []
+    }
+  ]
+}

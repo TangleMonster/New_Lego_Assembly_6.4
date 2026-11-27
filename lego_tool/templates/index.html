@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LEGO Assembly Steps Converter</title>
+<style>
+  :root {
+    --bg: #0f1117;
+    --surface: #1a1d27;
+    --border: #2d3148;
+    --accent: #4f8ef7;
+    --accent-dim: #1e3a6e;
+    --green: #3ecf8e;
+    --red: #f56565;
+    --amber: #f6ad55;
+    --text: #e2e8f0;
+    --muted: #64748b;
+    --radius: 12px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', system-ui, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 40px;
+    width: 100%;
+    max-width: 580px;
+  }
+
+  /* ── Tabs ── */
+  .tabs {
+    display: flex;
+    gap: 4px;
+    background: var(--bg);
+    border-radius: 8px;
+    padding: 4px;
+    margin-bottom: 28px;
+  }
+  .tab-btn {
+    flex: 1;
+    background: transparent;
+    border: none;
+    border-radius: 6px;
+    color: var(--muted);
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 8px 12px;
+    cursor: pointer;
+    transition: background .15s, color .15s;
+    width: auto;
+    margin-top: 0;
+  }
+  .tab-btn:hover { color: var(--text); opacity: 1; }
+  .tab-btn.active {
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: 0 0 0 1px var(--border);
+  }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+
+  h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .subtitle {
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin-bottom: 32px;
+  }
+  .field { margin-bottom: 20px; }
+  label {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    margin-bottom: 8px;
+  }
+  .drop-zone {
+    border: 2px dashed var(--border);
+    border-radius: 8px;
+    padding: 24px;
+    text-align: center;
+    cursor: pointer;
+    transition: border-color .2s, background .2s;
+    position: relative;
+  }
+  .drop-zone:hover, .drop-zone.drag-over {
+    border-color: var(--accent);
+    background: var(--accent-dim);
+  }
+  .drop-zone input[type=file] {
+    position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; height: 100%;
+  }
+  .drop-icon { font-size: 2rem; margin-bottom: 8px; }
+  .drop-text { font-size: 0.9rem; color: var(--muted); }
+  .drop-text span { color: var(--accent); font-weight: 600; }
+  .file-chosen { font-size: 0.8rem; color: var(--green); margin-top: 6px; display: none; }
+
+  input[type=text], input[type=password] {
+    width: 100%;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--text);
+    font-size: 0.9rem;
+    padding: 10px 14px;
+    outline: none;
+    transition: border-color .2s;
+  }
+  input[type=text]:focus, input[type=password]:focus { border-color: var(--accent); }
+
+  button {
+    width: 100%;
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity .2s;
+    margin-top: 8px;
+  }
+  button:hover { opacity: .9; }
+  button:disabled { opacity: .4; cursor: not-allowed; }
+
+  /* Progress */
+  .progress-wrap { display: none; margin-top: 24px; }
+  .progress-bar-bg {
+    background: var(--bg);
+    border-radius: 999px;
+    height: 6px;
+    overflow: hidden;
+    margin-top: 10px;
+  }
+  .progress-bar {
+    height: 100%;
+    border-radius: 999px;
+    background: var(--accent);
+    transition: width .4s;
+    width: 0%;
+  }
+  .progress-bar.indeterminate {
+    width: 60%;
+    animation: slide 1.2s ease-in-out infinite alternate;
+  }
+  .status-msg {
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+
+  /* Result */
+  .result-wrap { display: none; margin-top: 24px; }
+  .result-box {
+    border: 1px solid var(--green);
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .result-icon { font-size: 2rem; flex-shrink: 0; }
+  .result-text h3 { font-size: 1rem; margin-bottom: 4px; }
+  .result-text p { font-size: 0.8rem; color: var(--muted); }
+  .dl-btn {
+    background: var(--green);
+    color: #0f1117;
+    padding: 10px 20px;
+    width: auto;
+    flex-shrink: 0;
+    font-size: 0.9rem;
+    margin-top: 0;
+  }
+
+  /* Error */
+  .error-wrap {
+    display: none;
+    margin-top: 24px;
+    background: rgba(245,101,101,.1);
+    border: 1px solid var(--red);
+    border-radius: 8px;
+    padding: 16px;
+    font-size: 0.85rem;
+    color: var(--red);
+  }
+
+  /* RAG step progress list */
+  .step-log {
+    display: none;
+    margin-top: 12px;
+    background: var(--bg);
+    border-radius: 8px;
+    padding: 12px 14px;
+    font-size: 0.78rem;
+    color: var(--muted);
+    max-height: 140px;
+    overflow-y: auto;
+    line-height: 1.7;
+    font-family: monospace;
+  }
+
+  .info-list {
+    margin-top: 28px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    display: grid;
+    gap: 8px;
+  }
+  .info-row {
+    display: flex;
+    gap: 10px;
+    font-size: 0.8rem;
+    color: var(--muted);
+    align-items: flex-start;
+  }
+  .info-dot { color: var(--accent); flex-shrink: 0; margin-top: 2px; }
+
+  /* api key hint */
+  .field-hint {
+    font-size: 0.75rem;
+    color: var(--muted);
+    margin-top: 6px;
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>🧱 LEGO Assembly Tool</h1>
+
+  <!-- Tab switcher -->
+  <div class="tabs">
+    <button class="tab-btn active" onclick="switchTab('glb', this)">📐 GLB Converter</button>
+    <button class="tab-btn" onclick="switchTab('rag', this)">🤖 RAG Generator</button>
+  </div>
+
+  <!-- ═══════════════ TAB: GLB Converter ═══════════════ -->
+  <div id="tab-glb" class="tab-panel active">
+    <p class="subtitle">DAE + Studio .io → Unity-ready GLB (Studio steps · itemNo_ColorName · size control)</p>
+
+    <form id="upload-form">
+      <div class="field">
+        <label>Studio DAE File</label>
+        <div class="drop-zone" id="dae-zone">
+          <input type="file" id="dae-input" accept=".dae" required>
+          <div class="drop-icon">📐</div>
+          <div class="drop-text"><span>Click to select</span> or drag & drop a .dae file</div>
+          <div class="file-chosen" id="dae-chosen"></div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Studio Project (.io)</label>
+        <div class="drop-zone" id="io-zone">
+          <input type="file" id="io-input" accept=".io,.ldr" required>
+          <div class="drop-icon">🧱</div>
+          <div class="drop-text"><span>Click to select</span> or drag & drop the .io file</div>
+          <div class="file-chosen" id="io-chosen"></div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Model Size — longest side in metres (optional)</label>
+        <input type="text" id="model-size" name="model_size" placeholder="e.g. 0.25  (blank = use scale below)">
+      </div>
+
+      <div class="field">
+        <label>Scale — metres per LDU (used when size is blank)</label>
+        <input type="text" id="scale" name="scale"
+               placeholder="0.04 = display · 0.0004 = real LEGO" value="0.04">
+      </div>
+
+      <div class="field">
+        <label>Root Name (optional — blank uses the model name in the .io)</label>
+        <input type="text" id="scene-name" name="scene_name" placeholder="LEGO_60399_Car">
+      </div>
+
+      <button type="submit" id="submit-btn">🚀 Start Conversion</button>
+    </form>
+
+    <div id="progress-wrap" class="progress-wrap">
+      <div id="status-msg" class="status-msg">Processing…</div>
+      <div class="progress-bar-bg">
+        <div class="progress-bar indeterminate" id="prog-bar"></div>
+      </div>
+    </div>
+
+    <div id="result-wrap" class="result-wrap">
+      <div class="result-box">
+        <div class="result-icon">✅</div>
+        <div class="result-text">
+          <h3>Conversion complete!</h3>
+          <p>The GLB file is ready to import into Unity.</p>
+        </div>
+        <button class="dl-btn" onclick="downloadGlb()">⬇ Download GLB</button>
+      </div>
+    </div>
+
+    <div id="error-wrap" class="error-wrap"></div>
+
+    <div class="info-list">
+      <div class="info-row"><span class="info-dot">▸</span>Identical parts share one Mesh automatically (instancing)</div>
+      <div class="info-row"><span class="info-dot">▸</span>Preserves world-space transform for each part</div>
+      <div class="info-row"><span class="info-dot">▸</span>Hierarchy: Root → Step(N) → PartID_N</div>
+      <div class="info-row"><span class="info-dot">▸</span>GLB can be dragged directly into the Unity Project window</div>
+    </div>
+  </div>
+
+  <!-- ═══════════════ TAB: RAG Generator ═══════════════ -->
+  <div id="tab-rag" class="tab-panel">
+    <p class="subtitle">Upload instruction PDF → Claude Vision generates step descriptions → Download rag_store.json</p>
+
+    <form id="rag-form">
+      <div class="field">
+        <label>Instruction PDF (one page = one step)</label>
+        <div class="drop-zone" id="rag-pdf-zone">
+          <input type="file" id="rag-pdf-input" accept=".pdf" required>
+          <div class="drop-icon">📄</div>
+          <div class="drop-text"><span>Click to select</span> or drag & drop a .pdf file</div>
+          <div class="file-chosen" id="rag-pdf-chosen"></div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Claude API Key</label>
+        <input type="password" id="rag-api-key" placeholder="sk-ant-api03-…" required>
+        <div class="field-hint">Key is used only for this request and will not be stored on the server.</div>
+      </div>
+
+      <button type="submit" id="rag-submit-btn">✨ Generate Step Descriptions</button>
+    </form>
+
+    <div id="rag-progress-wrap" class="progress-wrap">
+      <div id="rag-status-msg" class="status-msg">Processing…</div>
+      <div class="progress-bar-bg">
+        <div class="progress-bar" id="rag-prog-bar" style="width:0%"></div>
+      </div>
+      <div id="rag-step-log" class="step-log"></div>
+    </div>
+
+    <div id="rag-result-wrap" class="result-wrap">
+      <div class="result-box">
+        <div class="result-icon">✅</div>
+        <div class="result-text">
+          <h3>Generation complete!</h3>
+          <p>rag_store.json is ready to import into a RAG system.</p>
+        </div>
+        <button class="dl-btn" onclick="downloadRag()">⬇ Download JSON</button>
+      </div>
+    </div>
+
+    <div id="rag-error-wrap" class="error-wrap"></div>
+
+    <div class="info-list">
+      <div class="info-row"><span class="info-dot">▸</span>Each step calls Claude Vision (claude-sonnet-4-6)</div>
+      <div class="info-row"><span class="info-dot">▸</span>Output fields: parts, action, location, orientation, verification, etc.</div>
+      <div class="info-row"><span class="info-dot">▸</span>Incrementally written; completed steps are preserved if a failure occurs</div>
+      <div class="info-row"><span class="info-dot">▸</span>JSON can be fed directly into a vector database to build a RAG index</div>
+    </div>
+  </div>
+</div>
+
+<script>
+// ─── Tab switching ────────────────────────────────────────────────────────────
+function switchTab(name, btn) {
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('tab-' + name).classList.add('active');
+  btn.classList.add('active');
+}
+
+// ─── Generic drop-zone setup ─────────────────────────────────────────────────
+function setupDrop(zoneId, inputId, chosenId) {
+  const zone   = document.getElementById(zoneId);
+  const input  = document.getElementById(inputId);
+  const chosen = document.getElementById(chosenId);
+
+  input.addEventListener('change', () => {
+    if (input.files[0]) { chosen.textContent = '✓ ' + input.files[0].name; chosen.style.display = 'block'; }
+  });
+  zone.addEventListener('dragover',  e => { e.preventDefault(); zone.classList.add('drag-over'); });
+  zone.addEventListener('dragleave', () => zone.classList.remove('drag-over'));
+  zone.addEventListener('drop', e => {
+    e.preventDefault(); zone.classList.remove('drag-over');
+    const f = e.dataTransfer.files[0];
+    if (f) {
+      const dt = new DataTransfer(); dt.items.add(f); input.files = dt.files;
+      chosen.textContent = '✓ ' + f.name; chosen.style.display = 'block';
+    }
+  });
+}
+setupDrop('dae-zone',     'dae-input',     'dae-chosen');
+setupDrop('io-zone',      'io-input',      'io-chosen');
+setupDrop('rag-pdf-zone', 'rag-pdf-input', 'rag-pdf-chosen');
+
+// ─── GLB Converter ───────────────────────────────────────────────────────────
+let glbJobId = null;
+let glbPollInterval = null;
+
+document.getElementById('upload-form').addEventListener('submit', async e => {
+  e.preventDefault();
+  const daeFile = document.getElementById('dae-input').files[0];
+  const ioFile  = document.getElementById('io-input').files[0];
+  if (!daeFile || !ioFile) { glbShowError('Please select both a DAE and a Studio .io file.'); return; }
+
+  glbHideAll();
+  document.getElementById('submit-btn').disabled = true;
+  document.getElementById('progress-wrap').style.display = 'block';
+  document.getElementById('status-msg').textContent = 'Uploading files…';
+
+  const fd = new FormData();
+  fd.append('dae', daeFile);
+  fd.append('io', ioFile);
+  fd.append('model_size', document.getElementById('model-size').value);
+  fd.append('scale', document.getElementById('scale').value);
+  fd.append('scene_name', document.getElementById('scene-name').value);
+
+  try {
+    const res  = await fetch('/upload', { method: 'POST', body: fd });
+    const data = await res.json();
+    if (!res.ok || data.error) { glbShowError(data.error || 'Upload failed'); return; }
+    glbJobId = data.job_id;
+    glbStartPolling();
+  } catch(err) { glbShowError('Network error: ' + err.message); }
+});
+
+function glbStartPolling() {
+  document.getElementById('status-msg').textContent = 'Converting, please wait…';
+  glbPollInterval = setInterval(async () => {
+    if (!glbJobId) return;
+    try {
+      const res  = await fetch('/status/' + glbJobId);
+      const data = await res.json();
+      document.getElementById('status-msg').textContent = data.message || '';
+      if (data.status === 'done') {
+        clearInterval(glbPollInterval);
+        document.getElementById('progress-wrap').style.display = 'none';
+        document.getElementById('result-wrap').style.display = 'block';
+        document.getElementById('submit-btn').disabled = false;
+      } else if (data.status === 'error') {
+        clearInterval(glbPollInterval);
+        glbShowError(data.message);
+      }
+    } catch(err) { /* retry */ }
+  }, 800);
+}
+
+function downloadGlb() { if (glbJobId) window.location.href = '/download/' + glbJobId; }
+
+function glbHideAll() {
+  ['progress-wrap', 'result-wrap', 'error-wrap'].forEach(id =>
+    document.getElementById(id).style.display = 'none');
+}
+function glbShowError(msg) {
+  clearInterval(glbPollInterval);
+  document.getElementById('submit-btn').disabled = false;
+  document.getElementById('progress-wrap').style.display = 'none';
+  const el = document.getElementById('error-wrap');
+  el.style.display = 'block';
+  el.textContent = '❌ ' + msg;
+}
+
+// ─── RAG Generator ───────────────────────────────────────────────────────────
+let ragJobId = null;
+let ragPollInterval = null;
+
+document.getElementById('rag-form').addEventListener('submit', async e => {
+  e.preventDefault();
+  const pdfFile = document.getElementById('rag-pdf-input').files[0];
+  const apiKey  = document.getElementById('rag-api-key').value.trim();
+  if (!pdfFile) { ragShowError('Please select a PDF file.'); return; }
+  if (!apiKey)  { ragShowError('Please enter your Claude API Key.'); return; }
+
+  ragHideAll();
+  document.getElementById('rag-submit-btn').disabled = true;
+  document.getElementById('rag-progress-wrap').style.display = 'block';
+  document.getElementById('rag-status-msg').textContent = 'Uploading…';
+  document.getElementById('rag-step-log').style.display = 'none';
+  document.getElementById('rag-step-log').innerHTML = '';
+  document.getElementById('rag-prog-bar').style.width = '0%';
+
+  const fd = new FormData();
+  fd.append('pdf', pdfFile);
+  fd.append('api_key', apiKey);
+
+  try {
+    const res  = await fetch('/rag/generate', { method: 'POST', body: fd });
+    const data = await res.json();
+    if (!res.ok || data.error) { ragShowError(data.error || 'Upload failed'); return; }
+    ragJobId = data.job_id;
+    ragStartPolling();
+  } catch(err) { ragShowError('Network error: ' + err.message); }
+});
+
+let ragLastStep = 0;
+
+function ragStartPolling() {
+  ragLastStep = 0;
+  document.getElementById('rag-status-msg').textContent = 'Waiting for Claude response…';
+  document.getElementById('rag-step-log').style.display = 'block';
+
+  ragPollInterval = setInterval(async () => {
+    if (!ragJobId) return;
+    try {
+      const res  = await fetch('/rag/status/' + ragJobId);
+      const data = await res.json();
+
+      const msg   = document.getElementById('rag-status-msg');
+      const bar   = document.getElementById('rag-prog-bar');
+      const log   = document.getElementById('rag-step-log');
+
+      msg.textContent = data.message || '';
+
+      if (data.total > 0) {
+        bar.style.width = Math.round((data.current / data.total) * 100) + '%';
+      }
+
+      // Append new step lines to the log
+      if (data.current > ragLastStep) {
+        for (let s = ragLastStep + 1; s <= data.current; s++) {
+          const line = document.createElement('div');
+          line.textContent = `Step ${s}/${data.total} ✓`;
+          log.appendChild(line);
+        }
+        log.scrollTop = log.scrollHeight;
+        ragLastStep = data.current;
+      }
+
+      if (data.status === 'done') {
+        clearInterval(ragPollInterval);
+        document.getElementById('rag-progress-wrap').style.display = 'none';
+        document.getElementById('rag-result-wrap').style.display = 'block';
+        document.getElementById('rag-submit-btn').disabled = false;
+      } else if (data.status === 'error') {
+        clearInterval(ragPollInterval);
+        ragShowError(data.message);
+      }
+    } catch(err) { /* retry */ }
+  }, 1000);
+}
+
+function downloadRag() { if (ragJobId) window.location.href = '/rag/download/' + ragJobId; }
+
+function ragHideAll() {
+  ['rag-progress-wrap', 'rag-result-wrap', 'rag-error-wrap'].forEach(id =>
+    document.getElementById(id).style.display = 'none');
+}
+function ragShowError(msg) {
+  clearInterval(ragPollInterval);
+  document.getElementById('rag-submit-btn').disabled = false;
+  document.getElementById('rag-progress-wrap').style.display = 'none';
+  const el = document.getElementById('rag-error-wrap');
+  el.style.display = 'block';
+  el.textContent = '❌ ' + msg;
+}
+</script>
+</body>
+</html>

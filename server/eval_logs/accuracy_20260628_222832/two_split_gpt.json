@@ -1,0 +1,451 @@
+{
+  "summary": {
+    "config": "two_split_gpt",
+    "model": "openai/gpt-5.5",
+    "mode": "two_split",
+    "note": "",
+    "n_scored": 12,
+    "primary_acc": 0.083,
+    "id_acc": 0.083,
+    "rot_acc": 0.083,
+    "shift_acc": 0.25,
+    "avg_latency": 31.11,
+    "per_case_primary": {
+      "136_step2": 0.5,
+      "659_step3": 0.0,
+      "720_step4": 0.0,
+      "758_step5": 0.0,
+      "811_step6": 0.0,
+      "888_step16": 0.0
+    },
+    "errors": []
+  },
+  "rows": [
+    {
+      "config": "two_split_gpt",
+      "model": "openai/gpt-5.5",
+      "mode": "two_split",
+      "case": "136_step2",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 32.69
+      },
+      "used": [
+        "_artifacts/splits/1781534136_virtual.jpg",
+        "_artifacts/splits/1781534136_physical.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "two_split_gpt",
+      "model": "openai/gpt-5.5",
+      "mode": "two_split",
+      "case": "136_step2",
+      "rep": 1,
+      "score": {
+        "rep_ids": [
+          0
+        ],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": true,
+        "rot_ok": true,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": true
+        },
+        "shift_detail": {
+          "0": true
+        },
+        "primary_pass": true,
+        "case_pass": true,
+        "confidence": 7,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 90,
+            "wrong": [
+              0,
+              -70,
+              -85.9834
+            ]
+          }
+        ],
+        "latency_s": 26.39
+      },
+      "used": [
+        "_artifacts/splits/1781534136_virtual.jpg",
+        "_artifacts/splits/1781534136_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"Virtual: 1x4 plate runs lengthwise front-to-back along the right long edge of the central channel. Physical: matching 1x4 plate is visible running crosswise left-to-right across the chassis near the rear/upper section.\",\n      \"position\": \"Virtual: right side of the exposed central channel, middle section, symmetric with id 1. Physical: placed across the channel near the rear instead of on the right long edge.\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 90\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"Virtual: 1x4 plate runs lengthwise front-to-back along the left long edge of the central channel. Physical: visible 1x4 plate also runs lengthwise.\",\n      \"position\": \"Virtual: left side of the exposed central channel, middle section. Physical: appears flush along the left long edge in the corresponding middle section.\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 0,\n      \"piece_name\": \"3710_Orange_1\",\n      \"correct_coord\": [\n        50.0,\n        -19.9999,\n        -85.9834\n      ],\n      \"wrong_coord\": [\n        0,\n        -70,\n        -85.9834\n      ],\n      \"rotation_error_deg\": 90\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\n    \"Piece 0 is not on the right long edge of the central channel. It is shifted toward the rear/upper section and rotated crosswise across the build.\"\n  ],\n  \"required_actions\": [\n    \"Move piece 0 to the right side of the central channel, aligned with piece 1.\",\n    \"Rotate piece 0 so its 1x4 length runs front-to-back along the chassis edge.\"\n  ],\n  \"confidence\": 7,\n  \"feedback\": \"One side plate looks correct. The other orange 1x4 is placed across the chassis near the rear; move it to the opposite long edge of the central channel and align it lengthwise with the left plate.\"\n}"
+    },
+    {
+      "config": "two_split_gpt",
+      "model": "openai/gpt-5.5",
+      "mode": "two_split",
+      "case": "659_step3",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": 7,
+        "reported": [],
+        "latency_s": 22.41
+      },
+      "used": [
+        "_artifacts/splits/1781534659_virtual.jpg",
+        "_artifacts/splits/1781534659_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"Virtual steering-wheel base is centered in the central channel toward the front, with the wheel facing the front. Physical steering-wheel base is visible in the same central channel/front position and appears oriented the same way.\",\n      \"position\": \"Virtual id 0 sits on the centerline in front of the lime slope. Physical id 0 also sits centered in front of the lime slope, between the exposed orange side plates.\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"Virtual lime slope is lengthwise in the central channel, directly behind the steering-wheel base, with the slope descending toward the front. Physical lime slope appears lengthwise in the channel with the same down-toward-front orientation.\",\n      \"position\": \"Virtual id 1 is centered directly behind id 0. Physical lime slope is also centered directly behind the steering-wheel base, not shifted left/right or to the wrong end.\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 7,\n  \"feedback\": \"Step 3 looks correctly placed: the steering-wheel base and lime slope are centered in the channel and arranged front-to-back as instructed.\"\n}"
+    },
+    {
+      "config": "two_split_gpt",
+      "model": "openai/gpt-5.5",
+      "mode": "two_split",
+      "case": "659_step3",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": 6,
+        "reported": [],
+        "latency_s": 26.99
+      },
+      "used": [
+        "_artifacts/splits/1781534659_virtual.jpg",
+        "_artifacts/splits/1781534659_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"Virtual steering-wheel base is centered in the central channel toward the front, with the wheel facing the front. Physical steering-wheel base appears centered in the same front channel position with the wheel facing forward.\",\n      \"position\": \"Virtual position is on the centerline ahead of the lime slope. Physical position matches, seated in the center channel ahead of the lime slope.\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"Virtual lime slope sits directly behind the steering-wheel base with its slope descending toward the front. Physical lime slope appears directly behind it and facing the same front-down direction.\",\n      \"position\": \"Virtual position is centered in the channel immediately rearward of the steering-wheel base. Physical position matches this centerline rear-adjacent placement.\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 6,\n  \"feedback\": \"Both Step 3 pieces appear correctly centered and adjacent in the channel. The photo is somewhat cropped and blurry, but no clear placement or rotation error is visible.\"\n}"
+    },
+    {
+      "config": "two_split_gpt",
+      "model": "openai/gpt-5.5",
+      "mode": "two_split",
+      "case": "720_step4",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "1": false
+        },
+        "shift_detail": {
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 28.07
+      },
+      "used": [
+        "_artifacts/splits/1781534720_virtual.jpg",
+        "_artifacts/splits/1781534720_physical.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "two_split_gpt",
+      "model": "openai/gpt-5.5",
+      "mode": "two_split",
+      "case": "720_step4",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "1": false
+        },
+        "shift_detail": {
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 28.46
+      },
+      "used": [
+        "_artifacts/splits/1781534720_virtual.jpg",
+        "_artifacts/splits/1781534720_physical.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "two_split_gpt",
+      "model": "openai/gpt-5.5",
+      "mode": "two_split",
+      "case": "758_step5",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 44.98
+      },
+      "used": [
+        "_artifacts/splits/1781534758_virtual.jpg",
+        "_artifacts/splits/1781534758_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"Virtual: 1x2 tile long axis lengthwise front-to-back at the rear left. Physical: matching trans-red 1x2 tile appears lengthwise front-to-back.\",\n      \"position\": \"Virtual: rear left edge beside the Step 4 hump. Physical: placed at the front/steering-wheel end on the left side instead of the rear.\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"Virtual: 1x2 tile long axis lengthwise front-to-back at the rear right. Physical: matching trans-red 1x2 tile appears lengthwise front-to-back.\",\n      \"position\": \"Virtual: rear right edge beside the Step 4 hump. Physical: placed at the front/steering-wheel end on the right side instead of the rear.\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 0,\n      \"piece_name\": \"3069a_Trans-Red_1\",\n      \"correct_coord\": [\n        -30.0002,\n        -100.0002,\n        -99.9255\n      ],\n      \"wrong_coord\": [\n        -30,\n        80,\n        -99.9255\n      ],\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3069a_Trans-Red_2\",\n      \"correct_coord\": [\n        30,\n        -100.0001,\n        -99.9255\n      ],\n      \"wrong_coord\": [\n        30,\n        80,\n        -99.9255\n      ],\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\n    \"Piece 0 is shifted from the rear left tail-light position to the front left side near the steering wheel.\",\n    \"Piece 1 is shifted from the rear right tail-light position to the front right side near the steering wheel.\"\n  ],\n  \"required_actions\": [\n    \"Move piece 0 to the rear left edge beside the Step 4 hump, keeping it"
+    },
+    {
+      "config": "two_split_gpt",
+      "model": "openai/gpt-5.5",
+      "mode": "two_split",
+      "case": "758_step5",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 33.13
+      },
+      "used": [
+        "_artifacts/splits/1781534758_virtual.jpg",
+        "_artifacts/splits/1781534758_physical.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "two_split_gpt",
+      "model": "openai/gpt-5.5",
+      "mode": "two_split",
+      "case": "811_step6",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": 8,
+        "reported": [],
+        "latency_s": 15.53
+      },
+      "used": [
+        "_artifacts/splits/1781534811_virtual.jpg",
+        "_artifacts/splits/1781534811_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"Virtual: left lime 1x2 slope, long axis front-back, sloped face descends outward toward the left side. Physical: matching left slope is front-back aligned and descends outward to the left.\",\n      \"position\": \"Virtual: left of the rear hump/central stack at x negative side, paired with id 1 across the centerline. Physical: present in the same left-side position flanking the central stack.\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"Virtual: right lime 1x2 slope, long axis front-back, sloped face descends outward toward the right side. Physical: matching right slope is front-back aligned and descends outward to the right.\",\n      \"position\": \"Virtual: right of the rear hump/central stack at x positive side, symmetric with id 0. Physical: present in the same right-side position flanking the central stack.\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 8,\n  \"feedback\": \"Both lime slope bricks appear correctly placed and mirrored on either side of the central rear hump, with the slopes facing outward as intended.\"\n}"
+    },
+    {
+      "config": "two_split_gpt",
+      "model": "openai/gpt-5.5",
+      "mode": "two_split",
+      "case": "811_step6",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 50.81
+      },
+      "used": [
+        "_artifacts/splits/1781534811_virtual.jpg",
+        "_artifacts/splits/1781534811_physical.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "two_split_gpt",
+      "model": "openai/gpt-5.5",
+      "mode": "two_split",
+      "case": "888_step16",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 33.3
+      },
+      "used": [
+        "_artifacts/splits/1781534888_virtual.jpg",
+        "_artifacts/splits/1781534888_physical.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    },
+    {
+      "config": "two_split_gpt",
+      "model": "openai/gpt-5.5",
+      "mode": "two_split",
+      "case": "888_step16",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": null,
+        "reported": [],
+        "latency_s": 30.59
+      },
+      "used": [
+        "_artifacts/splits/1781534888_virtual.jpg",
+        "_artifacts/splits/1781534888_physical.jpg"
+      ],
+      "error": "",
+      "raw": ""
+    }
+  ]
+}

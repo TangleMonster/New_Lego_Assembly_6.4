@@ -1,0 +1,43 @@
+{
+  "timestamp": "pow0704_ts_ernie45vl",
+  "git_commit": "07c8c12",
+  "reps": 4,
+  "temperature": 0.3,
+  "groups": [
+    "domestic"
+  ],
+  "cases": [
+    "136_step2",
+    "659_step3",
+    "720_step4",
+    "758_step5",
+    "811_step6",
+    "888_step16"
+  ],
+  "summaries": [
+    {
+      "config": "ts_ernie45vl",
+      "model": "baidu/ernie-4.5-vl-424b-a47b",
+      "mode": "two_split",
+      "note": "Baidu VL → Qianfan",
+      "n_scored": 24,
+      "product_acc": 0.5,
+      "primary_acc": 0.0,
+      "id_recall": 0.708,
+      "id_acc": 0.375,
+      "rot_acc": 0.5,
+      "shift_acc": 0.167,
+      "avg_latency": 13.33,
+      "per_case_product": {
+        "136_step2": 0.0,
+        "659_step3": 0.0,
+        "720_step4": 1.0,
+        "758_step5": 1.0,
+        "811_step6": 0.0,
+        "888_step16": 1.0
+      },
+      "n_errors": 0,
+      "errors": []
+    }
+  ]
+}

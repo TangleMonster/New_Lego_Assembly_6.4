@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "pass": "latency",
+    "device": "cpu",
+    "compute": "int8",
+    "beam": 1,
+    "vad": false,
+    "seed": 1234,
+    "datasets": [
+      "fsc"
+    ],
+    "whisper_models": [
+      "tiny.en",
+      "base.en",
+      "small.en",
+      "distil-small.en",
+      "distil-medium.en",
+      "medium.en",
+      "small"
+    ],
+    "vosk": true,
+    "n_gsc": 0,
+    "n_fsc": 250,
+    "timestamp": "20260702_192651"
+  },
+  "results": [
+    {
+      "model": "base.en",
+      "ds": "fsc",
+      "n": 250,
+      "wer": 0.0426,
+      "cer": 0.018,
+      "word_acc": 0.844,
+      "kw_hit": 0.856,
+      "lat_p50_ms": 830.6,
+      "lat_p95_ms": 919.3,
+      "lat_mean_ms": 831.1,
+      "rtf": 0.328,
+      "errors": 0
+    },
+    {
+      "model": "distil-medium.en",
+      "ds": "fsc",
+      "n": 250,
+      "wer": 0.0247,
+      "cer": 0.0111,
+      "word_acc": 0.904,
+      "kw_hit": 0.904,
+      "lat_p50_ms": 4988.8,
+      "lat_p95_ms": 5311.0,
+      "lat_mean_ms": 5011.1,
+      "rtf": 1.9778,
+      "errors": 0
+    },
+    {
+      "model": "distil-small.en",
+      "ds": "fsc",
+      "n": 250,
+      "wer": 0.0494,
+      "cer": 0.0211,
+      "word_acc": 0.796,
+      "kw_hit": 0.8,
+      "lat_p50_ms": 2031.8,
+      "lat_p95_ms": 2228.6,
+      "lat_mean_ms": 2046.7,
+      "rtf": 0.8078,
+      "errors": 0
+    },
+    {
+      "model": "medium.en",
+      "ds": "fsc",
+      "n": 250,
+      "wer": 0.0179,
+      "cer": 0.008,
+      "word_acc": 0.924,
+      "kw_hit": 0.932,
+      "lat_p50_ms": 5991.4,
+      "lat_p95_ms": 6898.9,
+      "lat_mean_ms": 6117.3,
+      "rtf": 2.4144,
+      "errors": 0
+    },
+    {
+      "model": "small",
+      "ds": "fsc",
+      "n": 250,
+      "wer": 0.0187,
+      "cer": 0.0101,
+      "word_acc": 0.932,
+      "kw_hit": 0.936,
+      "lat_p50_ms": 2258.2,
+      "lat_p95_ms": 2429.2,
+      "lat_mean_ms": 2258.2,
+      "rtf": 0.8913,
+      "errors": 0
+    },
+    {
+      "model": "small.en",
+      "ds": "fsc",
+      "n": 250,
+      "wer": 0.0247,
+      "cer": 0.0108,
+      "word_acc": 0.896,
+      "kw_hit": 0.908,
+      "lat_p50_ms": 2215.4,
+      "lat_p95_ms": 2450.7,
+      "lat_mean_ms": 2243.4,
+      "rtf": 0.8854,
+      "errors": 0
+    },
+    {
+      "model": "tiny.en",
+      "ds": "fsc",
+      "n": 250,
+      "wer": 0.0528,
+      "cer": 0.0232,
+      "word_acc": 0.824,
+      "kw_hit": 0.836,
+      "lat_p50_ms": 454.0,
+      "lat_p95_ms": 500.5,
+      "lat_mean_ms": 470.5,
+      "rtf": 0.1857,
+      "errors": 0
+    },
+    {
+      "model": "vosk-small-en",
+      "ds": "fsc",
+      "n": 250,
+      "wer": 0.0868,
+      "cer": 0.039,
+      "word_acc": 0.724,
+      "kw_hit": 0.728,
+      "lat_p50_ms": 841.6,
+      "lat_p95_ms": 1047.9,
+      "lat_mean_ms": 848.8,
+      "rtf": 0.335,
+      "errors": 0
+    }
+  ]
+}

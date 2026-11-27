@@ -1,0 +1,13 @@
+config,model,mode,case,rep,product_pass,id_recall,primary_pass,id_set_ok,rot_ok,shift_ok,extra_ids,confidence,latency_s,rep_ids,gt_ids,error
+ts_minimaxm3,minimax/minimax-m3,two_split,136_step2,0,0,0,0,0,0,0,[],,25.12,[],[0],
+ts_minimaxm3,minimax/minimax-m3,two_split,136_step2,1,0,0,0,0,0,0,[],,22.62,[],[0],
+ts_minimaxm3,minimax/minimax-m3,two_split,659_step3,0,0,0,0,0,0,0,[],,21.2,[],[0],
+ts_minimaxm3,minimax/minimax-m3,two_split,659_step3,1,0,0,0,0,0,0,[],,20.64,[],[0],
+ts_minimaxm3,minimax/minimax-m3,two_split,720_step4,0,0,0,0,0,0,0,[],,16.09,[],[1],
+ts_minimaxm3,minimax/minimax-m3,two_split,720_step4,1,0,0,0,0,0,0,[],,17.29,[],[1],
+ts_minimaxm3,minimax/minimax-m3,two_split,758_step5,0,0,0,0,0,0,0,[],,21.69,[],"[0, 1]",
+ts_minimaxm3,minimax/minimax-m3,two_split,758_step5,1,0,0,0,0,0,0,[],,18.16,[],"[0, 1]",
+ts_minimaxm3,minimax/minimax-m3,two_split,811_step6,0,0,0,0,0,0,1,[],,15.31,[],"[0, 1]",
+ts_minimaxm3,minimax/minimax-m3,two_split,811_step6,1,0,0,0,0,0,1,[],,16.98,[],"[0, 1]",
+ts_minimaxm3,minimax/minimax-m3,two_split,888_step16,0,0,0,0,0,0,0,[],,21.19,[],"[0, 1]",
+ts_minimaxm3,minimax/minimax-m3,two_split,888_step16,1,0,0,0,0,0,0,[],,21.47,[],"[0, 1]",

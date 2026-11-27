@@ -1,0 +1,1543 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 405e9bd08f6a48b44b6a967409a7caca, type: 3}
+  m_Name: ViewpointConfig_viewpoint_77243
+  m_EditorClassIdentifier: Lego.Core::Lego.Core.Config.ViewpointConfig
+  entries:
+  - node: step_01
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_02
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_03
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_04
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_05
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_06
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_07
+    quarter: 3
+    flip: 1
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 1
+  - node: step_08
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_09_01_01
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_09_01_02
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_09_01
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_10
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_11_01_01
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_11_02_01
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_11_01
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_11_02
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_12_01_01
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_12_01_02
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_12_01
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_13_01_01
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_13_01_02
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_13_01
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_14
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_15
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_16
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_17_01_01
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_17_01_02
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_17_01_03
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_17_02_01
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_17_02_02
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_17_02_03
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_17_01
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_17_02
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_18
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_19
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_20
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_21
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_22
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_23
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_24_01_01
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: -20
+    yawOffsetDeg: 20
+    manualOverride: 1
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_24_01_02
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: -20
+    yawOffsetDeg: 20
+    manualOverride: 1
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_24_01_03
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: -20
+    yawOffsetDeg: 20
+    manualOverride: 1
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_24_01
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_25_01_01
+    quarter: 1
+    flip: 0
+    pitchOffsetDeg: -20
+    yawOffsetDeg: 20
+    manualOverride: 1
+    bakedQuarter: 1
+    bakedFlip: 0
+  - node: step_25_01_02
+    quarter: 1
+    flip: 0
+    pitchOffsetDeg: -20
+    yawOffsetDeg: 20
+    manualOverride: 1
+    bakedQuarter: 1
+    bakedFlip: 0
+  - node: step_25_01_03
+    quarter: 1
+    flip: 0
+    pitchOffsetDeg: -20
+    yawOffsetDeg: 20
+    manualOverride: 1
+    bakedQuarter: 1
+    bakedFlip: 0
+  - node: step_25_01
+    quarter: 1
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 1
+    bakedFlip: 0
+  - node: step_26_01_01
+    quarter: 1
+    flip: 1
+    pitchOffsetDeg: 10
+    yawOffsetDeg: 10
+    manualOverride: 1
+    bakedQuarter: 1
+    bakedFlip: 0
+  - node: step_26_01_02
+    quarter: 1
+    flip: 1
+    pitchOffsetDeg: 10
+    yawOffsetDeg: 10
+    manualOverride: 1
+    bakedQuarter: 1
+    bakedFlip: 0
+  - node: step_26_01
+    quarter: 1
+    flip: 1
+    pitchOffsetDeg: 10
+    yawOffsetDeg: 10
+    manualOverride: 1
+    bakedQuarter: 3
+    bakedFlip: 1
+  - node: step_27_01_01
+    quarter: 1
+    flip: 1
+    pitchOffsetDeg: 10
+    yawOffsetDeg: 10
+    manualOverride: 1
+    bakedQuarter: 3
+    bakedFlip: 1
+  - node: step_27_01_02
+    quarter: 1
+    flip: 1
+    pitchOffsetDeg: 10
+    yawOffsetDeg: 10
+    manualOverride: 1
+    bakedQuarter: 3
+    bakedFlip: 1
+  - node: step_27_01
+    quarter: 1
+    flip: 1
+    pitchOffsetDeg: 10
+    yawOffsetDeg: 10
+    manualOverride: 1
+    bakedQuarter: 3
+    bakedFlip: 1
+  - node: step_28
+    quarter: 1
+    flip: 1
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 1
+    bakedQuarter: 3
+    bakedFlip: 1
+  - node: step_29_01_01
+    quarter: 0
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 0
+    bakedFlip: 0
+  - node: step_29_01_02
+    quarter: 0
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 0
+    bakedFlip: 0
+  - node: step_29_02_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_29_02_02
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_29_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_29_02
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_30
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_31_01_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_31_02_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_31_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_31_02
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_32
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_33
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_34_01_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_34_01_02
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_34_02_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_34_02_02
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_34_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_34_02
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_35
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_36
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_37
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_38
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_39
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_40
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_41
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_42_01_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_42_01_02
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_42_01_03
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_42_01_04
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: -15
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_42_01_05
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: -15
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_42_01_06_01_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: -15
+    yawOffsetDeg: 15
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_42_01_06_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: -15
+    yawOffsetDeg: 15
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_42_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_43_01_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_43_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_44
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_45_01_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_45_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_46_01_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_46_01_02
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_46_01_03
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_46_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_47_01_01
+    quarter: 0
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 0
+    bakedFlip: 0
+  - node: step_47_01_02
+    quarter: 0
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 0
+    bakedFlip: 0
+  - node: step_47_01_03
+    quarter: 0
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 0
+    bakedFlip: 0
+  - node: step_47_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_48
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_49
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_50
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_51
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_52_01_01
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_52_01
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_53
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_54_01_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_54_01_02
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_54_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_55
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_56
+    quarter: 0
+    flip: 0
+    pitchOffsetDeg: -20
+    yawOffsetDeg: 0
+    manualOverride: 1
+    bakedQuarter: 0
+    bakedFlip: 0
+  - node: step_57_01_01
+    quarter: 0
+    flip: 0
+    pitchOffsetDeg: -20
+    yawOffsetDeg: 0
+    manualOverride: 1
+    bakedQuarter: 0
+    bakedFlip: 0
+  - node: step_57_01
+    quarter: 0
+    flip: 0
+    pitchOffsetDeg: -20
+    yawOffsetDeg: 0
+    manualOverride: 1
+    bakedQuarter: 0
+    bakedFlip: 0
+  - node: step_58
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: -20
+    yawOffsetDeg: 0
+    manualOverride: 1
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_59_01_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: -20
+    yawOffsetDeg: 0
+    manualOverride: 1
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_59_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: -20
+    yawOffsetDeg: 0
+    manualOverride: 1
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_60
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_61
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_62
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_63_01_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_63_01_02
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_63_01_03
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_63_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_64
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_65_01_01
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: -20
+    yawOffsetDeg: -10
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_65_01_02
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: -20
+    yawOffsetDeg: -10
+    manualOverride: 1
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_65_01_03_01
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_65_01_03
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: -20
+    yawOffsetDeg: -10
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_65_01_04
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: -20
+    yawOffsetDeg: -10
+    manualOverride: 1
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_65_01_05
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: -20
+    yawOffsetDeg: -10
+    manualOverride: 1
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_65_01_06_01_01
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: -20
+    yawOffsetDeg: -10
+    manualOverride: 1
+    bakedQuarter: 1
+    bakedFlip: 0
+  - node: step_65_01_06_01_02
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: -20
+    yawOffsetDeg: -10
+    manualOverride: 1
+    bakedQuarter: 1
+    bakedFlip: 0
+  - node: step_65_01_06_01
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: -20
+    yawOffsetDeg: -10
+    manualOverride: 1
+    bakedQuarter: 1
+    bakedFlip: 0
+  - node: step_65_01_07_01_01
+    quarter: 1
+    flip: 0
+    pitchOffsetDeg: -20
+    yawOffsetDeg: -10
+    manualOverride: 1
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_65_01_07_01_02
+    quarter: 1
+    flip: 0
+    pitchOffsetDeg: -20
+    yawOffsetDeg: -10
+    manualOverride: 1
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_65_01_07_01
+    quarter: 1
+    flip: 0
+    pitchOffsetDeg: -20
+    yawOffsetDeg: -10
+    manualOverride: 1
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_65_01
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_66
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_67
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_68_01_01
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 1
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_68_01
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 1
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_69_01_01
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: -20
+    yawOffsetDeg: -10
+    manualOverride: 1
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_69_01
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: -20
+    yawOffsetDeg: -10
+    manualOverride: 1
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_69
+    quarter: 3
+    flip: 0
+    pitchOffsetDeg: -20
+    yawOffsetDeg: -10
+    manualOverride: 1
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_70_01_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: -25
+    manualOverride: 1
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_70_01_02
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: -25
+    manualOverride: 1
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_70_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: -25
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_71_01_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: -15
+    manualOverride: 1
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_71_01_02
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: -15
+    manualOverride: 1
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_71_01_03
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: -15
+    manualOverride: 1
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_71_01_04
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: -15
+    manualOverride: 1
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_71_01_05
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: -15
+    manualOverride: 1
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_71_01_06
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: -15
+    manualOverride: 1
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_71_01_07
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: -15
+    manualOverride: 1
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_71_01_08
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: -15
+    manualOverride: 1
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_71_01_09
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: -15
+    manualOverride: 1
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_71_01_10
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: -15
+    manualOverride: 1
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_71_01_11_01_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: -15
+    manualOverride: 1
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_71_01_11_01_02
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: -15
+    yawOffsetDeg: 0
+    manualOverride: 1
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_71_01_11_01_03
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: -15
+    yawOffsetDeg: 0
+    manualOverride: 1
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_71_01_11_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: -15
+    manualOverride: 1
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_71_01_12_01_01
+    quarter: 0
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: -15
+    manualOverride: 1
+    bakedQuarter: 0
+    bakedFlip: 0
+  - node: step_71_01_12_01_02
+    quarter: 0
+    flip: 0
+    pitchOffsetDeg: -15
+    yawOffsetDeg: 0
+    manualOverride: 1
+    bakedQuarter: 0
+    bakedFlip: 0
+  - node: step_71_01_12_01_03
+    quarter: 0
+    flip: 0
+    pitchOffsetDeg: -15
+    yawOffsetDeg: 0
+    manualOverride: 1
+    bakedQuarter: 0
+    bakedFlip: 0
+  - node: step_71_01_12_01
+    quarter: 0
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: -15
+    manualOverride: 1
+    bakedQuarter: 0
+    bakedFlip: 0
+  - node: step_71_01_13
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: -15
+    manualOverride: 1
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_71_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: -15
+    manualOverride: 1
+    bakedQuarter: 3
+    bakedFlip: 0
+  - node: step_72_01_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: -15
+    manualOverride: 1
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_72_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_73_01_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: -15
+    yawOffsetDeg: 15
+    manualOverride: 1
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_73_01_02
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: -15
+    yawOffsetDeg: 15
+    manualOverride: 1
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_73_01
+    quarter: 2
+    flip: 0
+    pitchOffsetDeg: -15
+    yawOffsetDeg: 15
+    manualOverride: 1
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_74_01_01
+    quarter: 0
+    flip: 0
+    pitchOffsetDeg: -15
+    yawOffsetDeg: 15
+    manualOverride: 1
+    bakedQuarter: 0
+    bakedFlip: 0
+  - node: step_74_01_02
+    quarter: 0
+    flip: 0
+    pitchOffsetDeg: -15
+    yawOffsetDeg: 15
+    manualOverride: 1
+    bakedQuarter: 0
+    bakedFlip: 0
+  - node: step_74_01
+    quarter: 0
+    flip: 0
+    pitchOffsetDeg: -15
+    yawOffsetDeg: 15
+    manualOverride: 1
+    bakedQuarter: 0
+    bakedFlip: 0
+  - node: step_75_01_01
+    quarter: 0
+    flip: 0
+    pitchOffsetDeg: -15
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 0
+    bakedFlip: 0
+  - node: step_75_01_02
+    quarter: 0
+    flip: 0
+    pitchOffsetDeg: -15
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 0
+    bakedFlip: 0
+  - node: step_75_02_01
+    quarter: 0
+    flip: 0
+    pitchOffsetDeg: -15
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 0
+    bakedFlip: 0
+  - node: step_75_02_02
+    quarter: 0
+    flip: 0
+    pitchOffsetDeg: -15
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 0
+    bakedFlip: 0
+  - node: step_75_01
+    quarter: 0
+    flip: 0
+    pitchOffsetDeg: -15
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 0
+    bakedFlip: 0
+  - node: step_75_02
+    quarter: 0
+    flip: 0
+    pitchOffsetDeg: -15
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 0
+    bakedFlip: 0
+  - node: step_76_01_01
+    quarter: 1
+    flip: 0
+    pitchOffsetDeg: -15
+    yawOffsetDeg: 0
+    manualOverride: 1
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_76_01_02
+    quarter: 1
+    flip: 0
+    pitchOffsetDeg: -15
+    yawOffsetDeg: 0
+    manualOverride: 1
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_76_01_03
+    quarter: 1
+    flip: 0
+    pitchOffsetDeg: -15
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 1
+    bakedFlip: 0
+  - node: step_76_02_01
+    quarter: 1
+    flip: 0
+    pitchOffsetDeg: -15
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 1
+    bakedFlip: 0
+  - node: step_76_02_02
+    quarter: 1
+    flip: 0
+    pitchOffsetDeg: -15
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 1
+    bakedFlip: 0
+  - node: step_76_02_03
+    quarter: 1
+    flip: 0
+    pitchOffsetDeg: -15
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 1
+    bakedFlip: 0
+  - node: step_76_01
+    quarter: 1
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 1
+    bakedQuarter: 2
+    bakedFlip: 0
+  - node: step_76_02
+    quarter: 1
+    flip: 0
+    pitchOffsetDeg: 0
+    yawOffsetDeg: 0
+    manualOverride: 0
+    bakedQuarter: 1
+    bakedFlip: 0

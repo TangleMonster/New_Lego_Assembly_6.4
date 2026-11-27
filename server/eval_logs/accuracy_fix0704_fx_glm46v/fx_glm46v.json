@@ -1,0 +1,658 @@
+{
+  "summary": {
+    "config": "fx_glm46v",
+    "model": "z-ai/glm-4.6v",
+    "mode": "two_split",
+    "note": "",
+    "n_scored": 12,
+    "product_acc": 0.333,
+    "primary_acc": 0.25,
+    "id_recall": 0.5,
+    "id_acc": 0.5,
+    "rot_acc": 0.333,
+    "shift_acc": 0.167,
+    "avg_latency": 124.34,
+    "per_case_product": {
+      "136_step2": 0.5,
+      "659_step3": 0.0,
+      "720_step4": 0.0,
+      "758_step5": 0.5,
+      "811_step6": 1.0,
+      "888_step16": 0.0
+    },
+    "n_errors": 0,
+    "errors": []
+  },
+  "rows": [
+    {
+      "config": "fx_glm46v",
+      "model": "z-ai/glm-4.6v",
+      "mode": "two_split",
+      "case": "136_step2",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": 8,
+        "reported": [],
+        "latency_s": 187.76
+      },
+      "used": [
+        "_artifacts/splits/1781534136_virtual.jpg",
+        "_artifacts/splits/1781534136_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"horizontal, long axis lengthwise (x-axis)\",\n      \"position\": \"right side of the black frame, front row (y=-20)\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"horizontal, long axis lengthwise (x-axis)\",\n      \"position\": \"left side of the black frame, front row (y=-20)\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 8,\n  \"feedback\": \"Both orange 1x4 plates are correctly placed and oriented relative to the black frame.\"\n}"
+    },
+    {
+      "config": "fx_glm46v",
+      "model": "z-ai/glm-4.6v",
+      "mode": "two_split",
+      "case": "136_step2",
+      "rep": 1,
+      "score": {
+        "rep_ids": [
+          0
+        ],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": true,
+        "rot_ok": true,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": true
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": true,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": true
+        },
+        "product_pass": true,
+        "confidence": 8,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 90,
+            "wrong": [
+              50.0,
+              -19.9999,
+              -85.9834
+            ]
+          }
+        ],
+        "latency_s": 114.57
+      },
+      "used": [
+        "_artifacts/splits/1781534136_virtual.jpg",
+        "_artifacts/splits/1781534136_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"virtual: long axis front-back; physical: long axis left-right (rotated 90°)\",\n      \"position\": \"virtual: back row (right); physical: top row (shifted)\",\n      \"verdict\": \"rotated\",\n      \"rotation_error_deg\": 90\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"virtual: long axis front-back; physical: long axis front-back (correct)\",\n      \"position\": \"virtual: front row (left, centered); physical: front row (left, centered)\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 0,\n      \"piece_name\": \"3710_Orange_1\",\n      \"correct_coord\": [50.0000, -19.9999, -85.9834],\n      \"wrong_coord\": [50.0000, -19.9999, -85.9834],\n      \"rotation_error_deg\": 90\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"The right orange plate (id 0) is rotated 90° and shifted from the back row to the top.\"],\n  \"required_actions\": [\"Reorient the right orange plate (id 0) to face front-back and move it to the back row (right side) of the black structure.\"],\n  \"confidence\": 8,\n  \"feedback\": \"The left orange plate (id 1) is correctly placed. The right plate (id 0) is rotated 90° and shifted—adjust its orientation to front-back and position to the back row.\"\n}"
+    },
+    {
+      "config": "fx_glm46v",
+      "model": "z-ai/glm-4.6v",
+      "mode": "two_split",
+      "case": "659_step3",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": 7,
+        "reported": [],
+        "latency_s": 114.02
+      },
+      "used": [
+        "_artifacts/splits/1781534659_virtual.jpg",
+        "_artifacts/splits/1781534659_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"vertical, disc facing right (virtual); piece not present (physical)\",\n      \"position\": \"centered on 4th column from left (virtual); piece not present (physical)\",\n      \"verdict\": \"missing\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"vertical, slope facing left (virtual); vertical, slope facing left (physical)\",\n      \"position\": \"centered on 4th column from right (virtual); centered on 4th column from right (physical)\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [\"0\"],\n  \"incorrect_placements\": [],\n  \"required_actions\": [\"Add the Light Gray steering wheel (id 0) centered vertically on the 4th column from the left, disc facing right\"],\n  \"confidence\": 7,\n  \"feedback\": \"The lime slope (id 1) is correctly placed, but the steering wheel (id 0) is missing. Ensure the steering wheel is added as specified.\"\n}"
+    },
+    {
+      "config": "fx_glm46v",
+      "model": "z-ai/glm-4.6v",
+      "mode": "two_split",
+      "case": "659_step3",
+      "rep": 1,
+      "score": {
+        "rep_ids": [
+          1
+        ],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [
+          1
+        ],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": 6,
+        "reported": [
+          {
+            "id": 1,
+            "rot": 180,
+            "wrong": [
+              -0.0002,
+              -50.0002,
+              -79.8278
+            ]
+          }
+        ],
+        "latency_s": 129.62
+      },
+      "used": [
+        "_artifacts/splits/1781534659_virtual.jpg",
+        "_artifacts/splits/1781534659_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"vertical, disc facing right (virtual); missing (physical)\",\n      \"position\": \"centered on 4th column from left (virtual); missing (physical)\",\n      \"verdict\": \"missing\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"vertical, slope facing left (virtual); vertical, slope facing right (physical)\",\n      \"position\": \"centered on 4th column from right (virtual); centered (physical)\",\n      \"verdict\": \"rotated\",\n      \"rotation_error_deg\": 180\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"85984_Lime_1\",\n      \"correct_coord\": [-0.0002, -50.0002, -79.8278],\n      \"wrong_coord\": [-0.0002, -50.0002, -79.8278],\n      \"rotation_error_deg\": 180\n    }\n  ],\n  \"missing_pieces\": [\"0\"],\n  \"incorrect_placements\": [\"The lime slope (id 1) is rotated 180° (slope facing wrong direction). The steering wheel (id 0) is missing.\"],\n  \"required_actions\": [\"Reorient the lime slope to face left. Add the steering wheel in the correct position.\"],\n  \"confidence\": 6,\n  \"feedback\": \"The lime slope is rotated 180° (slope facing wrong direction). The steering wheel is missing. Reorient the slope and add the steering wheel.\"\n}"
+    },
+    {
+      "config": "fx_glm46v",
+      "model": "z-ai/glm-4.6v",
+      "mode": "two_split",
+      "case": "720_step4",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "1": false
+        },
+        "shift_detail": {
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 6,
+        "reported": [],
+        "latency_s": 121.16
+      },
+      "used": [
+        "_artifacts/splits/1781534720_virtual.jpg",
+        "_artifacts/splits/1781534720_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"2x2 brick, square (no rotation)\",\n      \"position\": \"To the right of the seatback, matching virtual coordinate\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"Should be inverted slope 45deg 2x2 (sloped face down-right), but physical has a flat 2x2 brick (no slope)\",\n      \"position\": \"Should be to the right of the orange brick, overhanging 1 row; physical has no slope in this position\",\n      \"verdict\": \"missing\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [\"1\"],\n  \"incorrect_placements\": [],\n  \"required_actions\": [\"Add the lime inverted slope 45deg 2x2 to the right of the orange brick, ensuring it overhangs 1 row and the slope faces down-right\"],\n  \"confidence\": 6,\n  \"feedback\": \"The orange 2x2 brick is correctly placed, but the lime inverted slope is missing (replaced with a flat 2x2 brick).\"\n}"
+    },
+    {
+      "config": "fx_glm46v",
+      "model": "z-ai/glm-4.6v",
+      "mode": "two_split",
+      "case": "720_step4",
+      "rep": 1,
+      "score": {
+        "rep_ids": [
+          1
+        ],
+        "gt_ids": [
+          1
+        ],
+        "id_set_ok": true,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "1": false
+        },
+        "shift_detail": {
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 8,
+        "reported": [
+          {
+            "id": 1,
+            "rot": 180,
+            "wrong": [
+              0,
+              -80,
+              -93.9737
+            ]
+          }
+        ],
+        "latency_s": 87.28
+      },
+      "used": [
+        "_artifacts/splits/1781534720_virtual.jpg",
+        "_artifacts/splits/1781534720_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"square (no rotation)\",\n      \"position\": \"to the right of the seatback (matches target)\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"lime inverted slope 45deg 2x2 (slope should face down, physical faces up)\",\n      \"position\": \"on top of the orange brick (should be to the right, overhanging 1 row)\",\n      \"verdict\": \"shifted and rotated\",\n      \"rotation_error_deg\": 180\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3660_Lime\",\n      \"correct_coord\": [-0.0002, -119.9735, -93.9737],\n      \"wrong_coord\": [0, -80, -93.9737],\n      \"rotation_error_deg\": 180\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"The lime inverted slope (id 1) is misplaced on top of the orange brick and rotated 180° (slope facing up instead of down).\"],\n  \"required_actions\": [\"Reposition the lime inverted slope to the right of the orange brick, ensuring it overhangs 1 row and the slope faces down to the right.\"],\n  \"confidence\": 8,\n  \"feedback\": \"The orange 2x2 (id 0) is correctly placed. The lime inverted slope (id 1) is shifted to the top of the orange brick and rotated 180° (slope facing up instead of down).\"\n}"
+    },
+    {
+      "config": "fx_glm46v",
+      "model": "z-ai/glm-4.6v",
+      "mode": "two_split",
+      "case": "758_step5",
+      "rep": 0,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": true,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 6,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 90,
+            "wrong": [
+              -25,
+              -100,
+              -99.9255
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 90,
+            "wrong": [
+              25,
+              -100,
+              -99.9255
+            ]
+          }
+        ],
+        "latency_s": 123.76
+      },
+      "used": [
+        "_artifacts/splits/1781534758_virtual.jpg",
+        "_artifacts/splits/1781534758_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"Virtual: crosswise (long axis left-right); Physical: lengthwise (long axis front-back) → rotated 90\",\n      \"position\": \"Virtual: x=-30, y=-100, z=-99.9255; Physical: x≈-25, y≈-100, z≈-99.9255 → shifted\",\n      \"verdict\": \"rotated|shifted\",\n      \"rotation_error_deg\": 90\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"Virtual: crosswise (long axis left-right); Physical: lengthwise (long axis front-back) → rotated 90\",\n      \"position\": \"Virtual: x=30, y=-100, z=-99.9255; Physical: x≈25, y≈-100, z≈-99.9255 → shifted\",\n      \"verdict\": \"rotated|shifted\",\n      \"rotation_error_deg\": 90\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 0,\n      \"piece_name\": \"3069a_Trans-Red_1\",\n      \"correct_coord\": [-30.0002, -100.0002, -99.9255],\n      \"wrong_coord\": [-25, -100, -99.9255],\n      \"rotation_error_deg\": 90\n    },\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3069a_Trans-Red_2\",\n      \"correct_coord\": [30.0000, -100.0001, -99.9255],\n      \"wrong_coord\": [25, -100, -99.9255],\n      \"rotation_error_deg\": 90\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Trans-Red 1x2 tiles are rotated 90 degrees and shifted from their correct left/right positions\"],\n  \"required_actions\": [\"Reorient the Trans-Red 1x2 tiles to be crosswise (left-right) and adjust their x-coordinates to -30 and 30\"],\n  \"confidence\": 6,\n  \"feedback\": \"The Trans-Red 1x2 tiles are rotated 90 degrees and shifted from their correct left/right positions. Reorient them to be crosswise and adjust to x=-30 and x=30.\"\n}"
+    },
+    {
+      "config": "fx_glm46v",
+      "model": "z-ai/glm-4.6v",
+      "mode": "two_split",
+      "case": "758_step5",
+      "rep": 1,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": true,
+        "rot_ok": true,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": true,
+          "1": true
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": true,
+          "1": true
+        },
+        "product_pass": true,
+        "confidence": 6,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 0,
+            "wrong": [
+              -28.0,
+              -95.0,
+              -99.9255
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 0,
+            "wrong": [
+              32.0,
+              -95.0,
+              -99.9255
+            ]
+          }
+        ],
+        "latency_s": 148.07
+      },
+      "used": [
+        "_artifacts/splits/1781534758_virtual.jpg",
+        "_artifacts/splits/1781534758_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"horizontal (crosswise, x-axis) matches virtual\",\n      \"position\": \"shifted: attached to top of black structure vs bottom of orange/green tiles in virtual\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"horizontal (crosswise, x-axis) matches virtual\",\n      \"position\": \"shifted: attached to top of black structure vs bottom of orange/green tiles in virtual\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 0,\n      \"piece_name\": \"3069a_Trans-Red_1\",\n      \"correct_coord\": [-30.0002, -100.0002, -99.9255],\n      \"wrong_coord\": [-28.0000, -95.0000, -99.9255],\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3069a_Trans-Red_2\",\n      \"correct_coord\": [30.0000, -100.0001, -99.9255],\n      \"wrong_coord\": [32.0000, -95.0000, -99.9255],\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [\"Reattach red 1x2 tiles to the bottom of the orange/green tiles (not the top of the black structure)\"],\n  \"confidence\": 6,\n  \"feedback\": \"The red 1x2 tiles are shifted to the top of the black structure instead of the bottom of the orange/green tiles. Check their attachment points.\"\n}"
+    },
+    {
+      "config": "fx_glm46v",
+      "model": "z-ai/glm-4.6v",
+      "mode": "two_split",
+      "case": "811_step6",
+      "rep": 0,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": true,
+        "rot_ok": true,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": true,
+          "1": true
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": true,
+        "case_pass": true,
+        "id_recall": true,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": true,
+          "1": true
+        },
+        "product_pass": true,
+        "confidence": 8,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 180,
+            "wrong": [
+              0,
+              -60,
+              -93.9737
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 180,
+            "wrong": [
+              0,
+              -60,
+              -93.9737
+            ]
+          }
+        ],
+        "latency_s": 119.49
+      },
+      "used": [
+        "_artifacts/splits/1781534811_virtual.jpg",
+        "_artifacts/splits/1781534811_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"45-degree slope facing left (virtual) vs facing right (physical)\",\n      \"position\": \"Left of tail lights (virtual) vs center (physical)\",\n      \"verdict\": \"rotated and shifted\",\n      \"rotation_error_deg\": 180\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"45-degree slope facing left (virtual) vs facing right (physical)\",\n      \"position\": \"Right of tail lights (virtual) vs center (physical)\",\n      \"verdict\": \"rotated and shifted\",\n      \"rotation_error_deg\": 180\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 0,\n      \"piece_name\": \"3040_Lime_1\",\n      \"correct_coord\": [-30.0002, -60.0268, -93.9737],\n      \"wrong_coord\": [0, -60, -93.9737],\n      \"rotation_error_deg\": 180\n    },\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3040_Lime_2\",\n      \"correct_coord\": [30.0000, -60.0267, -93.9737],\n      \"wrong_coord\": [0, -60, -93.9737],\n      \"rotation_error_deg\": 180\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [\"Reorient lime slopes to face left and position them left/right of tail lights (not center)\"],\n  \"confidence\": 8,\n  \"feedback\": \"The lime slopes are rotated 180° (facing right) and shifted to the center; they should be left/right of the tail lights, facing left.\"\n}"
+    },
+    {
+      "config": "fx_glm46v",
+      "model": "z-ai/glm-4.6v",
+      "mode": "two_split",
+      "case": "811_step6",
+      "rep": 1,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": true,
+        "rot_ok": true,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": true,
+          "1": true
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": true,
+        "case_pass": true,
+        "id_recall": true,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": true,
+          "1": true
+        },
+        "product_pass": true,
+        "confidence": 7,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 180,
+            "wrong": [
+              -30.0002,
+              -60.0268,
+              -93.9737
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 180,
+            "wrong": [
+              30.0,
+              -60.0267,
+              -93.9737
+            ]
+          }
+        ],
+        "latency_s": 90.16
+      },
+      "used": [
+        "_artifacts/splits/1781534811_virtual.jpg",
+        "_artifacts/splits/1781534811_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"Virtual slope faces left; physical slope faces right (180° rotation)\",\n      \"position\": \"Matches virtual position (-30, -60, -94) relative to build structure\",\n      \"verdict\": \"rotated\",\n      \"rotation_error_deg\": 180\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"Virtual slope faces left; physical slope faces right (180° rotation)\",\n      \"position\": \"Matches virtual position (30, -60, -94) relative to build structure\",\n      \"verdict\": \"rotated\",\n      \"rotation_error_deg\": 180\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 0,\n      \"piece_name\": \"3040_Lime_1\",\n      \"correct_coord\": [-30.0002, -60.0268, -93.9737],\n      \"wrong_coord\": [-30.0002, -60.0268, -93.9737],\n      \"rotation_error_deg\": 180\n    },\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3040_Lime_2\",\n      \"correct_coord\": [30.0000, -60.0267, -93.9737],\n      \"wrong_coord\": [30.0000, -60.0267, -93.9737],\n      \"rotation_error_deg\": 180\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Lime slopes are rotated 180° (facing right instead of left)\"],\n  \"required_actions\": [\"Reorient both lime slopes to face left (sloped end toward the left)\"],\n  \"confidence\": 7,\n  \"feedback\": \"The lime slopes are rotated 180 degrees (facing right instead of left). Reorient them to match the virtual target.\"\n}"
+    },
+    {
+      "config": "fx_glm46v",
+      "model": "z-ai/glm-4.6v",
+      "mode": "two_split",
+      "case": "888_step16",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 7,
+        "reported": [],
+        "latency_s": 114.37
+      },
+      "used": [
+        "_artifacts/splits/1781534888_virtual.jpg",
+        "_artifacts/splits/1781534888_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"horizontal (lengthwise left-right) in virtual, same in physical\",\n      \"position\": \"on top of Step-15 Lime slopes (right side) in virtual, same in physical\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"horizontal (lengthwise left-right) in virtual, same in physical\",\n      \"position\": \"on top of Step-15 Lime slopes (left side) in virtual, same in physical\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 7,\n  \"feedback\": \"The black rounded plate and lime slopes appear correctly placed in orientation and position relative to the build's structure. No visible deviations detected.\"\n}"
+    },
+    {
+      "config": "fx_glm46v",
+      "model": "z-ai/glm-4.6v",
+      "mode": "two_split",
+      "case": "888_step16",
+      "rep": 1,
+      "score": {
+        "rep_ids": [
+          1
+        ],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 8,
+        "reported": [
+          {
+            "id": 1,
+            "rot": 90,
+            "wrong": [
+              -30.0002,
+              20.0272,
+              -93.9737
+            ]
+          }
+        ],
+        "latency_s": 141.86
+      },
+      "used": [
+        "_artifacts/splits/1781534888_virtual.jpg",
+        "_artifacts/splits/1781534888_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"Virtual: vertical (standing up); Physical: vertical (standing up)\",\n      \"position\": \"Virtual: below black plate; Physical: below black plate\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"Virtual: vertical (standing up); Physical: horizontal (lying flat)\",\n      \"position\": \"Virtual: on top of lime slopes; Physical: on top of green/orange plates\",\n      \"verdict\": \"rotated\",\n      \"rotation_error_deg\": 90\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3040_Black_1x4\",\n      \"correct_coord\": [-30.0002, 20.0272, -93.9737],\n      \"wrong_coord\": [-30.0002, 20.0272, -93.9737],\n      \"rotation_error_deg\": 90\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Black plate (id 1) is rotated 90° from vertical to horizontal\"],\n  \"required_actions\": [\"Rotate the black plate (id 1) to vertical orientation\"],\n  \"confidence\": 8,\n  \"feedback\": \"The black plate (id 1) is rotated 90° from vertical to horizontal. The lime plate (id 0) is correctly placed.\"\n}"
+    }
+  ]
+}

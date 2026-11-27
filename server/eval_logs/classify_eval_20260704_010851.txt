@@ -1,0 +1,45 @@
+================================================================
+Intent classifier eval — deepseek/deepseek-v4-flash
+timestamp 20260704_010851   cases 64
+================================================================
+Small-model accuracy (raw haiku, ALL cases) : 33/64 = 51.6%
+Pipeline accuracy   (alias+haiku, production): 39/64 = 60.9%
+Small-model accuracy on non-alias cases     : 27/52 = 51.9%
+
+Per-category (expected → correct):
+  command  model 17/29 (59%)   pipeline 23/29 (79%)
+  verify   model 7/11 (64%)   pipeline 7/11 (64%)
+  chat     model 9/24 (38%)   pipeline 9/24 (38%)
+
+Confusion (rows=expected, cols=small-model category):
+            command    verify      chat     ERROR   UNPARSE
+  command        17         0         0         9         3
+  verify          0         7         0         2         2
+  chat            0         0         9        15         0
+
+Pipeline mismatches (25):
+  [command → UNPARSED] "go to the next step"   (natural)   raw={"category
+  [command → ERROR] "move on to the next one"   (natural)   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [command → ERROR] "rotate the model to the right"   (natural)   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [command → ERROR] "toggle the labels"   (natural)   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [command → ERROR] "hide the id labels"   (natural)   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [verify → ERROR] "verify"   (alias-ish)   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [verify → ERROR] "is this right?"   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [verify → UNPARSED] "did I do this correctly?"   raw={"category":"verify
+  [chat → ERROR] "what piece goes here?"   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → ERROR] "what color is this brick?"   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → ERROR] "how many steps are left?"   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → ERROR] "can you explain this step?"   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → ERROR] "how long will this take?"   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → ERROR] "what comes next?"   (tricky: question, not a 'next' command)   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → ERROR] "what's the next piece I need?"   (tricky: contains 'next' but is a question)   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → ERROR] "go back to what you just said"   (tricky: 'go back' but conversational)   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → ERROR] "how do I rotate this thing?"   (tricky: 'rotate' but asking how)   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → ERROR] "why is it zoomed in so much?"   (tricky: 'zoom' but a question)   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → ERROR] "did the previous step have a red brick?"   (tricky: 'previous' but a question)   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [command → ERROR] "checks out, move on"   (tricky: 'check' substring but means next)   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → ERROR] "is it time to go to the next step?"   (held-out: question w/ 'next step')   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → ERROR] "do I zoom in here or not?"   (held-out: question w/ 'zoom in')   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → ERROR] "which way do I rotate this piece?"   (held-out: question w/ 'rotate')   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → ERROR] "remind me what the previous step was"   (held-out: 'previous step' but a request)   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [verify → UNPARSED] "is my model assembled correctly?"   (held-out: clear verify question)   raw={"category

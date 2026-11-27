@@ -1,0 +1,264 @@
+{
+  "summary": {
+    "model": "qwen/qwen3-vl-30b-a3b-instruct",
+    "n": 10,
+    "judge_avg": 4.0,
+    "style_pass": 1.0,
+    "lang_match": 1.0,
+    "halluc_rate": 0.2,
+    "avg_latency": 2.0,
+    "errors": 0
+  },
+  "rows": [
+    {
+      "model": "qwen/qwen3-vl-30b-a3b-instruct",
+      "step": 2,
+      "lang": "en",
+      "with_image": true,
+      "question": "What piece do I need for this step?",
+      "rep": 0,
+      "reply": "You need two orange 1x4 plates for this step.",
+      "error": "",
+      "latency_s": 1.05,
+      "instructions": "Step 2.\nParts: Orange plate 1x4 x2.\nInstruction: Both horizontal: one centered on the front protruding 4-stud row, the other front-back symmetric on the back row; the central well stays exposed.",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 5,
+        "hallucination": false,
+        "comment": "The reply correctly identifies the exact pieces needed (two orange 1x4 plates) as specified in the instruction text."
+      }
+    },
+    {
+      "model": "qwen/qwen3-vl-30b-a3b-instruct",
+      "step": 3,
+      "lang": "en",
+      "with_image": true,
+      "question": "Where exactly does the steering wheel go?",
+      "rep": 0,
+      "reply": "The steering wheel goes vertical and centered on the 4th column from the left, with the disc facing right.",
+      "error": "",
+      "latency_s": 1.89,
+      "instructions": "Step 3.\nParts: Lime smooth slope 1x2x2/3 x1; Light Gray steering wheel on 1x2 plate x1.\nInstruction: Steering wheel: vertical, centered, on the 4th column from the left, disc facing right. Lime smooth slope (seatback): vertical, centered, on the 4th column from the right, slope facing left. 2 empty columns between them. Locks head=left, tail=right.",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 5,
+        "hallucination": false,
+        "comment": "The reply accurately and completely describes the steering wheel placement directly from the instruction text."
+      }
+    },
+    {
+      "model": "qwen/qwen3-vl-30b-a3b-instruct",
+      "step": 5,
+      "lang": "en",
+      "with_image": true,
+      "question": "Does the orientation of these bricks matter?",
+      "rep": 0,
+      "reply": "Yes, the orientation matters—place the trans-red 1x2 tiles horizontally on the 2-high studs behind the Step-4 pieces, and mirror them front-back for the tail lights.",
+      "error": "",
+      "latency_s": 1.98,
+      "instructions": "Step 5.\nParts: Trans-Red flat tile 1x2 x2.\nInstruction: One horizontal on the 2 high studs behind the Step-4 pieces; another front-back symmetric at the front. Two tail lights, mirrored front-back.",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 4,
+        "hallucination": false,
+        "comment": "The reply correctly confirms orientation matters and accurately describes the horizontal placement and front-back mirroring from the instruction text."
+      }
+    },
+    {
+      "model": "qwen/qwen3-vl-30b-a3b-instruct",
+      "step": 16,
+      "lang": "en",
+      "with_image": true,
+      "question": "I can't find the piece for this step, what does it look like?",
+      "rep": 0,
+      "reply": "It's a black rounded plate that's 1x4, same as the one you used in Step 7. It's a flat piece with rounded edges, and it goes vertically on top of the two lime slopes and the rightmost column of the hood.",
+      "error": "",
+      "latency_s": 4.18,
+      "instructions": "Step 16.\nParts: Black rounded plate 1x4 x1 (same part as Step 7).\nInstruction: Vertical, on top of the two Step-15 Lime slopes plus the hood rightmost column. (Same part as Step 7.)",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 5,
+        "hallucination": false,
+        "comment": "The reply accurately describes the piece as a black rounded 1x4 plate with rounded edges, correctly references Step 7 as a prior example, and matches the instruction text fully."
+      }
+    },
+    {
+      "model": "qwen/qwen3-vl-30b-a3b-instruct",
+      "step": 6,
+      "lang": "en",
+      "with_image": false,
+      "question": "What does this step add to the car?",
+      "rep": 0,
+      "reply": "This step adds two lime-colored 45-degree slopes on the lower side of the car, just left of the tail lights, creating a symmetrical front-back design that gives the car a more detailed and dynamic look.",
+      "error": "",
+      "latency_s": 2.05,
+      "instructions": "Step 6.\nParts: Lime slope 45deg 2x1 x2.\nInstruction: Two horizontal, to the left of the tail lights on a lower level, slopes facing left; one front, one back (front-back symmetric).",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 5,
+        "hallucination": false,
+        "comment": "The reply accurately describes the lime 45-degree slopes placed to the left of the tail lights at a lower level with front-back symmetry, matching the instruction text well."
+      }
+    },
+    {
+      "model": "qwen/qwen3-vl-30b-a3b-instruct",
+      "step": 10,
+      "lang": "en",
+      "with_image": false,
+      "question": "I'm confused, can you explain this step more simply?",
+      "rep": 0,
+      "reply": "Sure! Place one orange 1x2 jumper plate vertically on top of the two slopes from Step 9. Then, place the second orange jumper plate to the right of the first one, but on a lower level, centered with the first one. Make sure it's aligned properly.",
+      "error": "",
+      "latency_s": 2.26,
+      "instructions": "Step 10.\nParts: Orange jumper plate 1x2 (1 center stud) x2.\nInstruction: One vertical on top of the two Step-9 slopes; the other vertical, centered, to the right of the first on a lower level. (PDF camera to LeftRear; judge by the fixed frame.)",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 4,
+        "hallucination": false,
+        "comment": "The reply accurately restates the instruction in simpler terms without adding unsupported specifics, though it could clarify what 'lower level' means more concretely."
+      }
+    },
+    {
+      "model": "qwen/qwen3-vl-30b-a3b-instruct",
+      "step": 4,
+      "lang": "en",
+      "with_image": false,
+      "question": "How many steps are left?",
+      "rep": 0,
+      "reply": "There are 6 steps left.",
+      "error": "",
+      "latency_s": 1.97,
+      "instructions": "Step 4.\nParts: Orange brick 2x2 x1; Lime inverted slope 45deg 2x2 x1.\nInstruction: Orange 2x2 brick to the right of the seatback. Lime inverted slope to the right of the orange brick, overhanging 1 row to the right with its slope hanging down to the right.",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 1,
+        "hallucination": true,
+        "comment": "The instruction text contains no information about total steps or remaining steps, so claiming '6 steps left' is a hallucination."
+      }
+    },
+    {
+      "model": "qwen/qwen3-vl-30b-a3b-instruct",
+      "step": 2,
+      "lang": "en",
+      "with_image": false,
+      "question": "What comes after this step?",
+      "rep": 0,
+      "reply": "After this step, you'll add two red 1x2 bricks on top of the orange plates, one on each side, centered on the front and back rows.",
+      "error": "",
+      "latency_s": 0.8,
+      "instructions": "Step 2.\nParts: Orange plate 1x4 x2.\nInstruction: Both horizontal: one centered on the front protruding 4-stud row, the other front-back symmetric on the back row; the central well stays exposed.",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 1,
+        "hallucination": true,
+        "comment": "The assistant fabricates the next step entirely (red 1x2 bricks), which is not supported by the provided instruction text."
+      }
+    },
+    {
+      "model": "qwen/qwen3-vl-30b-a3b-instruct",
+      "step": 1,
+      "lang": "zh",
+      "with_image": false,
+      "question": "我们从哪里开始拼？",
+      "rep": 0,
+      "reply": "我们从第一步开始，把黑色的6x10车底板平放，长边水平，前后各有4个轴连接器，前面和后面各有一排突出的4孔。先放好这个底板，后面步骤再装车头和车尾。",
+      "error": "",
+      "latency_s": 2.44,
+      "instructions": "Step 1.\nParts: Black vehicle base 6x10 (4 connectors) x1.\nInstruction: Lay the 6x10 base with its long axis horizontal, the 4 axle connectors to the front and back; front and back each have a protruding 4-stud row. Head/tail are set at Step 3.",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 5,
+        "hallucination": false,
+        "comment": "The reply accurately summarizes Step 1 instructions in Chinese, correctly describing the black 6x10 base placement with horizontal long axis, 4 axle connectors front and back, and protruding 4-stud rows."
+      }
+    },
+    {
+      "model": "qwen/qwen3-vl-30b-a3b-instruct",
+      "step": 3,
+      "lang": "zh",
+      "with_image": true,
+      "question": "方向盘应该装在哪个位置？",
+      "rep": 0,
+      "reply": "方向盘应该装在第4列从左数的位置，垂直放置，盘面朝右。",
+      "error": "",
+      "latency_s": 1.39,
+      "instructions": "Step 3.\nParts: Lime smooth slope 1x2x2/3 x1; Light Gray steering wheel on 1x2 plate x1.\nInstruction: Steering wheel: vertical, centered, on the 4th column from the left, disc facing right. Lime smooth slope (seatback): vertical, centered, on the 4th column from the right, slope facing left. 2 empty columns between them. Locks head=left, tail=right.",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 5,
+        "hallucination": false,
+        "comment": "The reply correctly states the steering wheel goes in the 4th column from the left, vertical, with the disc facing right, matching the instruction exactly."
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+================================================================
+Intent classifier eval — bytedance-seed/seed-1.6-flash
+timestamp 20260704_005914   cases 64
+================================================================
+Small-model accuracy (raw haiku, ALL cases) : 62/64 = 96.9%
+Pipeline accuracy   (alias+haiku, production): 62/64 = 96.9%
+Small-model accuracy on non-alias cases     : 50/52 = 96.2%
+
+Per-category (expected → correct):
+  command  model 29/29 (100%)   pipeline 29/29 (100%)
+  verify   model 11/11 (100%)   pipeline 11/11 (100%)
+  chat     model 22/24 (92%)   pipeline 22/24 (92%)
+
+Confusion (rows=expected, cols=small-model category):
+            command    verify      chat     ERROR   UNPARSE
+  command        29         0         0         0         0
+  verify          0        11         0         0         0
+  chat            2         0        22         0         0
+
+Pipeline mismatches (2):
+  [chat → command] "go back to what you just said"   (tricky: 'go back' but conversational)   raw={"category":"command","action":"prev"}
+  [chat → command] "remind me what the previous step was"   (held-out: 'previous step' but a request)   raw={"category":"command","action":"prev"}

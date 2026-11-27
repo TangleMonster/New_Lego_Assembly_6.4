@@ -1,0 +1,228 @@
+{
+  "timestamp": "20260704_domestic",
+  "git_commit": "07c8c12",
+  "reps": 2,
+  "temperature": 0.0,
+  "groups": [
+    "domestic"
+  ],
+  "cases": [
+    "136_step2",
+    "659_step3",
+    "720_step4",
+    "758_step5",
+    "811_step6",
+    "888_step16"
+  ],
+  "summaries": [
+    {
+      "config": "ts_sonnet46",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "two_split",
+      "note": "reference: the blocked-in-CN production model",
+      "n_scored": 12,
+      "product_acc": 0.167,
+      "primary_acc": 0.167,
+      "id_recall": 0.25,
+      "id_acc": 0.25,
+      "rot_acc": 0.167,
+      "shift_acc": 0.333,
+      "avg_latency": 15.64,
+      "per_case_product": {
+        "136_step2": 0.0,
+        "659_step3": 0.0,
+        "720_step4": 1.0,
+        "758_step5": 0.0,
+        "811_step6": 0.0,
+        "888_step16": 0.0
+      },
+      "errors": []
+    },
+    {
+      "config": "ts_qwen3vl235",
+      "model": "qwen/qwen3-vl-235b-a22b-instruct",
+      "mode": "two_split",
+      "note": "Alibaba flagship VL → DashScope",
+      "n_scored": 12,
+      "product_acc": 0.167,
+      "primary_acc": 0.0,
+      "id_recall": 0.167,
+      "id_acc": 0.0,
+      "rot_acc": 0.167,
+      "shift_acc": 0.167,
+      "avg_latency": 7.98,
+      "per_case_product": {
+        "136_step2": 0.0,
+        "659_step3": 0.0,
+        "720_step4": 1.0,
+        "758_step5": 0.0,
+        "811_step6": 0.0,
+        "888_step16": 0.0
+      },
+      "errors": []
+    },
+    {
+      "config": "ts_qwen3vl30",
+      "model": "qwen/qwen3-vl-30b-a3b-instruct",
+      "mode": "two_split",
+      "note": "Alibaba mid VL (latency-friendly) → DashScope",
+      "n_scored": 12,
+      "product_acc": 0.0,
+      "primary_acc": 0.0,
+      "id_recall": 0.0,
+      "id_acc": 0.0,
+      "rot_acc": 0.0,
+      "shift_acc": 0.167,
+      "avg_latency": 4.03,
+      "per_case_product": {
+        "136_step2": 0.0,
+        "659_step3": 0.0,
+        "720_step4": 0.0,
+        "758_step5": 0.0,
+        "811_step6": 0.0,
+        "888_step16": 0.0
+      },
+      "errors": []
+    },
+    {
+      "config": "ts_glm46v",
+      "model": "z-ai/glm-4.6v",
+      "mode": "two_split",
+      "note": "Zhipu latest VL → bigmodel.cn",
+      "n_scored": 12,
+      "product_acc": 0.0,
+      "primary_acc": 0.0,
+      "id_recall": 0.0,
+      "id_acc": 0.0,
+      "rot_acc": 0.0,
+      "shift_acc": 0.167,
+      "avg_latency": 75.81,
+      "per_case_product": {
+        "136_step2": 0.0,
+        "659_step3": 0.0,
+        "720_step4": 0.0,
+        "758_step5": 0.0,
+        "811_step6": 0.0,
+        "888_step16": 0.0
+      },
+      "errors": []
+    },
+    {
+      "config": "ts_seed20lite",
+      "model": "bytedance-seed/seed-2.0-lite",
+      "mode": "two_split",
+      "note": "ByteDance Doubao/Seed → Volcengine Ark",
+      "n_scored": 12,
+      "product_acc": 0.333,
+      "primary_acc": 0.333,
+      "id_recall": 0.833,
+      "id_acc": 0.417,
+      "rot_acc": 0.333,
+      "shift_acc": 0.833,
+      "avg_latency": 27.01,
+      "per_case_product": {
+        "136_step2": 1.0,
+        "659_step3": 0.0,
+        "720_step4": 0.0,
+        "758_step5": 1.0,
+        "811_step6": 0.0,
+        "888_step16": 0.0
+      },
+      "errors": []
+    },
+    {
+      "config": "ts_kimik26",
+      "model": "moonshotai/kimi-k2.6",
+      "mode": "two_split",
+      "note": "Moonshot vision → moonshot.cn",
+      "n_scored": 12,
+      "product_acc": 0.0,
+      "primary_acc": 0.0,
+      "id_recall": 0.0,
+      "id_acc": 0.0,
+      "rot_acc": 0.0,
+      "shift_acc": 0.167,
+      "avg_latency": 55.94,
+      "per_case_product": {
+        "136_step2": 0.0,
+        "659_step3": 0.0,
+        "720_step4": 0.0,
+        "758_step5": 0.0,
+        "811_step6": 0.0,
+        "888_step16": 0.0
+      },
+      "errors": []
+    },
+    {
+      "config": "ts_step37f",
+      "model": "stepfun/step-3.7-flash",
+      "mode": "two_split",
+      "note": "StepFun fast VL → stepfun.com",
+      "n_scored": 12,
+      "product_acc": 0.0,
+      "primary_acc": 0.0,
+      "id_recall": 0.0,
+      "id_acc": 0.0,
+      "rot_acc": 0.0,
+      "shift_acc": 0.167,
+      "avg_latency": 21.52,
+      "per_case_product": {
+        "136_step2": 0.0,
+        "659_step3": 0.0,
+        "720_step4": 0.0,
+        "758_step5": 0.0,
+        "811_step6": 0.0,
+        "888_step16": 0.0
+      },
+      "errors": []
+    },
+    {
+      "config": "ts_ernie45vl",
+      "model": "baidu/ernie-4.5-vl-424b-a47b",
+      "mode": "two_split",
+      "note": "Baidu VL → Qianfan",
+      "n_scored": 12,
+      "product_acc": 0.5,
+      "primary_acc": 0.0,
+      "id_recall": 0.667,
+      "id_acc": 0.333,
+      "rot_acc": 0.5,
+      "shift_acc": 0.167,
+      "avg_latency": 14.43,
+      "per_case_product": {
+        "136_step2": 0.0,
+        "659_step3": 0.0,
+        "720_step4": 1.0,
+        "758_step5": 1.0,
+        "811_step6": 0.0,
+        "888_step16": 1.0
+      },
+      "errors": []
+    },
+    {
+      "config": "ts_minimaxm3",
+      "model": "minimax/minimax-m3",
+      "mode": "two_split",
+      "note": "MiniMax VL → minimaxi.com",
+      "n_scored": 12,
+      "product_acc": 0.0,
+      "primary_acc": 0.0,
+      "id_recall": 0.0,
+      "id_acc": 0.0,
+      "rot_acc": 0.0,
+      "shift_acc": 0.167,
+      "avg_latency": 158.38,
+      "per_case_product": {
+        "136_step2": 0.0,
+        "659_step3": 0.0,
+        "720_step4": 0.0,
+        "758_step5": 0.0,
+        "811_step6": 0.0,
+        "888_step16": 0.0
+      },
+      "errors": [
+        "JSONDecodeError: Expecting value: line 1509 column 1 (char 8294)"
+      ]
+    }
+  ]
+}

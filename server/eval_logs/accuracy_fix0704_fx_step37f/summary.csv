@@ -1,0 +1,13 @@
+config,model,mode,case,rep,product_pass,id_recall,primary_pass,id_set_ok,rot_ok,shift_ok,extra_ids,confidence,latency_s,rep_ids,gt_ids,error
+fx_step37f,stepfun/step-3.7-flash,two_split,136_step2,0,0,0,0,0,0,0,[],,44.07,[],[0],
+fx_step37f,stepfun/step-3.7-flash,two_split,136_step2,1,0,0,0,0,0,0,[],,58.58,[],[0],
+fx_step37f,stepfun/step-3.7-flash,two_split,659_step3,0,0,0,0,0,0,0,[],,41.55,[],[0],
+fx_step37f,stepfun/step-3.7-flash,two_split,659_step3,1,0,0,0,0,0,0,[],,69.37,[],[0],
+fx_step37f,stepfun/step-3.7-flash,two_split,720_step4,0,0,0,0,0,0,0,[],,44.3,[],[1],
+fx_step37f,stepfun/step-3.7-flash,two_split,720_step4,1,0,0,0,0,0,0,[],,60.01,[],[1],
+fx_step37f,stepfun/step-3.7-flash,two_split,758_step5,0,0,0,0,0,0,0,[],,39.98,[],"[0, 1]",
+fx_step37f,stepfun/step-3.7-flash,two_split,758_step5,1,0,0,0,0,0,0,[],,46.5,[],"[0, 1]",
+fx_step37f,stepfun/step-3.7-flash,two_split,811_step6,0,0,0,0,0,0,1,[],,42.58,[],"[0, 1]",
+fx_step37f,stepfun/step-3.7-flash,two_split,811_step6,1,0,0,0,0,0,1,[],,55.05,[],"[0, 1]",
+fx_step37f,stepfun/step-3.7-flash,two_split,888_step16,0,0,0,0,0,0,0,[],,52.8,[],"[0, 1]",
+fx_step37f,stepfun/step-3.7-flash,two_split,888_step16,1,0,0,0,0,0,0,[],,39.51,[],"[0, 1]",

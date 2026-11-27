@@ -1,0 +1,1108 @@
+{
+  "summary": {
+    "config": "ts_qwen3vl235",
+    "model": "qwen/qwen3-vl-235b-a22b-instruct",
+    "mode": "two_split",
+    "note": "Alibaba flagship VL → DashScope",
+    "n_scored": 24,
+    "product_acc": 0.167,
+    "primary_acc": 0.0,
+    "id_recall": 0.167,
+    "id_acc": 0.0,
+    "rot_acc": 0.167,
+    "shift_acc": 0.167,
+    "avg_latency": 6.22,
+    "per_case_product": {
+      "136_step2": 0.0,
+      "659_step3": 0.0,
+      "720_step4": 1.0,
+      "758_step5": 0.0,
+      "811_step6": 0.0,
+      "888_step16": 0.0
+    },
+    "n_errors": 0,
+    "errors": []
+  },
+  "rows": [
+    {
+      "config": "ts_qwen3vl235",
+      "model": "qwen/qwen3-vl-235b-a22b-instruct",
+      "mode": "two_split",
+      "case": "136_step2",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": 9,
+        "reported": [],
+        "latency_s": 7.76
+      },
+      "used": [
+        "_artifacts/splits/1781534136_virtual.jpg",
+        "_artifacts/splits/1781534136_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"horizontal, front-back symmetric on back row\",\n      \"position\": \"back row, correct end\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"horizontal, centered on front protruding 4-stud row\",\n      \"position\": \"front row, correct end\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 9,\n  \"feedback\": \"Both orange plates are correctly placed and oriented. The build matches the target exactly for this step. Well done.\"\n}"
+    },
+    {
+      "config": "ts_qwen3vl235",
+      "model": "qwen/qwen3-vl-235b-a22b-instruct",
+      "mode": "two_split",
+      "case": "136_step2",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": 9,
+        "reported": [],
+        "latency_s": 7.13
+      },
+      "used": [
+        "_artifacts/splits/1781534136_virtual.jpg",
+        "_artifacts/splits/1781534136_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"horizontal, front-back symmetric on back row\",\n      \"position\": \"back row, correct end\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"horizontal, centered on front protruding 4-stud row\",\n      \"position\": \"front row, correct end\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 9,\n  \"feedback\": \"Both orange plates are correctly placed and oriented. The front plate is centered on the front row, and the rear plate is symmetric on the back row. No adjustments needed.\"\n}"
+    },
+    {
+      "config": "ts_qwen3vl235",
+      "model": "qwen/qwen3-vl-235b-a22b-instruct",
+      "mode": "two_split",
+      "case": "136_step2",
+      "rep": 2,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": 9,
+        "reported": [],
+        "latency_s": 6.87
+      },
+      "used": [
+        "_artifacts/splits/1781534136_virtual.jpg",
+        "_artifacts/splits/1781534136_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"horizontal, front-back symmetric on back row\",\n      \"position\": \"back row, correct end\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"horizontal, centered on front protruding 4-stud row\",\n      \"position\": \"front row, correct end\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 9,\n  \"feedback\": \"Both orange plates are correctly placed and oriented. The build matches the target exactly for this step. Well done.\"\n}"
+    },
+    {
+      "config": "ts_qwen3vl235",
+      "model": "qwen/qwen3-vl-235b-a22b-instruct",
+      "mode": "two_split",
+      "case": "136_step2",
+      "rep": 3,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": 9,
+        "reported": [],
+        "latency_s": 7.0
+      },
+      "used": [
+        "_artifacts/splits/1781534136_virtual.jpg",
+        "_artifacts/splits/1781534136_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"horizontal, front-back symmetric on back row\",\n      \"position\": \"back row, correct end\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"horizontal, centered on front protruding 4-stud row\",\n      \"position\": \"front row, correct end\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 9,\n  \"feedback\": \"Both orange plates are correctly placed and oriented. The front plate is centered on the front row, and the rear plate is symmetric on the back row. No adjustments needed.\"\n}"
+    },
+    {
+      "config": "ts_qwen3vl235",
+      "model": "qwen/qwen3-vl-235b-a22b-instruct",
+      "mode": "two_split",
+      "case": "659_step3",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": 9,
+        "reported": [],
+        "latency_s": 5.88
+      },
+      "used": [
+        "_artifacts/splits/1781534659_virtual.jpg",
+        "_artifacts/splits/1781534659_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"vertical, disc facing right\",\n      \"position\": \"4th column from left\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"vertical, slope facing left\",\n      \"position\": \"4th column from right\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 9,\n  \"feedback\": \"Both pieces are correctly placed and oriented. The steering wheel is vertical and centered on the 4th column from the left, facing right. The lime slope is vertical and centered on the 4th column from the right, facing left. All good.\"\n}"
+    },
+    {
+      "config": "ts_qwen3vl235",
+      "model": "qwen/qwen3-vl-235b-a22b-instruct",
+      "mode": "two_split",
+      "case": "659_step3",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": 9,
+        "reported": [],
+        "latency_s": 5.18
+      },
+      "used": [
+        "_artifacts/splits/1781534659_virtual.jpg",
+        "_artifacts/splits/1781534659_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"vertical, disc facing right\",\n      \"position\": \"4th column from left\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"vertical, slope facing left\",\n      \"position\": \"4th column from right\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 9,\n  \"feedback\": \"Both pieces are correctly placed and oriented. The steering wheel is vertical and centered on the 4th column from the left, facing right. The lime slope is vertical and centered on the 4th column from the right, facing left. All good.\"\n}"
+    },
+    {
+      "config": "ts_qwen3vl235",
+      "model": "qwen/qwen3-vl-235b-a22b-instruct",
+      "mode": "two_split",
+      "case": "659_step3",
+      "rep": 2,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": 9,
+        "reported": [],
+        "latency_s": 5.72
+      },
+      "used": [
+        "_artifacts/splits/1781534659_virtual.jpg",
+        "_artifacts/splits/1781534659_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"vertical, disc facing right\",\n      \"position\": \"4th column from left\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"vertical, slope facing left\",\n      \"position\": \"4th column from right\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 9,\n  \"feedback\": \"Both pieces are correctly placed and oriented. The steering wheel is vertical and centered on the 4th column from the left, facing right. The lime slope is vertical and centered on the 4th column from the right, facing left. All good.\"\n}"
+    },
+    {
+      "config": "ts_qwen3vl235",
+      "model": "qwen/qwen3-vl-235b-a22b-instruct",
+      "mode": "two_split",
+      "case": "659_step3",
+      "rep": 3,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": 9,
+        "reported": [],
+        "latency_s": 4.97
+      },
+      "used": [
+        "_artifacts/splits/1781534659_virtual.jpg",
+        "_artifacts/splits/1781534659_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"vertical, disc facing right\",\n      \"position\": \"4th column from left\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"vertical, slope facing left\",\n      \"position\": \"4th column from right\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 9,\n  \"feedback\": \"Both pieces are correctly placed and oriented. The steering wheel is vertical and centered on the 4th column from the left, facing right. The lime slope is vertical and centered on the 4th column from the right, facing left. All good.\"\n}"
+    },
+    {
+      "config": "ts_qwen3vl235",
+      "model": "qwen/qwen3-vl-235b-a22b-instruct",
+      "mode": "two_split",
+      "case": "720_step4",
+      "rep": 0,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": true,
+        "shift_ok": false,
+        "rot_detail": {
+          "1": true
+        },
+        "shift_detail": {
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [
+          0
+        ],
+        "fault_class_detail": {
+          "1": true
+        },
+        "product_pass": true,
+        "confidence": 9,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 0,
+            "wrong": [
+              -0.0002,
+              -60.0,
+              -93.9737
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 0,
+            "wrong": [
+              -0.0002,
+              -100.0,
+              -93.9737
+            ]
+          }
+        ],
+        "latency_s": 9.87
+      },
+      "used": [
+        "_artifacts/splits/1781534720_virtual.jpg",
+        "_artifacts/splits/1781534720_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"horizontal (lengthwise)\",\n      \"position\": \"centered on the right side of the seatback\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"horizontal (lengthwise), slope facing right\",\n      \"position\": \"to the right of the orange brick, overhanging one row right\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 0,\n      \"piece_name\": \"3003_Orange\",\n      \"correct_coord\": [-0.0002, -80.0000, -93.9737],\n      \"wrong_coord\": [-0.0002, -60.0000, -93.9737],\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3660_Lime\",\n      \"correct_coord\": [-0.0002, -119.9735, -93.9737],\n      \"wrong_coord\": [-0.0002, -100.0000, -93.9737],\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\n    \"Piece 0 (Orange 2x2) is shifted forward by ~20 units (1 stud).\",\n    \"Piece 1 (Lime slope) is shifted forward by ~20 units (1 stud).\"\n  ],\n  \"required_actions\": [\n    \"Reposition both pieces 1 stud rearward to match the target coordinates.\"\n  ],\n  \"confidence\": 9,\n  \"feedback\": \"Both pieces are correctly oriented but shifted forward by one stud. Move them back to align with the target. Good attention to detail — just a small adjustment needed.\"\n}"
+    },
+    {
+      "config": "ts_qwen3vl235",
+      "model": "qwen/qwen3-vl-235b-a22b-instruct",
+      "mode": "two_split",
+      "case": "720_step4",
+      "rep": 1,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": true,
+        "shift_ok": false,
+        "rot_detail": {
+          "1": true
+        },
+        "shift_detail": {
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [
+          0
+        ],
+        "fault_class_detail": {
+          "1": true
+        },
+        "product_pass": true,
+        "confidence": 9,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 0,
+            "wrong": [
+              -0.0002,
+              -60.0,
+              -93.9737
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 0,
+            "wrong": [
+              -0.0002,
+              -100.0,
+              -93.9737
+            ]
+          }
+        ],
+        "latency_s": 9.9
+      },
+      "used": [
+        "_artifacts/splits/1781534720_virtual.jpg",
+        "_artifacts/splits/1781534720_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"horizontal (lengthwise)\",\n      \"position\": \"centered on the right side of the seatback\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"horizontal (lengthwise), slope facing right\",\n      \"position\": \"to the right of the orange brick, overhanging one row right\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 0,\n      \"piece_name\": \"3003_Orange\",\n      \"correct_coord\": [-0.0002, -80.0000, -93.9737],\n      \"wrong_coord\": [-0.0002, -60.0000, -93.9737],\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3660_Lime\",\n      \"correct_coord\": [-0.0002, -119.9735, -93.9737],\n      \"wrong_coord\": [-0.0002, -100.0000, -93.9737],\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\n    \"Piece 0 (Orange 2x2) is shifted forward by ~20 units (1 stud).\",\n    \"Piece 1 (Lime slope) is shifted forward by ~20 units (1 stud).\"\n  ],\n  \"required_actions\": [\n    \"Reposition both pieces 1 stud rearward to match the target coordinates.\"\n  ],\n  \"confidence\": 9,\n  \"feedback\": \"Both pieces are correctly oriented but shifted forward by one stud. Move them back to align with the target. Good attention to detail — just a small adjustment needed.\"\n}"
+    },
+    {
+      "config": "ts_qwen3vl235",
+      "model": "qwen/qwen3-vl-235b-a22b-instruct",
+      "mode": "two_split",
+      "case": "720_step4",
+      "rep": 2,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": true,
+        "shift_ok": false,
+        "rot_detail": {
+          "1": true
+        },
+        "shift_detail": {
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [
+          0
+        ],
+        "fault_class_detail": {
+          "1": true
+        },
+        "product_pass": true,
+        "confidence": 9,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 0,
+            "wrong": [
+              -0.0002,
+              -100.0,
+              -93.9737
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 0,
+            "wrong": [
+              -0.0002,
+              -140.0,
+              -93.9737
+            ]
+          }
+        ],
+        "latency_s": 11.53
+      },
+      "used": [
+        "_artifacts/splits/1781534720_virtual.jpg",
+        "_artifacts/splits/1781534720_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"horizontal (lengthwise)\",\n      \"position\": \"center of the build, right of the seatback\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"horizontal (lengthwise), slope facing right\",\n      \"position\": \"right of the orange brick, overhanging 1 row to the right\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 0,\n      \"piece_name\": \"3003_Orange\",\n      \"correct_coord\": [-0.0002, -80.0000, -93.9737],\n      \"wrong_coord\": [-0.0002, -100.0000, -93.9737],\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3660_Lime\",\n      \"correct_coord\": [-0.0002, -119.9735, -93.9737],\n      \"wrong_coord\": [-0.0002, -140.0000, -93.9737],\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\n    \"Orange 2x2 brick is shifted 20 units rearward (toward the tail).\",\n    \"Lime inverted slope is shifted 20 units rearward (toward the tail) and not overhanging correctly.\"\n  ],\n  \"required_actions\": [\n    \"Reposition the orange 2x2 brick to its correct center, directly right of the seatback.\",\n    \"Reposition the lime inverted slope to its correct center, ensuring it overhangs 1 row to the right with the slope facing right.\"\n  ],\n  \"confidence\": 9,\n  \"feedback\": \"The orange and lime pieces are both shifted rearward. Reposition them to their correct centers as shown in the target. The slope direction is correct, just the location is off.\"\n}"
+    },
+    {
+      "config": "ts_qwen3vl235",
+      "model": "qwen/qwen3-vl-235b-a22b-instruct",
+      "mode": "two_split",
+      "case": "720_step4",
+      "rep": 3,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": true,
+        "shift_ok": false,
+        "rot_detail": {
+          "1": true
+        },
+        "shift_detail": {
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [
+          0
+        ],
+        "fault_class_detail": {
+          "1": true
+        },
+        "product_pass": true,
+        "confidence": 9,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 0,
+            "wrong": [
+              -0.0002,
+              -100.0,
+              -93.9737
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 0,
+            "wrong": [
+              -0.0002,
+              -140.0,
+              -93.9737
+            ]
+          }
+        ],
+        "latency_s": 11.49
+      },
+      "used": [
+        "_artifacts/splits/1781534720_virtual.jpg",
+        "_artifacts/splits/1781534720_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"horizontal (lengthwise)\",\n      \"position\": \"center of the build, right of the seatback\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"horizontal (lengthwise), slope facing right\",\n      \"position\": \"right of the orange brick, overhanging 1 row to the right\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 0,\n      \"piece_name\": \"3003_Orange\",\n      \"correct_coord\": [-0.0002, -80.0000, -93.9737],\n      \"wrong_coord\": [-0.0002, -100.0000, -93.9737],\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3660_Lime\",\n      \"correct_coord\": [-0.0002, -119.9735, -93.9737],\n      \"wrong_coord\": [-0.0002, -140.0000, -93.9737],\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\n    \"Orange 2x2 brick is shifted 20 units rearward (toward the tail).\",\n    \"Lime inverted slope is shifted 20 units rearward (toward the tail) and not overhanging correctly.\"\n  ],\n  \"required_actions\": [\n    \"Reposition the orange 2x2 brick to its correct center, directly right of the seatback.\",\n    \"Reposition the lime inverted slope to its correct center, ensuring it overhangs 1 row to the right with the slope facing right.\"\n  ],\n  \"confidence\": 9,\n  \"feedback\": \"The orange and lime pieces are both shifted rearward. Reposition them to their correct centers as shown in the target. The slope direction is correct, just the location is off.\"\n}"
+    },
+    {
+      "config": "ts_qwen3vl235",
+      "model": "qwen/qwen3-vl-235b-a22b-instruct",
+      "mode": "two_split",
+      "case": "758_step5",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 9,
+        "reported": [],
+        "latency_s": 4.97
+      },
+      "used": [
+        "_artifacts/splits/1781534758_virtual.jpg",
+        "_artifacts/splits/1781534758_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"horizontal in virtual, horizontal in physical\",\n      \"position\": \"left side in virtual, left side in physical\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"horizontal in virtual, horizontal in physical\",\n      \"position\": \"right side in virtual, right side in physical\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 9,\n  \"feedback\": \"Both red tiles are correctly placed and oriented. The build matches the target for this step. Well done.\"\n}"
+    },
+    {
+      "config": "ts_qwen3vl235",
+      "model": "qwen/qwen3-vl-235b-a22b-instruct",
+      "mode": "two_split",
+      "case": "758_step5",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 9,
+        "reported": [],
+        "latency_s": 4.93
+      },
+      "used": [
+        "_artifacts/splits/1781534758_virtual.jpg",
+        "_artifacts/splits/1781534758_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"horizontal in virtual, horizontal in physical\",\n      \"position\": \"left side in virtual, left side in physical\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"horizontal in virtual, horizontal in physical\",\n      \"position\": \"right side in virtual, right side in physical\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 9,\n  \"feedback\": \"Both red tiles are correctly placed and oriented. The build matches the target for this step. Well done.\"\n}"
+    },
+    {
+      "config": "ts_qwen3vl235",
+      "model": "qwen/qwen3-vl-235b-a22b-instruct",
+      "mode": "two_split",
+      "case": "758_step5",
+      "rep": 2,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 9,
+        "reported": [],
+        "latency_s": 3.86
+      },
+      "used": [
+        "_artifacts/splits/1781534758_virtual.jpg",
+        "_artifacts/splits/1781534758_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"horizontal\",\n      \"position\": \"left side, behind Step-4 pieces\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"horizontal\",\n      \"position\": \"right side, behind Step-4 pieces\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 9,\n  \"feedback\": \"Both red tiles are correctly placed and oriented. No faults detected in this step. Well done.\"\n}"
+    },
+    {
+      "config": "ts_qwen3vl235",
+      "model": "qwen/qwen3-vl-235b-a22b-instruct",
+      "mode": "two_split",
+      "case": "758_step5",
+      "rep": 3,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 9,
+        "reported": [],
+        "latency_s": 3.87
+      },
+      "used": [
+        "_artifacts/splits/1781534758_virtual.jpg",
+        "_artifacts/splits/1781534758_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"horizontal\",\n      \"position\": \"left side, behind Step-4 pieces\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"horizontal\",\n      \"position\": \"right side, behind Step-4 pieces\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 9,\n  \"feedback\": \"Both red tiles are correctly placed and oriented. No errors found in this step.\"\n}"
+    },
+    {
+      "config": "ts_qwen3vl235",
+      "model": "qwen/qwen3-vl-235b-a22b-instruct",
+      "mode": "two_split",
+      "case": "811_step6",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 9,
+        "reported": [],
+        "latency_s": 5.0
+      },
+      "used": [
+        "_artifacts/splits/1781534811_virtual.jpg",
+        "_artifacts/splits/1781534811_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"slope facing left, horizontal\",\n      \"position\": \"left of tail lights, lower level\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"slope facing left, horizontal\",\n      \"position\": \"right of tail lights, lower level\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 9,\n  \"feedback\": \"Both lime slopes are correctly placed and oriented. The build matches the target exactly for this step. Well done.\"\n}"
+    },
+    {
+      "config": "ts_qwen3vl235",
+      "model": "qwen/qwen3-vl-235b-a22b-instruct",
+      "mode": "two_split",
+      "case": "811_step6",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 9,
+        "reported": [],
+        "latency_s": 4.92
+      },
+      "used": [
+        "_artifacts/splits/1781534811_virtual.jpg",
+        "_artifacts/splits/1781534811_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"slope facing left, horizontal\",\n      \"position\": \"left of tail lights, lower level\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"slope facing left, horizontal\",\n      \"position\": \"right of tail lights, lower level\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 9,\n  \"feedback\": \"Both lime slopes are correctly placed and oriented. The build matches the target exactly for this step. Well done.\"\n}"
+    },
+    {
+      "config": "ts_qwen3vl235",
+      "model": "qwen/qwen3-vl-235b-a22b-instruct",
+      "mode": "two_split",
+      "case": "811_step6",
+      "rep": 2,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 9,
+        "reported": [],
+        "latency_s": 4.0
+      },
+      "used": [
+        "_artifacts/splits/1781534811_virtual.jpg",
+        "_artifacts/splits/1781534811_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"slope facing left, horizontal\",\n      \"position\": \"left of tail lights, lower level\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"slope facing left, horizontal\",\n      \"position\": \"right of tail lights, lower level\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 9,\n  \"feedback\": \"Both lime slopes are correctly placed and oriented. The build matches the target exactly for this step. Well done.\"\n}"
+    },
+    {
+      "config": "ts_qwen3vl235",
+      "model": "qwen/qwen3-vl-235b-a22b-instruct",
+      "mode": "two_split",
+      "case": "811_step6",
+      "rep": 3,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 9,
+        "reported": [],
+        "latency_s": 4.04
+      },
+      "used": [
+        "_artifacts/splits/1781534811_virtual.jpg",
+        "_artifacts/splits/1781534811_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"slope facing left, horizontal\",\n      \"position\": \"left of tail lights, lower level\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"slope facing left, horizontal\",\n      \"position\": \"right of tail lights, lower level\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 9,\n  \"feedback\": \"Both lime slopes are correctly placed and oriented. The build matches the target exactly for this step. Well done.\"\n}"
+    },
+    {
+      "config": "ts_qwen3vl235",
+      "model": "qwen/qwen3-vl-235b-a22b-instruct",
+      "mode": "two_split",
+      "case": "888_step16",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 8,
+        "reported": [],
+        "latency_s": 5.1
+      },
+      "used": [
+        "_artifacts/splits/1781534888_virtual.jpg",
+        "_artifacts/splits/1781534888_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"horizontal in virtual, horizontal in physical\",\n      \"position\": \"right side in virtual, right side in physical\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"horizontal in virtual, horizontal in physical\",\n      \"position\": \"left side in virtual, left side in physical\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 8,\n  \"feedback\": \"Both lime pieces are correctly placed and oriented. No errors found in this step.\"\n}"
+    },
+    {
+      "config": "ts_qwen3vl235",
+      "model": "qwen/qwen3-vl-235b-a22b-instruct",
+      "mode": "two_split",
+      "case": "888_step16",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 8,
+        "reported": [],
+        "latency_s": 5.07
+      },
+      "used": [
+        "_artifacts/splits/1781534888_virtual.jpg",
+        "_artifacts/splits/1781534888_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"horizontal in virtual, horizontal in physical\",\n      \"position\": \"right side in virtual, right side in physical\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"horizontal in virtual, horizontal in physical\",\n      \"position\": \"left side in virtual, left side in physical\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 8,\n  \"feedback\": \"Both lime pieces are correctly placed and oriented. No errors found in this step.\"\n}"
+    },
+    {
+      "config": "ts_qwen3vl235",
+      "model": "qwen/qwen3-vl-235b-a22b-instruct",
+      "mode": "two_split",
+      "case": "888_step16",
+      "rep": 2,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 8,
+        "reported": [],
+        "latency_s": 5.16
+      },
+      "used": [
+        "_artifacts/splits/1781534888_virtual.jpg",
+        "_artifacts/splits/1781534888_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"horizontal in virtual, horizontal in physical\",\n      \"position\": \"right side in virtual, right side in physical\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"horizontal in virtual, horizontal in physical\",\n      \"position\": \"left side in virtual, left side in physical\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 8,\n  \"feedback\": \"Both lime slopes are correctly placed and oriented. No errors found in this step. Well done!\"\n}"
+    },
+    {
+      "config": "ts_qwen3vl235",
+      "model": "qwen/qwen3-vl-235b-a22b-instruct",
+      "mode": "two_split",
+      "case": "888_step16",
+      "rep": 3,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 8,
+        "reported": [],
+        "latency_s": 5.09
+      },
+      "used": [
+        "_artifacts/splits/1781534888_virtual.jpg",
+        "_artifacts/splits/1781534888_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"horizontal in virtual, horizontal in physical\",\n      \"position\": \"right side in virtual, right side in physical\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"horizontal in virtual, horizontal in physical\",\n      \"position\": \"left side in virtual, left side in physical\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 8,\n  \"feedback\": \"Both lime slopes are correctly placed and oriented. No errors found in this step. Well done!\"\n}"
+    }
+  ]
+}

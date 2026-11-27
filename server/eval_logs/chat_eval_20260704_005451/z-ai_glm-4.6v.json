@@ -1,0 +1,264 @@
+{
+  "summary": {
+    "model": "z-ai/glm-4.6v",
+    "n": 10,
+    "judge_avg": 4.4,
+    "style_pass": 0.9,
+    "lang_match": 1.0,
+    "halluc_rate": 0.0,
+    "avg_latency": 6.58,
+    "errors": 0
+  },
+  "rows": [
+    {
+      "model": "z-ai/glm-4.6v",
+      "step": 2,
+      "lang": "en",
+      "with_image": true,
+      "question": "What piece do I need for this step?",
+      "rep": 0,
+      "reply": "For Step 2, you need two orange 1x4 plates.",
+      "error": "",
+      "latency_s": 9.11,
+      "instructions": "Step 2.\nParts: Orange plate 1x4 x2.\nInstruction: Both horizontal: one centered on the front protruding 4-stud row, the other front-back symmetric on the back row; the central well stays exposed.",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 5,
+        "hallucination": false,
+        "comment": "The reply correctly identifies the exact pieces needed (two orange 1x4 plates) as specified in the instruction text."
+      }
+    },
+    {
+      "model": "z-ai/glm-4.6v",
+      "step": 3,
+      "lang": "en",
+      "with_image": true,
+      "question": "Where exactly does the steering wheel go?",
+      "rep": 0,
+      "reply": "The steering wheel goes vertical, centered, on the 4th column from the left, with the disc facing right.",
+      "error": "",
+      "latency_s": 8.01,
+      "instructions": "Step 3.\nParts: Lime smooth slope 1x2x2/3 x1; Light Gray steering wheel on 1x2 plate x1.\nInstruction: Steering wheel: vertical, centered, on the 4th column from the left, disc facing right. Lime smooth slope (seatback): vertical, centered, on the 4th column from the right, slope facing left. 2 empty columns between them. Locks head=left, tail=right.",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 5,
+        "hallucination": false,
+        "comment": "The reply accurately and completely restates the steering wheel's placement from the instruction text."
+      }
+    },
+    {
+      "model": "z-ai/glm-4.6v",
+      "step": 5,
+      "lang": "en",
+      "with_image": true,
+      "question": "Does the orientation of these bricks matter?",
+      "rep": 0,
+      "reply": "Yes, the orientation matters! The first tile needs to be horizontal on the 2-high studs behind the Step-4 pieces, and the second should be front-back symmetric at the front to match the tail lights’ mirrored placement.",
+      "error": "",
+      "latency_s": 8.28,
+      "instructions": "Step 5.\nParts: Trans-Red flat tile 1x2 x2.\nInstruction: One horizontal on the 2 high studs behind the Step-4 pieces; another front-back symmetric at the front. Two tail lights, mirrored front-back.",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 4,
+        "hallucination": false,
+        "comment": "The reply correctly conveys that orientation matters and accurately restates the horizontal and front-back symmetric placement from the instruction, which is directly useful to the builder."
+      }
+    },
+    {
+      "model": "z-ai/glm-4.6v",
+      "step": 16,
+      "lang": "en",
+      "with_image": true,
+      "question": "I can't find the piece for this step, what does it look like?",
+      "rep": 0,
+      "reply": "The piece for Step 16 is a black rounded plate that’s 1x4 in size—same as the one in Step 7. It has rounded edges and is a flat plate, so look for that black 1x4 rounded plate!",
+      "error": "",
+      "latency_s": 7.55,
+      "instructions": "Step 16.\nParts: Black rounded plate 1x4 x1 (same part as Step 7).\nInstruction: Vertical, on top of the two Step-15 Lime slopes plus the hood rightmost column. (Same part as Step 7.)",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 5,
+        "hallucination": false,
+        "comment": "The reply accurately describes the piece as a black rounded plate 1x4, correctly referencing it as the same part used in Step 7, which matches the instruction text exactly."
+      }
+    },
+    {
+      "model": "z-ai/glm-4.6v",
+      "step": 6,
+      "lang": "en",
+      "with_image": false,
+      "question": "What does this step add to the car?",
+      "rep": 0,
+      "reply": "This step adds two small lime-colored angled pieces to the lower part of your car, positioned to the left of where the tail lights will be. They're placed one in front and one in back to create a symmetrical look, with both slopes facing left.",
+      "error": "",
+      "latency_s": 7.03,
+      "instructions": "Step 6.\nParts: Lime slope 45deg 2x1 x2.\nInstruction: Two horizontal, to the left of the tail lights on a lower level, slopes facing left; one front, one back (front-back symmetric).",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 5,
+        "hallucination": false,
+        "comment": "The reply accurately describes the lime slope pieces, their position to the left of the tail lights on a lower level, their symmetric front-back placement, and their leftward facing orientation, all consistent with the instruction text."
+      }
+    },
+    {
+      "model": "z-ai/glm-4.6v",
+      "step": 10,
+      "lang": "en",
+      "with_image": false,
+      "question": "I'm confused, can you explain this step more simply?",
+      "rep": 0,
+      "reply": "I'll help you with Step 10! You need to place two orange jumper plates. First, put one vertically on top of the two slopes from Step 9. Then, place the second one vertically too, but position it centered to the right of the first one and on a lower level. Just follow the fixed frame in your AR view with the camera at the left rear position.",
+      "error": "",
+      "latency_s": 3.84,
+      "instructions": "Step 10.\nParts: Orange jumper plate 1x2 (1 center stud) x2.\nInstruction: One vertical on top of the two Step-9 slopes; the other vertical, centered, to the right of the first on a lower level. (PDF camera to LeftRear; judge by the fixed frame.)",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": false,
+        "lang_match": true,
+        "style_pass": false
+      },
+      "judge": {
+        "helpfulness": 4,
+        "hallucination": false,
+        "comment": "The reply accurately restates the instruction in simpler terms without adding unsupported specifics, though it doesn't simplify much beyond paraphrasing the original."
+      }
+    },
+    {
+      "model": "z-ai/glm-4.6v",
+      "step": 4,
+      "lang": "en",
+      "with_image": false,
+      "question": "How many steps are left?",
+      "rep": 0,
+      "reply": "I don't have the complete step count for this build, but I can help you with Step 4 and any following steps as we go. Right now, we're placing the orange 2x2 brick to the right of the seatback, then adding the lime inverted slope next to it. Would you like me to guide you through this current step?",
+      "error": "",
+      "latency_s": 3.84,
+      "instructions": "Step 4.\nParts: Orange brick 2x2 x1; Lime inverted slope 45deg 2x2 x1.\nInstruction: Orange 2x2 brick to the right of the seatback. Lime inverted slope to the right of the orange brick, overhanging 1 row to the right with its slope hanging down to the right.",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 3,
+        "hallucination": false,
+        "comment": "The assistant correctly admits it doesn't know the total step count and doesn't fabricate a number, which avoids hallucination, but the answer is only partially helpful as it redirects rather than fully addressing the question."
+      }
+    },
+    {
+      "model": "z-ai/glm-4.6v",
+      "step": 2,
+      "lang": "en",
+      "with_image": false,
+      "question": "What comes after this step?",
+      "rep": 0,
+      "reply": "I can't see the future steps, but typically after placing these orange plates, you'll move on to the next numbered instruction in the manual. Just follow the sequence, and the next step will appear when you're ready to continue building!",
+      "error": "",
+      "latency_s": 2.7,
+      "instructions": "Step 2.\nParts: Orange plate 1x4 x2.\nInstruction: Both horizontal: one centered on the front protruding 4-stud row, the other front-back symmetric on the back row; the central well stays exposed.",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 3,
+        "hallucination": false,
+        "comment": "The assistant honestly admits it doesn't know the next step and gives generic advice, which is not wrong but not specifically helpful; no hallucination since no unsupported specifics were claimed."
+      }
+    },
+    {
+      "model": "z-ai/glm-4.6v",
+      "step": 1,
+      "lang": "zh",
+      "with_image": false,
+      "question": "我们从哪里开始拼？",
+      "rep": 0,
+      "reply": "我们从黑色6x10车辆底座开始，把它水平放置，确保长轴是水平的，前面和后面各有4个轴连接器。",
+      "error": "",
+      "latency_s": 2.01,
+      "instructions": "Step 1.\nParts: Black vehicle base 6x10 (4 connectors) x1.\nInstruction: Lay the 6x10 base with its long axis horizontal, the 4 axle connectors to the front and back; front and back each have a protruding 4-stud row. Head/tail are set at Step 3.",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 5,
+        "hallucination": false,
+        "comment": "The reply correctly describes starting with the black 6x10 vehicle base, placing it horizontally with the long axis horizontal and axle connectors at front and back, which matches the instruction text."
+      }
+    },
+    {
+      "model": "z-ai/glm-4.6v",
+      "step": 3,
+      "lang": "zh",
+      "with_image": true,
+      "question": "方向盘应该装在哪个位置？",
+      "rep": 0,
+      "reply": "方向盘要垂直放置，装在从左数第4列的位置，圆盘朝右哦。",
+      "error": "",
+      "latency_s": 13.4,
+      "instructions": "Step 3.\nParts: Lime smooth slope 1x2x2/3 x1; Light Gray steering wheel on 1x2 plate x1.\nInstruction: Steering wheel: vertical, centered, on the 4th column from the left, disc facing right. Lime smooth slope (seatback): vertical, centered, on the 4th column from the right, slope facing left. 2 empty columns between them. Locks head=left, tail=right.",
+      "style": {
+        "nonempty": true,
+        "no_markdown": true,
+        "no_json": true,
+        "concise": true,
+        "lang_match": true,
+        "style_pass": true
+      },
+      "judge": {
+        "helpfulness": 5,
+        "hallucination": false,
+        "comment": "The reply correctly states the steering wheel is placed vertically in the 4th column from the left with the disc facing right, matching the instruction exactly."
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "pass": "latency",
+  "device": "cpu",
+  "compute": "int8",
+  "beam": 1,
+  "vad": false,
+  "seed": 1234,
+  "datasets": [
+    "fsc"
+  ],
+  "whisper_models": [
+    "tiny.en",
+    "base.en",
+    "small.en",
+    "distil-small.en",
+    "distil-medium.en",
+    "medium.en",
+    "small"
+  ],
+  "vosk": true,
+  "n_gsc": 0,
+  "n_fsc": 250,
+  "timestamp": "20260702_192651"
+}

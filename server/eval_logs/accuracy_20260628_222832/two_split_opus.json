@@ -1,0 +1,463 @@
+{
+  "summary": {
+    "config": "two_split_opus",
+    "model": "anthropic/claude-opus-4.8",
+    "mode": "two_split",
+    "note": "",
+    "n_scored": 12,
+    "primary_acc": 0.083,
+    "id_acc": 0.167,
+    "rot_acc": 0.167,
+    "shift_acc": 0.25,
+    "avg_latency": 8.57,
+    "per_case_primary": {
+      "136_step2": 0.0,
+      "659_step3": 0.0,
+      "720_step4": 0.5,
+      "758_step5": 0.0,
+      "811_step6": 0.0,
+      "888_step16": 0.0
+    },
+    "errors": []
+  },
+  "rows": [
+    {
+      "config": "two_split_opus",
+      "model": "anthropic/claude-opus-4.8",
+      "mode": "two_split",
+      "case": "136_step2",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": 7,
+        "reported": [],
+        "latency_s": 8.06
+      },
+      "used": [
+        "_artifacts/splits/1781534136_virtual.jpg",
+        "_artifacts/splits/1781534136_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"long axis runs front-back lengthwise, matches target\", \"position\": \"right long edge of central channel, middle section\", \"verdict\": \"ok\", \"rotation_error_deg\": 0},\n    {\"id\": 1, \"orientation\": \"long axis runs front-back lengthwise, matches target\", \"position\": \"left long edge of central channel, middle section, mirrors id 0\", \"verdict\": \"ok\", \"rotation_error_deg\": 0}\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 7,\n  \"feedback\": \"Both orange 1x4 plates are placed lengthwise along the long edges of the central channel, mirroring each other with the channel exposed between them. Placement looks correct. Nice symmetric work.\"\n}"
+    },
+    {
+      "config": "two_split_opus",
+      "model": "anthropic/claude-opus-4.8",
+      "mode": "two_split",
+      "case": "136_step2",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": 7,
+        "reported": [],
+        "latency_s": 7.04
+      },
+      "used": [
+        "_artifacts/splits/1781534136_virtual.jpg",
+        "_artifacts/splits/1781534136_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"long axis runs front-to-back (lengthwise), matching target\", \"position\": \"flush against right long edge of central channel, middle section\", \"verdict\": \"ok\", \"rotation_error_deg\": 0},\n    {\"id\": 1, \"orientation\": \"long axis runs front-to-back (lengthwise), matching target\", \"position\": \"flush against left long edge of central channel, mirrored\", \"verdict\": \"ok\", \"rotation_error_deg\": 0}\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 7,\n  \"feedback\": \"Both orange 1x4 plates sit lengthwise along the channel's long edges, mirrored left-to-right with the channel still exposed. They appear slightly staggered front-to-back but each is correctly placed and oriented. Nice work on this symmetric pair.\"\n}"
+    },
+    {
+      "config": "two_split_opus",
+      "model": "anthropic/claude-opus-4.8",
+      "mode": "two_split",
+      "case": "659_step3",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": 6,
+        "reported": [],
+        "latency_s": 8.37
+      },
+      "used": [
+        "_artifacts/splits/1781534659_virtual.jpg",
+        "_artifacts/splits/1781534659_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"Steering-wheel base seated in central channel toward front, narrow end forward — matches target\", \"position\": \"Central channel, front section, centered\", \"verdict\": \"ok\", \"rotation_error_deg\": 0},\n    {\"id\": 1, \"orientation\": \"Lime slope brick crosswise in channel behind steering base, slope facing down toward front — consistent with target\", \"position\": \"Center channel, directly behind steering base, centered\", \"verdict\": \"ok\", \"rotation_error_deg\": 0}\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 6,\n  \"feedback\": \"Both the steering-wheel base and the lime slope brick are seated in the central channel front-to-back, centered, with the orange side plates exposed. Orientation matches the target. Nice work locking in the front. Lighting made the slope hard to read fully.\"\n}"
+    },
+    {
+      "config": "two_split_opus",
+      "model": "anthropic/claude-opus-4.8",
+      "mode": "two_split",
+      "case": "659_step3",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": 7,
+        "reported": [],
+        "latency_s": 7.43
+      },
+      "used": [
+        "_artifacts/splits/1781534659_virtual.jpg",
+        "_artifacts/splits/1781534659_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"Steering-wheel base seated in channel toward front, narrow end forward, matches target\", \"position\": \"Central channel toward front, on centerline\", \"verdict\": \"ok\", \"rotation_error_deg\": 0},\n    {\"id\": 1, \"orientation\": \"Lime slope sits behind base; low end forward as in target\", \"position\": \"Centered behind steering-wheel base, on centerline\", \"verdict\": \"ok\", \"rotation_error_deg\": 0}\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 7,\n  \"feedback\": \"Nice work. Both the steering-wheel base and the lime slope sit centered in the channel front-to-back, with the orange side plates left exposed just as the target shows. Orientation looks correct. Keep going.\"\n}"
+    },
+    {
+      "config": "two_split_opus",
+      "model": "anthropic/claude-opus-4.8",
+      "mode": "two_split",
+      "case": "720_step4",
+      "rep": 0,
+      "score": {
+        "rep_ids": [
+          1
+        ],
+        "gt_ids": [
+          1
+        ],
+        "id_set_ok": true,
+        "rot_ok": true,
+        "shift_ok": false,
+        "rot_detail": {
+          "1": true
+        },
+        "shift_detail": {
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": 6,
+        "reported": [
+          {
+            "id": 1,
+            "rot": 0,
+            "wrong": [
+              -0.0002,
+              -40.0,
+              -93.9737
+            ]
+          }
+        ],
+        "latency_s": 10.84
+      },
+      "used": [
+        "_artifacts/splits/1781534720_virtual.jpg",
+        "_artifacts/splits/1781534720_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"2x2 brick, symmetric — sits flat near centerline\", \"position\": \"Rear-center section just behind the lime Step 3 slope; matches target front-center stack of this step\", \"verdict\": \"ok\", \"rotation_error_deg\": 0},\n    {\"id\": 1, \"orientation\": \"Lime 2x2 inverted slope, downward edge should point rearward\", \"position\": \"In build the lime 2x2 sits at the FRONT end near the steering wheel, far from the orange brick, not stacked on its rear\", \"verdict\": \"shifted\", \"rotation_error_deg\": 0}\n  ],\n  \"wrong_pieces\": [\n    {\"piece_id\": 1, \"piece_name\": \"3660_Lime\", \"correct_coord\": [-0.0002, -119.9735, -93.9737], \"wrong_coord\": [-0.0002, -40.0, -93.9737], \"rotation_error_deg\": 0}\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Lime 2x2 inverted slope (id 1) sits at the front end of the chassis instead of stacked on the rear side of the orange 2x2 brick.\"],\n  \"required_actions\": [\"Move the lime 2x2 inverted slope onto the rear side of the orange 2x2 brick, with the slope's downward edge pointing rearward.\"],\n  \"confidence\": 6,\n  \"feedback\": \"Great work on the orange 2x2 brick — it sits correctly near the rear centerline. The lime inverted slope, however, ended up near the front; it should stack on the rear half of the orange brick with its downward edge facing rearward. Re-seat it and you're set.\"\n}"
+    },
+    {
+      "config": "two_split_opus",
+      "model": "anthropic/claude-opus-4.8",
+      "mode": "two_split",
+      "case": "720_step4",
+      "rep": 1,
+      "score": {
+        "rep_ids": [
+          1
+        ],
+        "gt_ids": [
+          1
+        ],
+        "id_set_ok": true,
+        "rot_ok": true,
+        "shift_ok": true,
+        "rot_detail": {
+          "1": true
+        },
+        "shift_detail": {
+          "1": true
+        },
+        "primary_pass": true,
+        "case_pass": true,
+        "confidence": 4,
+        "reported": [
+          {
+            "id": 1,
+            "rot": 0,
+            "wrong": [
+              -0.0002,
+              60.0,
+              -93.9737
+            ]
+          }
+        ],
+        "latency_s": 9.57
+      },
+      "used": [
+        "_artifacts/splits/1781534720_virtual.jpg",
+        "_artifacts/splits/1781534720_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"2x2 brick, symmetric square; orientation matches target\", \"position\": \"On centerline of rear section, just behind the Step 3 lime slope, bridging left/right structure\", \"verdict\": \"ok\", \"rotation_error_deg\": 0},\n    {\"id\": 1, \"orientation\": \"Lime 2x2 inverted slope; in target it stacks on rear side of the orange brick with downward edge rearward. In physical build the lime piece sits separate at the front/opposite end, not stacked on the orange brick.\", \"position\": \"Lime appears positioned at far end away from the orange brick rather than directly on top/rear of it\", \"verdict\": \"shifted\", \"rotation_error_deg\": 0}\n  ],\n  \"wrong_pieces\": [\n    {\"piece_id\": 1, \"piece_name\": \"3660_Lime\", \"correct_coord\": [-0.0002, -119.9735, -93.9737], \"wrong_coord\": [-0.0002, 60.0, -93.9737], \"rotation_error_deg\": 0}\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Lime 2x2 inverted slope is not stacked on the rear side of the orange brick; it sits at the wrong end of the build.\"],\n  \"required_actions\": [\"Move the Lime 2x2 inverted slope to stack on top of the Orange 2x2 brick on its rear side, slope facing toward the rear.\"],\n  \"confidence\": 4,\n  \"feedback\": \"Nice work on the orange 2x2 brick, it sits correctly on the rear centerline. The lime inverted slope looks placed at the wrong end rather than stacked on the orange brick's rear. The angle is tricky, so a clearer top-down photo would confirm. Keep going!\"\n}"
+    },
+    {
+      "config": "two_split_opus",
+      "model": "anthropic/claude-opus-4.8",
+      "mode": "two_split",
+      "case": "758_step5",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": 7,
+        "reported": [],
+        "latency_s": 6.94
+      },
+      "used": [
+        "_artifacts/splits/1781534758_virtual.jpg",
+        "_artifacts/splits/1781534758_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"Tile lengthwise along long axis, smooth face up\", \"position\": \"Left rear edge beside the hump\", \"verdict\": \"ok\", \"rotation_error_deg\": 0},\n    {\"id\": 1, \"orientation\": \"Tile lengthwise along long axis, smooth face up\", \"position\": \"Right rear edge beside the hump\", \"verdict\": \"ok\", \"rotation_error_deg\": 0}\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 7,\n  \"feedback\": \"Both trans-red tail-light tiles are placed symmetrically at the rear edges, beside the Step 4 hump, lengthwise and mirrored across the centerline. This matches the target well. Nice work completing this step.\"\n}"
+    },
+    {
+      "config": "two_split_opus",
+      "model": "anthropic/claude-opus-4.8",
+      "mode": "two_split",
+      "case": "758_step5",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": 7,
+        "reported": [],
+        "latency_s": 16.37
+      },
+      "used": [
+        "_artifacts/splits/1781534758_virtual.jpg",
+        "_artifacts/splits/1781534758_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"1x2 tile lengthwise along rear edge, matches target\", \"position\": \"left rear edge beside hump\", \"verdict\": \"ok\", \"rotation_error_deg\": 0},\n    {\"id\": 1, \"orientation\": \"1x2 tile lengthwise along rear edge, matches target\", \"position\": \"right rear edge beside hump\", \"verdict\": \"ok\", \"rotation_error_deg\": 0}\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 7,\n  \"feedback\": \"Both trans-red tail-light tiles sit correctly at the rear, mirrored left and right beside the Step 4 hump. Orientation and position match the target. Nice work completing this step.\"\n}"
+    },
+    {
+      "config": "two_split_opus",
+      "model": "anthropic/claude-opus-4.8",
+      "mode": "two_split",
+      "case": "811_step6",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": 7,
+        "reported": [],
+        "latency_s": 6.71
+      },
+      "used": [
+        "_artifacts/splits/1781534811_virtual.jpg",
+        "_artifacts/splits/1781534811_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"Slope faces outward-left, mirrored across centerline as in target\", \"position\": \"Left side flanking the rear hump, bracketing the central stack\", \"verdict\": \"ok\", \"rotation_error_deg\": 0},\n    {\"id\": 1, \"orientation\": \"Slope faces outward-right, mirroring its partner\", \"position\": \"Right side flanking the rear hump\", \"verdict\": \"ok\", \"rotation_error_deg\": 0}\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 7,\n  \"feedback\": \"Both lime slopes are placed correctly, flanking the rear hump symmetrically with slopes facing outward and down. Nice mirrored alignment. Keep up the good work on this step.\"\n}"
+    },
+    {
+      "config": "two_split_opus",
+      "model": "anthropic/claude-opus-4.8",
+      "mode": "two_split",
+      "case": "811_step6",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": 7,
+        "reported": [],
+        "latency_s": 7.15
+      },
+      "used": [
+        "_artifacts/splits/1781534811_virtual.jpg",
+        "_artifacts/splits/1781534811_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"Lime slope, slope facing outward/down to the left, mirrors id=1\", \"position\": \"Left side flanking the rear hump, bracketing the central stack\", \"verdict\": \"ok\", \"rotation_error_deg\": 0},\n    {\"id\": 1, \"orientation\": \"Lime slope, slope facing outward/down to the right, mirrors id=0\", \"position\": \"Right side flanking the rear hump\", \"verdict\": \"ok\", \"rotation_error_deg\": 0}\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 7,\n  \"feedback\": \"Both lime slopes are placed symmetrically left and right of the rear hump, slopes facing outward as intended. Orientation and position match the target. Nice work on this step.\"\n}"
+    },
+    {
+      "config": "two_split_opus",
+      "model": "anthropic/claude-opus-4.8",
+      "mode": "two_split",
+      "case": "888_step16",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": 7,
+        "reported": [],
+        "latency_s": 6.69
+      },
+      "used": [
+        "_artifacts/splits/1781534888_virtual.jpg",
+        "_artifacts/splits/1781534888_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"Lime slope, right side of front section, slope facing down toward front\", \"position\": \"right front, flanking the center orange piece\", \"verdict\": \"ok\", \"rotation_error_deg\": 0},\n    {\"id\": 1, \"orientation\": \"Lime slope, left side of front section, mirrored\", \"position\": \"left front, flanking the center orange piece\", \"verdict\": \"ok\", \"rotation_error_deg\": 0}\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 7,\n  \"feedback\": \"Both lime slopes are present at the front, sitting symmetrically left and right of the center, with slopes facing down toward the front. Placement and orientation match the target. Nice work on this step.\"\n}"
+    },
+    {
+      "config": "two_split_opus",
+      "model": "anthropic/claude-opus-4.8",
+      "mode": "two_split",
+      "case": "888_step16",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "confidence": 6,
+        "reported": [],
+        "latency_s": 7.63
+      },
+      "used": [
+        "_artifacts/splits/1781534888_virtual.jpg",
+        "_artifacts/splits/1781534888_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"Lime slope on right side of front section, slope facing down toward front, matches target\", \"position\": \"front section right of centerline\", \"verdict\": \"ok\", \"rotation_error_deg\": 0},\n    {\"id\": 1, \"orientation\": \"Lime slope on left side, mirrored, slope facing down toward front, matches target\", \"position\": \"front section left of centerline\", \"verdict\": \"ok\", \"rotation_error_deg\": 0}\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 6,\n  \"feedback\": \"Both lime slopes appear placed symmetrically at the front section, flanking the central piece, slopes angled down toward the front as required. Nice work. The angle makes fine detail tricky, but placement looks correct.\"\n}"
+    }
+  ]
+}

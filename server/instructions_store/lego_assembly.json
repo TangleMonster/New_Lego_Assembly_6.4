@@ -1,0 +1,202 @@
+{
+  "name": "lego_assembly",
+  "records": [
+    {
+      "id": "step_1",
+      "document": "Step 1.\nParts: Black vehicle base 6x10 (4 connectors) x1.\nInstruction: Lay the 6x10 base with its long axis horizontal, the 4 axle connectors to the front and back; front and back each have a protruding 4-stud row. Head/tail are set at Step 3.",
+      "metadata": {
+        "instruction": "Lay the 6x10 base with its long axis horizontal, the 4 axle connectors to the front and back; front and back each have a protruding 4-stud row. Head/tail are set at Step 3.",
+        "substeps": "[{\"node\": \"step_01\", \"instruction\": \"Lay the 6x10 base with its long axis horizontal, the 4 axle connectors to the front and back; front and back each have a protruding 4-stud row. Head/tail are set at Step 3.\", \"parts_line\": \"Black vehicle base 6x10 (4 connectors) x1\", \"parts\": [{\"color\": \"Black\", \"name\": \"vehicle base 6x10 (4 connectors)\", \"part_id\": \"65202\", \"quantity\": 1}]}]",
+        "parts": "[{\"color\": \"Black\", \"name\": \"vehicle base 6x10 (4 connectors)\", \"part_id\": \"65202\", \"quantity\": 1}]",
+        "step_num": 1
+      }
+    },
+    {
+      "id": "step_2",
+      "document": "Step 2.\nParts: Orange plate 1x4 x2.\nInstruction: Both horizontal: one centered on the front protruding 4-stud row, the other front-back symmetric on the back row; the central well stays exposed.",
+      "metadata": {
+        "instruction": "Both horizontal: one centered on the front protruding 4-stud row, the other front-back symmetric on the back row; the central well stays exposed.",
+        "parts": "[{\"color\": \"Orange\", \"name\": \"plate 1x4\", \"part_id\": \"3710\", \"quantity\": 2}]",
+        "substeps": "[{\"node\": \"step_02\", \"instruction\": \"Both horizontal: one centered on the front protruding 4-stud row, the other front-back symmetric on the back row; the central well stays exposed.\", \"parts_line\": \"Orange plate 1x4 x2\", \"parts\": [{\"color\": \"Orange\", \"name\": \"plate 1x4\", \"part_id\": \"3710\", \"quantity\": 2}]}]",
+        "step_num": 2
+      }
+    },
+    {
+      "id": "step_3",
+      "document": "Step 3.\nParts: Lime smooth slope 1x2x2/3 x1; Light Gray steering wheel on 1x2 plate x1.\nInstruction: Steering wheel: vertical, centered, on the 4th column from the left, disc facing right. Lime smooth slope (seatback): vertical, centered, on the 4th column from the right, slope facing left. 2 empty columns between them. Locks head=left, tail=right.",
+      "metadata": {
+        "substeps": "[{\"node\": \"step_03\", \"instruction\": \"Steering wheel: vertical, centered, on the 4th column from the left, disc facing right. Lime smooth slope (seatback): vertical, centered, on the 4th column from the right, slope facing left. 2 empty columns between them. Locks head=left, tail=right.\", \"parts_line\": \"Lime smooth slope 1x2x2/3 x1; Light Gray steering wheel on 1x2 plate x1\", \"parts\": [{\"color\": \"Lime\", \"name\": \"smooth slope 1x2x2/3\", \"part_id\": \"85984\", \"quantity\": 1}, {\"color\": \"Light Gray\", \"name\": \"steering wheel on 1x2 plate\", \"part_id\": \"3829c01\", \"quantity\": 1}]}]",
+        "parts": "[{\"color\": \"Lime\", \"name\": \"smooth slope 1x2x2/3\", \"part_id\": \"85984\", \"quantity\": 1}, {\"color\": \"Light Gray\", \"name\": \"steering wheel on 1x2 plate\", \"part_id\": \"3829c01\", \"quantity\": 1}]",
+        "step_num": 3,
+        "instruction": "Steering wheel: vertical, centered, on the 4th column from the left, disc facing right. Lime smooth slope (seatback): vertical, centered, on the 4th column from the right, slope facing left. 2 empty columns between them. Locks head=left, tail=right."
+      }
+    },
+    {
+      "id": "step_4",
+      "document": "Step 4.\nParts: Orange brick 2x2 x1; Lime inverted slope 45deg 2x2 x1.\nInstruction: Orange 2x2 brick to the right of the seatback. Lime inverted slope to the right of the orange brick, overhanging 1 row to the right with its slope hanging down to the right.",
+      "metadata": {
+        "step_num": 4,
+        "instruction": "Orange 2x2 brick to the right of the seatback. Lime inverted slope to the right of the orange brick, overhanging 1 row to the right with its slope hanging down to the right.",
+        "substeps": "[{\"node\": \"step_04\", \"instruction\": \"Orange 2x2 brick to the right of the seatback. Lime inverted slope to the right of the orange brick, overhanging 1 row to the right with its slope hanging down to the right.\", \"parts_line\": \"Orange brick 2x2 x1; Lime inverted slope 45deg 2x2 x1\", \"parts\": [{\"color\": \"Orange\", \"name\": \"brick 2x2\", \"part_id\": \"3003\", \"quantity\": 1}, {\"color\": \"Lime\", \"name\": \"inverted slope 45deg 2x2\", \"part_id\": \"3660\", \"quantity\": 1}]}]",
+        "parts": "[{\"color\": \"Orange\", \"name\": \"brick 2x2\", \"part_id\": \"3003\", \"quantity\": 1}, {\"color\": \"Lime\", \"name\": \"inverted slope 45deg 2x2\", \"part_id\": \"3660\", \"quantity\": 1}]"
+      }
+    },
+    {
+      "id": "step_5",
+      "document": "Step 5.\nParts: Trans-Red flat tile 1x2 x2.\nInstruction: One horizontal on the 2 high studs behind the Step-4 pieces; another front-back symmetric at the front. Two tail lights, mirrored front-back.",
+      "metadata": {
+        "parts": "[{\"color\": \"Trans-Red\", \"name\": \"flat tile 1x2\", \"part_id\": \"3069a\", \"quantity\": 2}]",
+        "substeps": "[{\"node\": \"step_05\", \"instruction\": \"One horizontal on the 2 high studs behind the Step-4 pieces; another front-back symmetric at the front. Two tail lights, mirrored front-back.\", \"parts_line\": \"Trans-Red flat tile 1x2 x2\", \"parts\": [{\"color\": \"Trans-Red\", \"name\": \"flat tile 1x2\", \"part_id\": \"3069a\", \"quantity\": 2}]}]",
+        "step_num": 5,
+        "instruction": "One horizontal on the 2 high studs behind the Step-4 pieces; another front-back symmetric at the front. Two tail lights, mirrored front-back."
+      }
+    },
+    {
+      "id": "step_6",
+      "document": "Step 6.\nParts: Lime slope 45deg 2x1 x2.\nInstruction: Two horizontal, to the left of the tail lights on a lower level, slopes facing left; one front, one back (front-back symmetric).",
+      "metadata": {
+        "parts": "[{\"color\": \"Lime\", \"name\": \"slope 45deg 2x1\", \"part_id\": \"3040\", \"quantity\": 2}]",
+        "instruction": "Two horizontal, to the left of the tail lights on a lower level, slopes facing left; one front, one back (front-back symmetric).",
+        "step_num": 6,
+        "substeps": "[{\"node\": \"step_06\", \"instruction\": \"Two horizontal, to the left of the tail lights on a lower level, slopes facing left; one front, one back (front-back symmetric).\", \"parts_line\": \"Lime slope 45deg 2x1 x2\", \"parts\": [{\"color\": \"Lime\", \"name\": \"slope 45deg 2x1\", \"part_id\": \"3040\", \"quantity\": 2}]}]"
+      }
+    },
+    {
+      "id": "step_7",
+      "document": "Step 7.\nParts: Black rounded plate 1x4 x1; Black plate 2x2 x1.\nInstruction: Rounded 1x4 plate: vertical, on top of the two Step-6 Lime slopes plus the brick between them. 2x2 plate: to the right of the rounded plate, centered; the rightmost column stays empty for now.",
+      "metadata": {
+        "instruction": "Rounded 1x4 plate: vertical, on top of the two Step-6 Lime slopes plus the brick between them. 2x2 plate: to the right of the rounded plate, centered; the rightmost column stays empty for now.",
+        "parts": "[{\"color\": \"Black\", \"name\": \"rounded plate 1x4\", \"part_id\": \"77845\", \"quantity\": 1}, {\"color\": \"Black\", \"name\": \"plate 2x2\", \"part_id\": \"3022\", \"quantity\": 1}]",
+        "substeps": "[{\"node\": \"step_07\", \"instruction\": \"Rounded 1x4 plate: vertical, on top of the two Step-6 Lime slopes plus the brick between them. 2x2 plate: to the right of the rounded plate, centered; the rightmost column stays empty for now.\", \"parts_line\": \"Black rounded plate 1x4 x1; Black plate 2x2 x1\", \"parts\": [{\"color\": \"Black\", \"name\": \"rounded plate 1x4\", \"part_id\": \"77845\", \"quantity\": 1}, {\"color\": \"Black\", \"name\": \"plate 2x2\", \"part_id\": \"3022\", \"quantity\": 1}]}]",
+        "step_num": 7
+      }
+    },
+    {
+      "id": "step_8",
+      "document": "Step 8.\nParts: Black plate 1x2 with 2 vertical clasps x1.\nInstruction: Vertical, to the right of the 2x2 plate, clasps facing right (tail); holds the spoiler in Step 12.",
+      "metadata": {
+        "step_num": 8,
+        "parts": "[{\"color\": \"Black\", \"name\": \"plate 1x2 with 2 vertical clasps\", \"part_id\": \"60470b\", \"quantity\": 1}]",
+        "instruction": "Vertical, to the right of the 2x2 plate, clasps facing right (tail); holds the spoiler in Step 12.",
+        "substeps": "[{\"node\": \"step_08\", \"instruction\": \"Vertical, to the right of the 2x2 plate, clasps facing right (tail); holds the spoiler in Step 12.\", \"parts_line\": \"Black plate 1x2 with 2 vertical clasps x1\", \"parts\": [{\"color\": \"Black\", \"name\": \"plate 1x2 with 2 vertical clasps\", \"part_id\": \"60470b\", \"quantity\": 1}]}]"
+      }
+    },
+    {
+      "id": "step_9",
+      "document": "Step 9.\nParts: Lime slope 45deg 2x1 x2.\nInstruction: One vertical on the back half of the Step-7 rounded 1x4 plate, slope facing back; the other vertical directly in front of it, slope facing front. High ends meet in the middle, forming a front-back symmetric ridge.",
+      "metadata": {
+        "parts": "[{\"color\": \"Lime\", \"name\": \"slope 45deg 2x1\", \"part_id\": \"3040\", \"quantity\": 2}]",
+        "step_num": 9,
+        "instruction": "One vertical on the back half of the Step-7 rounded 1x4 plate, slope facing back; the other vertical directly in front of it, slope facing front. High ends meet in the middle, forming a front-back symmetric ridge.",
+        "substeps": "[{\"node\": \"step_09\", \"instruction\": \"One vertical on the back half of the Step-7 rounded 1x4 plate, slope facing back; the other vertical directly in front of it, slope facing front. High ends meet in the middle, forming a front-back symmetric ridge.\", \"parts_line\": \"Lime slope 45deg 2x1 x2\", \"parts\": [{\"color\": \"Lime\", \"name\": \"slope 45deg 2x1\", \"part_id\": \"3040\", \"quantity\": 2}]}]"
+      }
+    },
+    {
+      "id": "step_10",
+      "document": "Step 10.\nParts: Orange jumper plate 1x2 (1 center stud) x2.\nInstruction: One vertical on top of the two Step-9 slopes; the other vertical, centered, to the right of the first on a lower level. (PDF camera to LeftRear; judge by the fixed frame.)",
+      "metadata": {
+        "substeps": "[{\"node\": \"step_10\", \"instruction\": \"One vertical on top of the two Step-9 slopes; the other vertical, centered, to the right of the first on a lower level. (PDF camera to LeftRear; judge by the fixed frame.)\", \"parts_line\": \"Orange jumper plate 1x2 (1 center stud) x2\", \"parts\": [{\"color\": \"Orange\", \"name\": \"jumper plate 1x2 (1 center stud)\", \"part_id\": \"15573\", \"quantity\": 2}]}]",
+        "step_num": 10,
+        "parts": "[{\"color\": \"Orange\", \"name\": \"jumper plate 1x2 (1 center stud)\", \"part_id\": \"15573\", \"quantity\": 2}]",
+        "instruction": "One vertical on top of the two Step-9 slopes; the other vertical, centered, to the right of the first on a lower level. (PDF camera to LeftRear; judge by the fixed frame.)"
+      }
+    },
+    {
+      "id": "step_11",
+      "document": "Step 11.\nParts: Lime curved wedge 3x4 (3 sloped sides) x1.\nInstruction: Horizontal, long slope and narrow end facing right, on the right edge; underside cutout on the left covering the Step-10 jumper. Forms the rounded rear engine cover.",
+      "metadata": {
+        "parts": "[{\"color\": \"Lime\", \"name\": \"curved wedge 3x4 (3 sloped sides)\", \"part_id\": \"64225\", \"quantity\": 1}]",
+        "step_num": 11,
+        "instruction": "Horizontal, long slope and narrow end facing right, on the right edge; underside cutout on the left covering the Step-10 jumper. Forms the rounded rear engine cover.",
+        "substeps": "[{\"node\": \"step_11\", \"instruction\": \"Horizontal, long slope and narrow end facing right, on the right edge; underside cutout on the left covering the Step-10 jumper. Forms the rounded rear engine cover.\", \"parts_line\": \"Lime curved wedge 3x4 (3 sloped sides) x1\", \"parts\": [{\"color\": \"Lime\", \"name\": \"curved wedge 3x4 (3 sloped sides)\", \"part_id\": \"64225\", \"quantity\": 1}]}]"
+      }
+    },
+    {
+      "id": "step_12",
+      "document": "Step 12.\nParts: Black vehicle spoiler (bottom shaft, ~2x4) x1.\nInstruction: Snap the bottom shaft into the right-facing clasps from Step 8, then flip the wing plate up. Wing spans the tail, centered. (Slides in from the tail end.)",
+      "metadata": {
+        "parts": "[{\"color\": \"Black\", \"name\": \"vehicle spoiler (bottom shaft, ~2x4)\", \"part_id\": \"98834\", \"quantity\": 1}]",
+        "instruction": "Snap the bottom shaft into the right-facing clasps from Step 8, then flip the wing plate up. Wing spans the tail, centered. (Slides in from the tail end.)",
+        "substeps": "[{\"node\": \"step_12\", \"instruction\": \"Snap the bottom shaft into the right-facing clasps from Step 8, then flip the wing plate up. Wing spans the tail, centered. (Slides in from the tail end.)\", \"parts_line\": \"Black vehicle spoiler (bottom shaft, ~2x4) x1\", \"parts\": [{\"color\": \"Black\", \"name\": \"vehicle spoiler (bottom shaft, ~2x4)\", \"part_id\": \"98834\", \"quantity\": 1}]}]",
+        "step_num": 12
+      }
+    },
+    {
+      "id": "step_13",
+      "document": "Step 13.\nParts: Black single-step curved tile 1x2 x1.\nInstruction: Horizontal on the highest stud, curve facing right; its right half sits atop the Step-11 Lime 3x4 curve.",
+      "metadata": {
+        "substeps": "[{\"node\": \"step_13\", \"instruction\": \"Horizontal on the highest stud, curve facing right; its right half sits atop the Step-11 Lime 3x4 curve.\", \"parts_line\": \"Black single-step curved tile 1x2 x1\", \"parts\": [{\"color\": \"Black\", \"name\": \"single-step curved tile 1x2\", \"part_id\": \"11477\", \"quantity\": 1}]}]",
+        "step_num": 13,
+        "parts": "[{\"color\": \"Black\", \"name\": \"single-step curved tile 1x2\", \"part_id\": \"11477\", \"quantity\": 1}]",
+        "instruction": "Horizontal on the highest stud, curve facing right; its right half sits atop the Step-11 Lime 3x4 curve."
+      }
+    },
+    {
+      "id": "step_14",
+      "document": "Step 14.\nParts: Black rounded long plate (18980) x1; Lime curved brick 2x6 printed 40 (44126) x1; Orange slope 1x1 cheese (54200) x2.\nInstruction: [Local sub-build frame: nose-tip = front.] Base: vertical (long axis front-back); the rounded (semicircular) end faces front as the nose tip, the square end to the back.\nEngine hood (40): vertical, stacked on the base; the low narrow (sloped) end faces front toward the tip, the high end to the back extending past the base rear; the 40 print faces up.\nFront-wing tips: two orange 1x1 cheese slopes on the front (nose-tip) left and right corners, hugging both sides of the hood narrow end; slopes face inward toward each other (left corner slopes right, right corner slopes left).\nMount: rotate the module to the left - nose tip faces left (front of car), long axis now left-right, 40 up with the narrow end at the left; slide in from the left, the rear part landing on the 2 middle rows, right edge touching the steering wheel.",
+      "metadata": {
+        "instruction": "[Local sub-build frame: nose-tip = front.] Base: vertical (long axis front-back); the rounded (semicircular) end faces front as the nose tip, the square end to the back.\nEngine hood (40): vertical, stacked on the base; the low narrow (sloped) end faces front toward the tip, the high end to the back extending past the base rear; the 40 print faces up.\nFront-wing tips: two orange 1x1 cheese slopes on the front (nose-tip) left and right corners, hugging both sides of the hood narrow end; slopes face inward toward each other (left corner slopes right, right corner slopes left).\nMount: rotate the module to the left - nose tip faces left (front of car), long axis now left-right, 40 up with the narrow end at the left; slide in from the left, the rear part landing on the 2 middle rows, right edge touching the steering wheel.",
+        "parts": "[{\"color\": \"Black\", \"name\": \"rounded long plate\", \"part_id\": \"18980\", \"quantity\": 1}, {\"color\": \"Lime\", \"name\": \"curved brick 2x6 printed 40\", \"part_id\": \"44126\", \"quantity\": 1}, {\"color\": \"Orange\", \"name\": \"slope 1x1 cheese\", \"part_id\": \"54200\", \"quantity\": 2}]",
+        "step_num": 14,
+        "substeps": "[{\"node\": \"step_14_01_01\", \"instruction\": \"[Local sub-build frame: nose-tip = front.] Base: vertical (long axis front-back); the rounded (semicircular) end faces front as the nose tip, the square end to the back.\", \"parts_line\": \"Black rounded long plate (18980) x1\", \"parts\": [{\"color\": \"Black\", \"name\": \"rounded long plate\", \"part_id\": \"18980\", \"quantity\": 1}]}, {\"node\": \"step_14_01_02\", \"instruction\": \"Engine hood (40): vertical, stacked on the base; the low narrow (sloped) end faces front toward the tip, the high end to the back extending past the base rear; the 40 print faces up.\", \"parts_line\": \"Lime curved brick 2x6 printed 40 (44126) x1\", \"parts\": [{\"color\": \"Lime\", \"name\": \"curved brick 2x6 printed 40\", \"part_id\": \"44126\", \"quantity\": 1}]}, {\"node\": \"step_14_01_03\", \"instruction\": \"Front-wing tips: two orange 1x1 cheese slopes on the front (nose-tip) left and right corners, hugging both sides of the hood narrow end; slopes face inward toward each other (left corner slopes right, right corner slopes left).\", \"parts_line\": \"Orange slope 1x1 cheese (54200) x2\", \"parts\": [{\"color\": \"Orange\", \"name\": \"slope 1x1 cheese\", \"part_id\": \"54200\", \"quantity\": 2}]}, {\"node\": \"step_14_01\", \"instruction\": \"Mount: rotate the module to the left - nose tip faces left (front of car), long axis now left-right, 40 up with the narrow end at the left; slide in from the left, the rear part landing on the 2 middle rows, right edge touching the steering wheel.\", \"parts_line\": \"\", \"parts\": []}]"
+      }
+    },
+    {
+      "id": "step_15",
+      "document": "Step 15.\nParts: Lime slope 45deg 2x1 x2.\nInstruction: Two horizontal, behind the hood rightmost column and the steering wheel, slopes facing right; plus one front-back symmetric at the front, also slope facing right.",
+      "metadata": {
+        "parts": "[{\"color\": \"Lime\", \"name\": \"slope 45deg 2x1\", \"part_id\": \"3040\", \"quantity\": 2}]",
+        "instruction": "Two horizontal, behind the hood rightmost column and the steering wheel, slopes facing right; plus one front-back symmetric at the front, also slope facing right.",
+        "substeps": "[{\"node\": \"step_15\", \"instruction\": \"Two horizontal, behind the hood rightmost column and the steering wheel, slopes facing right; plus one front-back symmetric at the front, also slope facing right.\", \"parts_line\": \"Lime slope 45deg 2x1 x2\", \"parts\": [{\"color\": \"Lime\", \"name\": \"slope 45deg 2x1\", \"part_id\": \"3040\", \"quantity\": 2}]}]",
+        "step_num": 15
+      }
+    },
+    {
+      "id": "step_16",
+      "document": "Step 16.\nParts: Black rounded plate 1x4 x1 (same part as Step 7).\nInstruction: Vertical, on top of the two Step-15 Lime slopes plus the hood rightmost column. (Same part as Step 7.)",
+      "metadata": {
+        "step_num": 16,
+        "substeps": "[{\"node\": \"step_16\", \"instruction\": \"Vertical, on top of the two Step-15 Lime slopes plus the hood rightmost column. (Same part as Step 7.)\", \"parts_line\": \"Black rounded plate 1x4 x1 (same part as Step 7)\", \"parts\": [{\"color\": \"Black\", \"name\": \"rounded plate 1x4\", \"part_id\": \"77845\", \"quantity\": 1}]}]",
+        "parts": "[{\"color\": \"Black\", \"name\": \"rounded plate 1x4\", \"part_id\": \"77845\", \"quantity\": 1}]",
+        "instruction": "Vertical, on top of the two Step-15 Lime slopes plus the hood rightmost column. (Same part as Step 7.)"
+      }
+    },
+    {
+      "id": "step_17",
+      "document": "Step 17.\nParts: Lime smooth slope 1x2x2/3 x1; Orange jumper plate 1x2 x1.\nInstruction: Orange jumper: vertical, centered, on top of the Step-16 rounded plate. Lime smooth slope: vertical, to the left of the jumper, slope facing left (head). (PDF camera back to LeftFront.)",
+      "metadata": {
+        "parts": "[{\"color\": \"Lime\", \"name\": \"smooth slope 1x2x2/3\", \"part_id\": \"85984\", \"quantity\": 1}, {\"color\": \"Orange\", \"name\": \"jumper plate 1x2\", \"part_id\": \"15573\", \"quantity\": 1}]",
+        "step_num": 17,
+        "substeps": "[{\"node\": \"step_17\", \"instruction\": \"Orange jumper: vertical, centered, on top of the Step-16 rounded plate. Lime smooth slope: vertical, to the left of the jumper, slope facing left (head). (PDF camera back to LeftFront.)\", \"parts_line\": \"Lime smooth slope 1x2x2/3 x1; Orange jumper plate 1x2 x1\", \"parts\": [{\"color\": \"Lime\", \"name\": \"smooth slope 1x2x2/3\", \"part_id\": \"85984\", \"quantity\": 1}, {\"color\": \"Orange\", \"name\": \"jumper plate 1x2\", \"part_id\": \"15573\", \"quantity\": 1}]}]",
+        "instruction": "Orange jumper: vertical, centered, on top of the Step-16 rounded plate. Lime smooth slope: vertical, to the left of the jumper, slope facing left (head). (PDF camera back to LeftFront.)"
+      }
+    },
+    {
+      "id": "step_18",
+      "document": "Step 18.\nParts: Lime curved 1x4x1 rounded, printed AIR (4045) x2.\nInstruction: One horizontal on the frontmost row, curve facing front; the other front-back symmetric on the backmost row, curve facing back. Both printed AIR.",
+      "metadata": {
+        "parts": "[{\"color\": \"Lime\", \"name\": \"curved 1x4x1 rounded, printed AIR\", \"part_id\": \"4045\", \"quantity\": 2}]",
+        "instruction": "One horizontal on the frontmost row, curve facing front; the other front-back symmetric on the backmost row, curve facing back. Both printed AIR.",
+        "substeps": "[{\"node\": \"step_18\", \"instruction\": \"One horizontal on the frontmost row, curve facing front; the other front-back symmetric on the backmost row, curve facing back. Both printed AIR.\", \"parts_line\": \"Lime curved 1x4x1 rounded, printed AIR (4045) x2\", \"parts\": [{\"color\": \"Lime\", \"name\": \"curved 1x4x1 rounded, printed AIR\", \"part_id\": \"4045\", \"quantity\": 2}]}]",
+        "step_num": 18
+      }
+    },
+    {
+      "id": "step_19",
+      "document": "Step 19.\nParts: Rim 11208 x4; Tire 11209 x4.\nInstruction: Build 4 wheels: press each rim (11208) into a tire (11209).\nPush the 4 wheels onto the base 4 connectors, spokes facing outward. All four seated = finished model.",
+      "metadata": {
+        "parts": "[{\"color\": \"Light Bluish Gray\", \"name\": \"Rim\", \"part_id\": \"11208\", \"quantity\": 4}, {\"color\": \"Black\", \"name\": \"Tire\", \"part_id\": \"11209\", \"quantity\": 4}]",
+        "step_num": 19,
+        "instruction": "Build 4 wheels: press each rim (11208) into a tire (11209).\nPush the 4 wheels onto the base 4 connectors, spokes facing outward. All four seated = finished model.",
+        "substeps": "[{\"node\": \"step_19_01_01..04\", \"instruction\": \"Build 4 wheels: press each rim (11208) into a tire (11209).\", \"parts_line\": \"Rim 11208 x4; Tire 11209 x4\", \"parts\": [{\"color\": \"Light Bluish Gray\", \"name\": \"Rim\", \"part_id\": \"11208\", \"quantity\": 4}, {\"color\": \"Black\", \"name\": \"Tire\", \"part_id\": \"11209\", \"quantity\": 4}]}, {\"node\": \"step_19_01..04\", \"instruction\": \"Push the 4 wheels onto the base 4 connectors, spokes facing outward. All four seated = finished model.\", \"parts_line\": \"\", \"parts\": []}]"
+      }
+    },
+    {
+      "id": "orientation_frame",
+      "document": "Read every placement from the fixed reference render — a three-quarter view, by default from the Left-Front, with a few steps noting a Left-Rear camera (use whichever the step names). In this fixed frame the car's long axis runs left-to-right: the head/front — the narrow end the steering wheel faces — is on the LEFT, and the tail/back — the end with the black rear wing — is on the RIGHT. Head and tail are only locked once the steering wheel appears in Step 3, so for Steps 1-2 just keep the long axis horizontal. Count stud columns from the left (head) end toward the right unless a step says to count from the right. 'Horizontal' and 'vertical' describe how one piece's long axis sits in this frame. When a step calls a pair 'front-back symmetric' or 'left-right symmetric', it means a mirror-image pair placed symmetrically across the car's centerline; because the render is an oblique three-quarter angle, such a pair can look shifted on screen, so always confirm a piece by how it attaches to the piece beneath it and by whether the two pieces mirror each other, never by raw screen position alone. Colors and part numbers come from the parts list.",
+      "metadata": {
+        "kind": "orientation"
+      }
+    }
+  ]
+}

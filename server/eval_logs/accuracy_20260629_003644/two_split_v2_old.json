@@ -1,0 +1,1029 @@
+{
+  "summary": {
+    "config": "two_split_v2_old",
+    "model": "anthropic/claude-sonnet-4.6",
+    "mode": "two_split",
+    "note": "OLD 2-image prompt (control)",
+    "n_scored": 18,
+    "product_acc": 0.333,
+    "primary_acc": 0.167,
+    "id_recall": 0.5,
+    "id_acc": 0.333,
+    "rot_acc": 0.333,
+    "shift_acc": 0.389,
+    "avg_latency": 15.8,
+    "per_case_product": {
+      "136_step2": 1.0,
+      "659_step3": 0.0,
+      "720_step4": 1.0,
+      "758_step5": 0.0,
+      "811_step6": 0.0,
+      "888_step16": 0.0
+    },
+    "errors": []
+  },
+  "rows": [
+    {
+      "config": "two_split_v2_old",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "two_split",
+      "case": "136_step2",
+      "rep": 0,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": true,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": true
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [
+          1
+        ],
+        "fault_class_detail": {
+          "0": true
+        },
+        "product_pass": true,
+        "confidence": 7,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 90,
+            "wrong": [
+              50.0,
+              -19.9999,
+              -85.9834
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 90,
+            "wrong": [
+              -50.0005,
+              -20.0,
+              -85.9834
+            ]
+          }
+        ],
+        "latency_s": 17.74
+      },
+      "used": [
+        "_artifacts/splits/1781534136_virtual.jpg",
+        "_artifacts/splits/1781534136_physical.jpg"
+      ],
+      "error": "",
+      "raw": "I'll analyze each piece systematically.\n\n**Piece ID 0 (3710_Orange_1, right side):**\n- Virtual target: 1×4 plate oriented lengthwise (long axis front-to-back), placed along the RIGHT long edge of the central channel, at coord (50, -20, -86).\n- Physical build: I can see one orange 1×4 plate on the right/upper side of the chassis — it appears oriented CROSSWISE (long axis left-right), placed across the top/front end of the chassis rather than lengthwise along the right edge.\n- Verdict: rotated 90°\n\n**Piece ID 1 (3710_Orange_2, left side):**\n- Virtual target: 1×4 plate oriented lengthwise (long axis front-to-back), placed along the LEFT long edge of the central channel, at coord (-50, -20, -86).\n- Physical build: The second orange plate on the left side also appears oriented CROSSWISE (long axis left-right), running across the chassis rather than along it lengthwise.\n- Verdict: rotated 90°\n\nBoth orange 1×4 plates appear to be rotated 90° — placed crosswise across the chassis instead of lengthwise along each long edge of the central channel.\n\n```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"Virtual: long axis front-to-back (lengthwise along right edge). Physical: long axis left-right (crosswise across chassis top).\",\n      \"position\": \"Virtual: right long edge of channel, mid-section. Physical: appears near top/front end, crosswise.\",\n      \"verdict\": \"rotated\",\n      \"rotation_error_deg\": 90\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"Virtual: long axis front-to-back (lengthwise along left edge). Physical: long axis left-right (crosswise across chassis).\",\n      \"position\": \"Virtual: left long edge of channel, mid-section. Physical: left side but crosswise orientation.\",\n      \"verdict\": \"rotated\",\n      \"rotation_error_deg\": 90\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 0,\n      \"piece_name\": \"3710_Orange_1\",\n      \"correct_coord\": [50.0, -19.9999, -85.9834],\n      \"wrong_coord\": [50.0, -19.9999, -85.9834],\n      \"rotation_error_deg\": 90\n    },\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3710_Orange_2\",\n      \"correct_coord\": [-50.0005, -20.0, -85.9834],\n      \"wrong_coord\": [-50.0005, -20.0, -85.9834],\n      \"rotation_error_deg\": 90\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\n    \"ID 0: orange 1×4 plate rotated 90° — placed crosswise instead of lengthwise along the right channel edge.\",\n    \"ID 1: orange 1×4 plate rotated 90° — placed crosswise instead of lengthwise along the left channel edge.\"\n  ],\n  \"required_actions\": [\n    \"Rotate piece ID 0 (right orange 1×4) 90° so its long axis runs front-to-back along the right edge of the central channel.\",\n    \"Rotate piece ID 1 (left orange 1×4) 90° so its long axis runs front-to-back along the left edge of the central channel.\"\n  ],\n  \"confidence\": 7,\n  \"feedback\": \"Both orange 1×4 plates are rotated 90°. They should run lengthwise (front-to-back) along each long edge of the central channel, not crosswise. Rotate each plate so its long axis aligns with the car's length.\"\n}\n```"
+    },
+    {
+      "config": "two_split_v2_old",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "two_split",
+      "case": "136_step2",
+      "rep": 1,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": true,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": true
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [
+          1
+        ],
+        "fault_class_detail": {
+          "0": true
+        },
+        "product_pass": true,
+        "confidence": 6,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 90,
+            "wrong": [
+              10.0,
+              -19.9999,
+              -130.0
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 90,
+            "wrong": [
+              -30.0,
+              -20.0,
+              -130.0
+            ]
+          }
+        ],
+        "latency_s": 16.55
+      },
+      "used": [
+        "_artifacts/splits/1781534136_virtual.jpg",
+        "_artifacts/splits/1781534136_physical.jpg"
+      ],
+      "error": "",
+      "raw": "I'll analyze each piece systematically.\n\n**Piece ID 0 (3710_Orange_1, right side):**\n- Virtual target: 1×4 plate oriented lengthwise (long axis front-to-back), placed along the RIGHT long edge of the central channel, centered on the middle section.\n- Physical build: I can see one orange 1×4 plate on the right/upper side of the chassis — it appears oriented CROSSWISE (long axis left-right), placed near the top/front end of the chassis rather than along the long edge lengthwise.\n- Verdict: rotated 90°, and shifted toward the front end.\n\n**Piece ID 1 (3710_Orange_2, left side):**\n- Virtual target: 1×4 plate oriented lengthwise (long axis front-to-back), placed along the LEFT long edge of the central channel.\n- Physical build: The second orange plate on the left side also appears oriented CROSSWISE (long axis left-right), placed near the top/front of the chassis.\n- Verdict: rotated 90°, and shifted toward the front end.\n\nBoth orange plates are rotated 90° and shifted forward compared to the target, which shows them running lengthwise along the channel sides in the middle section.\n\n```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"Virtual: long axis front-to-back (lengthwise). Physical: long axis left-right (crosswise).\",\n      \"position\": \"Virtual: right long edge of channel, middle section. Physical: near front/top end of chassis, crosswise.\",\n      \"verdict\": \"rotated\",\n      \"rotation_error_deg\": 90\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"Virtual: long axis front-to-back (lengthwise). Physical: long axis left-right (crosswise).\",\n      \"position\": \"Virtual: left long edge of channel, middle section. Physical: near front/top end of chassis, crosswise.\",\n      \"verdict\": \"rotated\",\n      \"rotation_error_deg\": 90\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 0,\n      \"piece_name\": \"3710_Orange_1\",\n      \"correct_coord\": [50.0, -19.9999, -85.9834],\n      \"wrong_coord\": [10.0, -19.9999, -130.0],\n      \"rotation_error_deg\": 90\n    },\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3710_Orange_2\",\n      \"correct_coord\": [-50.0005, -20.0, -85.9834],\n      \"wrong_coord\": [-30.0, -20.0, -130.0],\n      \"rotation_error_deg\": 90\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\n    \"ID 0: Orange 1×4 plate is rotated 90° (crosswise instead of lengthwise) and shifted toward the front end.\",\n    \"ID 1: Orange 1×4 plate is rotated 90° (crosswise instead of lengthwise) and shifted toward the front end.\"\n  ],\n  \"required_actions\": [\n    \"Rotate both orange 1×4 plates 90° so their long axis runs front-to-back (lengthwise).\",\n    \"Reposition each plate along its respective long edge of the central channel, centered on the middle section, symmetric left and right.\"\n  ],\n  \"confidence\": 6,\n  \"feedback\": \"Both orange 1×4 plates need to be rotated 90° and repositioned. They should run lengthwise along each long edge of the central channel in the middle section, mirroring each other left-to-right, not crosswise near the front end.\"\n}\n```"
+    },
+    {
+      "config": "two_split_v2_old",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "two_split",
+      "case": "136_step2",
+      "rep": 2,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": true,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": true
+        },
+        "shift_detail": {
+          "0": true
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [
+          1
+        ],
+        "fault_class_detail": {
+          "0": true
+        },
+        "product_pass": true,
+        "confidence": 6,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 90,
+            "wrong": [
+              10.0,
+              40.0,
+              -85.98
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 90,
+            "wrong": [
+              -30.0,
+              40.0,
+              -85.98
+            ]
+          }
+        ],
+        "latency_s": 19.73
+      },
+      "used": [
+        "_artifacts/splits/1781534136_virtual.jpg",
+        "_artifacts/splits/1781534136_physical.jpg"
+      ],
+      "error": "",
+      "raw": "I'll analyze each piece systematically.\n\n**Piece ID 0 (3710_Orange_1, right side):**\n- Virtual target: 1×4 plate oriented lengthwise (long axis front-to-back), placed along the RIGHT long edge of the central channel, centered on the middle section.\n- Physical build: I can see one orange 1×4 plate on the right/upper side of the chassis — it appears oriented CROSSWISE (long axis left-right), not lengthwise. It sits near the top/front end of the chassis rather than along the long edge centered on the middle section.\n- Verdict: rotated 90°, and shifted toward the front end.\n\n**Piece ID 1 (3710_Orange_2, left side):**\n- Virtual target: 1×4 plate oriented lengthwise (long axis front-to-back), placed along the LEFT long edge of the central channel, symmetric to ID 0.\n- Physical build: The second orange plate on the left side also appears oriented CROSSWISE (long axis left-right), running across the chassis rather than along it. It is placed near the upper/front portion of the chassis.\n- Verdict: rotated 90°, and shifted toward the front.\n\nBoth orange plates appear rotated 90° and shifted toward the front end of the chassis.\n\n```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"Virtual: long axis front-to-back (lengthwise) along right channel edge. Physical: long axis appears crosswise (left-right), rotated 90°.\",\n      \"position\": \"Virtual: right side, middle section of chassis. Physical: placed near the front/top end of the chassis, shifted forward.\",\n      \"verdict\": \"rotated\",\n      \"rotation_error_deg\": 90\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"Virtual: long axis front-to-back (lengthwise) along left channel edge. Physical: long axis appears crosswise (left-right), rotated 90°.\",\n      \"position\": \"Virtual: left side, middle section of chassis. Physical: placed near the front/top end of the chassis, shifted forward.\",\n      \"verdict\": \"rotated\",\n      \"rotation_error_deg\": 90\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 0,\n      \"piece_name\": \"3710_Orange_1\",\n      \"correct_coord\": [50.0, -20.0, -85.98],\n      \"wrong_coord\": [10.0, 40.0, -85.98],\n      \"rotation_error_deg\": 90\n    },\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3710_Orange_2\",\n      \"correct_coord\": [-50.0, -20.0, -85.98],\n      \"wrong_coord\": [-30.0, 40.0, -85.98],\n      \"rotation_error_deg\": 90\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\n    \"ID 0: orange 1×4 plate rotated 90° (crosswise instead of lengthwise) and shifted toward the front of the chassis.\",\n    \"ID 1: orange 1×4 plate rotated 90° (crosswise instead of lengthwise) and shifted toward the front of the chassis.\"\n  ],\n  \"required_actions\": [\n    \"Rotate both orange 1×4 plates 90° so their long axis runs front-to-back (lengthwise).\",\n    \"Reposition each plate along its respective long edge of the central channel, centered on the middle four stud columns, one on each side symmetrically.\"\n  ],\n  \"confidence\": 6,\n  \"feedback\": \"Both orange 1×4 plates are turned crosswise instead of lengthwise and sit too far toward the front. Rotate each 90° so the long axis runs front-to-back, then slide them back to the middle section, one flush against each long edge of the central channel.\"\n}\n```"
+    },
+    {
+      "config": "two_split_v2_old",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "two_split",
+      "case": "659_step3",
+      "rep": 0,
+      "score": {
+        "rep_ids": [
+          1
+        ],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [
+          1
+        ],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": 7,
+        "reported": [
+          {
+            "id": 1,
+            "rot": 180,
+            "wrong": [
+              -0.0002,
+              -50.0002,
+              -79.8278
+            ]
+          }
+        ],
+        "latency_s": 17.25
+      },
+      "used": [
+        "_artifacts/splits/1781534659_virtual.jpg",
+        "_artifacts/splits/1781534659_physical.jpg"
+      ],
+      "error": "",
+      "raw": "I'll systematically check each piece by comparing the virtual target to the physical build.\n\n**Piece 0 (3829c01 Light Gray steering-wheel base):**\n- Virtual: Sits in the central channel toward the front (higher y coordinate = front), centered on centerline, base seated into channel.\n- Physical: I can see a gray steering-wheel piece in the central channel area, positioned toward the upper/front portion of the channel, centered. The wheel is visible and seated correctly.\n- Verdict: ok\n\n**Piece 1 (85984 Lime slope brick):**\n- Virtual: Sits directly behind the steering-wheel base (toward rear, lower y), centered, slope facing down toward front (low end forward, high end rearward).\n- Physical: I can see a lime/green piece in the channel. It appears to be behind the steering wheel base. However, examining the slope orientation — in the virtual target the slope descends toward the front (low end forward). In the physical build, the lime piece appears to have its slope oriented with the low end facing toward the rear instead of the front, suggesting a 180° rotation.\n- Verdict: rotated 180°\n\n```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"Virtual: steering wheel base seated in channel, wheel facing up toward front. Physical: matches — gray steering wheel visible, seated in channel toward front, centered.\",\n      \"position\": \"Virtual: front portion of central channel. Physical: front portion of channel, centered. Matches.\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"Virtual: slope low end faces front, high end faces rear. Physical: slope appears inverted — low end faces rear, high end faces front, indicating 180-degree rotation.\",\n      \"position\": \"Virtual: directly behind steering-wheel base, centered. Physical: behind steering-wheel base, centered. Position matches.\",\n      \"verdict\": \"rotated\",\n      \"rotation_error_deg\": 180\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"85984_Lime_1\",\n      \"correct_coord\": [-0.0002, -50.0002, -79.8278],\n      \"wrong_coord\": [-0.0002, -50.0002, -79.8278],\n      \"rotation_error_deg\": 180\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Lime slope brick (id=1) is rotated 180 degrees — its slope currently descends toward the rear, but should descend toward the front (low end forward, high end rearward).\"],\n  \"required_actions\": [\"Rotate the Lime slope brick 180 degrees so its low/sloped face points toward the front of the car (toward the steering wheel).\"],\n  \"confidence\": 7,\n  \"feedback\": \"The steering-wheel base is placed correctly. The lime slope brick needs to be flipped 180 degrees — its low end should face forward toward the steering wheel, not rearward. Remove it, rotate it, and re-seat it in the channel.\"\n}\n```"
+    },
+    {
+      "config": "two_split_v2_old",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "two_split",
+      "case": "659_step3",
+      "rep": 1,
+      "score": {
+        "rep_ids": [
+          1
+        ],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [
+          1
+        ],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": 6,
+        "reported": [
+          {
+            "id": 1,
+            "rot": 180,
+            "wrong": [
+              -0.0002,
+              -50.0002,
+              -79.8278
+            ]
+          }
+        ],
+        "latency_s": 17.21
+      },
+      "used": [
+        "_artifacts/splits/1781534659_virtual.jpg",
+        "_artifacts/splits/1781534659_physical.jpg"
+      ],
+      "error": "",
+      "raw": "I'll analyze each piece systematically.\n\n**Piece ID 0 — 3829c01 Light Gray steering-wheel base**\n\n- *Virtual target*: Sits in the central channel toward the front (higher y coord = front), centered on centerline, wheel facing upward/forward.\n- *Physical build*: I can see a gray steering-wheel piece in the central channel, positioned toward the front (upper portion of the channel). It appears centered and correctly seated.\n- *Verdict*: ok\n\n**Piece ID 1 — 85984 Lime slope brick**\n\n- *Virtual target*: Sits directly behind (rear of) the steering-wheel base, centered in channel, slope facing down toward front (low end forward, high end rearward). Coord y = -50 places it toward the rear relative to piece 0.\n- *Physical build*: The lime/green piece is visible in the channel. It appears to be placed behind the steering wheel base. However, examining the slope orientation — in the physical build the lime brick's slope appears to face toward the *rear* (low end rearward), which is the opposite of the instruction (low end should face forward). The high end appears to be toward the front in the physical build.\n- *Verdict*: rotated 180°\n\n```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"Steering wheel base seated in channel, wheel facing upward — matches virtual target front position\",\n      \"position\": \"Front section of central channel, centered — matches target\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"Virtual: slope low end faces front, high end rear. Physical: slope appears inverted — high end toward front, low end toward rear\",\n      \"position\": \"Rear of steering-wheel base in channel, centered — position matches target\",\n      \"verdict\": \"rotated\",\n      \"rotation_error_deg\": 180\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"85984_Lime_1\",\n      \"correct_coord\": [-0.0002, -50.0002, -79.8278],\n      \"wrong_coord\": [-0.0002, -50.0002, -79.8278],\n      \"rotation_error_deg\": 180\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Lime slope brick (id=1) is rotated 180°: its slope descends toward the rear instead of toward the front.\"],\n  \"required_actions\": [\"Remove the Lime slope brick and reinstall it with the low (thin) end facing forward and the high (thick) end facing rearward.\"],\n  \"confidence\": 6,\n  \"feedback\": \"The steering-wheel base looks correctly placed. The Lime slope brick is in the right spot but appears flipped 180°: flip it so the slope descends toward the front of the car (low end forward, high end toward the rear).\"\n}\n```"
+    },
+    {
+      "config": "two_split_v2_old",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "two_split",
+      "case": "659_step3",
+      "rep": 2,
+      "score": {
+        "rep_ids": [
+          1
+        ],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [
+          1
+        ],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": 6,
+        "reported": [
+          {
+            "id": 1,
+            "rot": 180,
+            "wrong": [
+              -0.0002,
+              -50.0002,
+              -79.8278
+            ]
+          }
+        ],
+        "latency_s": 14.99
+      },
+      "used": [
+        "_artifacts/splits/1781534659_virtual.jpg",
+        "_artifacts/splits/1781534659_physical.jpg"
+      ],
+      "error": "",
+      "raw": "I'll systematically check each piece by comparing the virtual target to the physical build.\n\n**Piece 0 (3829c01 Light Gray steering-wheel base):**\n- Virtual: Sits in the central channel toward the front (higher y coordinate = front), centered on centerline, base seated into channel.\n- Physical: I can see the gray steering-wheel base in the channel area. It appears centered and seated in the channel toward the front of the build. The steering wheel is visible and oriented correctly.\n- Verdict: ok\n\n**Piece 1 (85984 Lime slope brick):**\n- Virtual: Sits directly behind the steering-wheel base (lower y = rear), centered, slope facing down toward front (low end forward, high end rearward).\n- Physical: The lime/green brick is visible in the channel. It appears to be placed behind the steering wheel base, centered. However, examining the slope orientation — in the virtual target the slope descends toward the front (low end forward). In the physical build, the lime piece appears to have its slope facing the opposite direction (high end forward, low end rearward), suggesting a 180° rotation.\n- Verdict: rotated 180°\n\n```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"Steering wheel base seated in channel, wheel facing upward/front — matches virtual target\",\n      \"position\": \"Centered in channel toward front — matches virtual target\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"Virtual: slope low end forward, high end rearward. Physical: slope appears high end forward, low end rearward — 180° off\",\n      \"position\": \"Centered behind steering wheel base — position matches\",\n      \"verdict\": \"rotated\",\n      \"rotation_error_deg\": 180\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"85984_Lime_1\",\n      \"correct_coord\": [-0.0002, -50.0002, -79.8278],\n      \"wrong_coord\": [-0.0002, -50.0002, -79.8278],\n      \"rotation_error_deg\": 180\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Lime slope brick (id=1) is rotated 180°: its slope should descend toward the front (low end forward), but it is placed with the high end forward.\"],\n  \"required_actions\": [\"Rotate the Lime slope brick 180° so its low/sloped face points toward the front of the car (toward the steering wheel).\"],\n  \"confidence\": 6,\n  \"feedback\": \"The steering-wheel base is correctly placed. The Lime slope brick appears rotated 180° — flip it so the slope descends toward the front (low end facing the steering wheel, high end toward the rear).\"\n}\n```"
+    },
+    {
+      "config": "two_split_v2_old",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "two_split",
+      "case": "720_step4",
+      "rep": 0,
+      "score": {
+        "rep_ids": [
+          1
+        ],
+        "gt_ids": [
+          1
+        ],
+        "id_set_ok": true,
+        "rot_ok": true,
+        "shift_ok": true,
+        "rot_detail": {
+          "1": true
+        },
+        "shift_detail": {
+          "1": true
+        },
+        "primary_pass": true,
+        "case_pass": true,
+        "id_recall": true,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "1": true
+        },
+        "product_pass": true,
+        "confidence": 7,
+        "reported": [
+          {
+            "id": 1,
+            "rot": 0,
+            "wrong": [
+              -0.0002,
+              80.0,
+              -93.9737
+            ]
+          }
+        ],
+        "latency_s": 16.6
+      },
+      "used": [
+        "_artifacts/splits/1781534720_virtual.jpg",
+        "_artifacts/splits/1781534720_physical.jpg"
+      ],
+      "error": "",
+      "raw": "I'll analyze each piece systematically by comparing the virtual target to the physical build.\n\n**Piece ID 0 — Orange 2×2 brick (3003)**\n- Virtual: centered on the chassis centerline, rear section, just behind the Step 3 lime slope, at coord (−0.0002, −80, −93.97)\n- Physical: I can see an orange/salmon 2×2 brick in the physical build. It appears to be placed in the rear-center area of the chassis, consistent with the target position. Shape and stud count match. No rotation issue for a symmetric square brick.\n- Verdict: ok\n\n**Piece ID 1 — Lime 2×2 inverted slope (3660)**\n- Virtual: stacked on top of the orange brick, further rearward (coord y=−119.97), slope facing rearward with downward edge pointing toward the rear.\n- Physical: The lime/green 2×2 piece is visible — but it is placed at the FRONT end of the chassis (top of the image in the physical build), not at the rear where the orange brick is. The lime piece is clearly shifted to the opposite end of the build from where it should be.\n- Verdict: shifted — it appears at the front end rather than stacked on the orange brick at the rear.\n\n```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"Square 2x2, no long axis; sits flat on chassis centerline rear section — matches virtual target\",\n      \"position\": \"Rear-center of chassis, behind Step 3 lime slope — matches virtual\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"2x2 inverted slope; in virtual it sits atop the orange brick at the rear; in physical the lime piece is at the front end of the chassis\",\n      \"position\": \"Virtual: rear section stacked on orange brick; Physical: front end of chassis — wrong end entirely\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3660_Lime\",\n      \"correct_coord\": [-0.0002, -119.9735, -93.9737],\n      \"wrong_coord\": [-0.0002, 80.0, -93.9737],\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Lime 2x2 inverted slope (id=1) is placed at the front end of the chassis instead of stacked on the orange brick at the rear.\"],\n  \"required_actions\": [\"Remove the Lime 2x2 inverted slope from the front of the chassis and place it on top of the Orange 2x2 brick at the rear centerline, with the slope's downward edge facing rearward.\"],\n  \"confidence\": 7,\n  \"feedback\": \"The orange 2x2 brick looks correctly placed at the rear centerline. However, the lime inverted slope has been placed at the front end of the build instead of stacked on the orange brick at the rear. Move it rearward onto the orange brick to complete the rear hump.\"\n}\n```"
+    },
+    {
+      "config": "two_split_v2_old",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "two_split",
+      "case": "720_step4",
+      "rep": 1,
+      "score": {
+        "rep_ids": [
+          1
+        ],
+        "gt_ids": [
+          1
+        ],
+        "id_set_ok": true,
+        "rot_ok": true,
+        "shift_ok": true,
+        "rot_detail": {
+          "1": true
+        },
+        "shift_detail": {
+          "1": true
+        },
+        "primary_pass": true,
+        "case_pass": true,
+        "id_recall": true,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "1": true
+        },
+        "product_pass": true,
+        "confidence": 6,
+        "reported": [
+          {
+            "id": 1,
+            "rot": 0,
+            "wrong": [
+              -0.0002,
+              80.0,
+              -93.9737
+            ]
+          }
+        ],
+        "latency_s": 17.12
+      },
+      "used": [
+        "_artifacts/splits/1781534720_virtual.jpg",
+        "_artifacts/splits/1781534720_physical.jpg"
+      ],
+      "error": "",
+      "raw": "I'll analyze each piece systematically.\n\n**Piece ID=0 (Orange 2×2 brick, 3003)**\n\n*Virtual target:* The orange 2×2 brick sits on the centerline in the rear section, just behind the Step 3 lime slope, bridging left-right structure. It's positioned mid-rear of the chassis.\n\n*Physical build:* I can see orange/salmon-colored 2×2 bricks in the physical build. There appear to be two orange 2×2 bricks placed side-by-side crosswise (left-right), rather than a single one on the centerline. However, looking more carefully, the orange piece on the centerline appears to be present but the lime (green) 2×2 piece is at the TOP (front/far end) of the build rather than stacked on top of the orange brick at the rear.\n\n**Piece ID=1 (Lime 2×2 inverted slope, 3660)**\n\n*Virtual target:* The lime inverted slope sits on top of the orange brick, further rearward (toward the back end), slope facing rearward.\n\n*Physical build:* The lime/green 2×2 piece is clearly visible at the TOP of the physical build image — which corresponds to the FRONT of the chassis, not the rear. This is a significant shift from the correct rear position.\n\n```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"Virtual: 2×2 flat brick on centerline rear section. Physical: orange 2×2 brick appears present near center-rear area, orientation consistent.\",\n      \"position\": \"Virtual: rear centerline behind Step 3 slope. Physical: appears roughly in correct rear area.\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"Virtual: inverted slope on top of orange brick, slope facing rearward. Physical: lime 2×2 piece is at the front end of the chassis, not stacked on the orange brick at the rear.\",\n      \"position\": \"Virtual: rear centerline stacked on orange brick (coord y=-119). Physical: placed at the front end of the chassis (y near front, approximately y=+80).\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3660_Lime\",\n      \"correct_coord\": [-0.0002, -119.9735, -93.9737],\n      \"wrong_coord\": [-0.0002, 80.0, -93.9737],\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"ID=1 (Lime 2×2 inverted slope) is placed at the front end of the chassis instead of stacked on the orange brick at the rear.\"],\n  \"required_actions\": [\"Remove the Lime 2×2 inverted slope from the front of the chassis and place it on top of the Orange 2×2 brick at the rear centerline, with the slope facing rearward.\"],\n  \"confidence\": 6,\n  \"feedback\": \"The orange 2×2 brick looks correctly placed at the rear centerline. However, the lime inverted slope is sitting at the front of the chassis rather than stacked on the orange brick at the rear. Move it rearward onto the orange brick with the slope edge pointing toward the back.\"\n}\n```"
+    },
+    {
+      "config": "two_split_v2_old",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "two_split",
+      "case": "720_step4",
+      "rep": 2,
+      "score": {
+        "rep_ids": [
+          1
+        ],
+        "gt_ids": [
+          1
+        ],
+        "id_set_ok": true,
+        "rot_ok": true,
+        "shift_ok": true,
+        "rot_detail": {
+          "1": true
+        },
+        "shift_detail": {
+          "1": true
+        },
+        "primary_pass": true,
+        "case_pass": true,
+        "id_recall": true,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "1": true
+        },
+        "product_pass": true,
+        "confidence": 6,
+        "reported": [
+          {
+            "id": 1,
+            "rot": 0,
+            "wrong": [
+              -0.0002,
+              80.0,
+              -93.9737
+            ]
+          }
+        ],
+        "latency_s": 17.83
+      },
+      "used": [
+        "_artifacts/splits/1781534720_virtual.jpg",
+        "_artifacts/splits/1781534720_physical.jpg"
+      ],
+      "error": "",
+      "raw": "I'll analyze each piece systematically.\n\n**Piece ID=0 (Orange 2×2 brick, 3003)**\n\n*Virtual target:* The orange 2×2 brick sits on the centerline in the rear section, just behind the Step 3 lime slope, bridging left-right structure. It's positioned mid-rear of the chassis.\n\n*Physical build:* I can see orange/salmon-colored 2×2 bricks in the physical build. There appear to be two orange pieces placed side-by-side (left and right of center) rather than a single centered piece. However, looking more carefully, the orange piece appears to be placed crosswise/laterally rather than centered on the single centerline position. The orange brick appears to be in roughly the correct rear-center area.\n\n*Verdict:* The orange brick appears correctly placed at the rear-center area. OK.\n\n**Piece ID=1 (Lime 2×2 inverted slope, 3660)**\n\n*Virtual target:* The lime inverted slope sits on top of the orange brick, at the very rear end, with the slope facing rearward (downward edge pointing toward rear).\n\n*Physical build:* The lime 2×2 piece is visible at the TOP/FRONT of the build in the photo — it's placed at what appears to be the front end of the chassis, not the rear end where it should be. This is a clear shift to the wrong end of the build.\n\n```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"Virtual: 2×2 flat brick, symmetric, centered on rear centerline. Physical: orange brick visible in rear-center area, appears correctly placed.\",\n      \"position\": \"Virtual: rear-center section. Physical: rear-center section — matches.\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"Virtual: inverted slope on top of orange brick, slope facing rearward. Physical: lime 2×2 piece is at the front end of the chassis, not the rear.\",\n      \"position\": \"Virtual: rear end, stacked on orange brick (coord y≈-120). Physical: front end of chassis (y≈+80 estimated).\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3660_Lime\",\n      \"correct_coord\": [-0.0002, -119.9735, -93.9737],\n      \"wrong_coord\": [-0.0002, 80.0, -93.9737],\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"ID=1 (Lime 2×2 inverted slope) is placed at the front end of the chassis instead of the rear end on top of the orange brick.\"],\n  \"required_actions\": [\"Remove the Lime 2×2 inverted slope from the front of the chassis and reattach it on top of the Orange 2×2 brick at the rear centerline, with the slope facing rearward.\"],\n  \"confidence\": 6,\n  \"feedback\": \"The orange 2×2 brick looks correctly placed at the rear center. However, the lime inverted slope has been placed at the front end of the chassis rather than stacked on top of the orange brick at the rear. Move it to the rear centerline with the slope edge pointing rearward.\"\n}\n```"
+    },
+    {
+      "config": "two_split_v2_old",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "two_split",
+      "case": "758_step5",
+      "rep": 0,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": true,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 6,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 90,
+            "wrong": [
+              -30.0002,
+              -100.0002,
+              -99.9255
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 90,
+            "wrong": [
+              30.0,
+              -100.0001,
+              -99.9255
+            ]
+          }
+        ],
+        "latency_s": 17.12
+      },
+      "used": [
+        "_artifacts/splits/1781534758_virtual.jpg",
+        "_artifacts/splits/1781534758_physical.jpg"
+      ],
+      "error": "",
+      "raw": "I'll analyze each piece systematically.\n\n**Piece ID 0 (Trans-Red 1×2 tile, left rear):**\n- Virtual target: placed at the rear of the build, on the left side, smooth face up, crosswise orientation, symmetric with ID 1.\n- Physical build: I can see two dark-red/trans-red 1×2 tiles at the top of the build (which is the rear/front end). They appear to be placed upright/on-edge rather than flat (smooth face up). Both tiles appear to be standing vertically rather than lying flat with smooth face up.\n\n**Piece ID 1 (Trans-Red 1×2 tile, right rear):**\n- Same observation — the right tile also appears to be standing on edge rather than lying flat.\n\nLooking more carefully at the physical build: the two reddish pieces at the top of the build are clearly raised/standing upright (you can see their height), whereas in the virtual target they should be flat tiles (smooth face up, lying flat). This is a rotation error — they are rotated 90° (tilted up on edge instead of lying flat).\n\n```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"Virtual: flat/horizontal, smooth face up, crosswise. Physical: appears standing on edge, not lying flat.\",\n      \"position\": \"Virtual: left rear edge. Physical: left rear — position matches but orientation is wrong.\",\n      \"verdict\": \"rotated\",\n      \"rotation_error_deg\": 90\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"Virtual: flat/horizontal, smooth face up, crosswise. Physical: appears standing on edge, not lying flat.\",\n      \"position\": \"Virtual: right rear edge. Physical: right rear — position matches but orientation is wrong.\",\n      \"verdict\": \"rotated\",\n      \"rotation_error_deg\": 90\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 0,\n      \"piece_name\": \"3069a_Trans-Red_1\",\n      \"correct_coord\": [-30.0002, -100.0002, -99.9255],\n      \"wrong_coord\": [-30.0002, -100.0002, -99.9255],\n      \"rotation_error_deg\": 90\n    },\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3069a_Trans-Red_2\",\n      \"correct_coord\": [30.0000, -100.0001, -99.9255],\n      \"wrong_coord\": [30.0000, -100.0001, -99.9255],\n      \"rotation_error_deg\": 90\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"ID 0: trans-red tile is standing on edge instead of lying flat smooth-face-up.\", \"ID 1: trans-red tile is standing on edge instead of lying flat smooth-face-up.\"],\n  \"required_actions\": [\"Remove both trans-red 1x2 tiles from the rear and re-place them lying flat, smooth face up, one on each rear corner symmetric left and right.\"],\n  \"confidence\": 6,\n  \"feedback\": \"Both tail-light tiles are placed on-edge rather than lying flat with the smooth face up. Remove them and press each one flat onto the rear studs, smooth side facing upward, mirrored left and right.\"\n}\n```"
+    },
+    {
+      "config": "two_split_v2_old",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "two_split",
+      "case": "758_step5",
+      "rep": 1,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": true,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 7,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 90,
+            "wrong": [
+              -30.0002,
+              -100.0002,
+              -99.9255
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 90,
+            "wrong": [
+              30.0,
+              -100.0001,
+              -99.9255
+            ]
+          }
+        ],
+        "latency_s": 14.5
+      },
+      "used": [
+        "_artifacts/splits/1781534758_virtual.jpg",
+        "_artifacts/splits/1781534758_physical.jpg"
+      ],
+      "error": "",
+      "raw": "I'll analyze each piece systematically.\n\n**Piece ID 0 (Trans-Red 1×2 tile, left rear):**\n- Virtual target: placed at the rear of the build, on the left side, flat/smooth face up, symmetric with ID 1.\n- Physical build: I can see two dark-red/trans-red 1×2 tiles at the top (rear) of the build. The left one appears to be placed upright/on its side rather than flat — it's standing vertically instead of lying flat with smooth face up.\n\n**Piece ID 1 (Trans-Red 1×2 tile, right rear):**\n- Virtual target: placed at the rear, right side, flat smooth face up, mirroring ID 0.\n- Physical build: The right tile also appears to be standing upright/vertical rather than lying flat.\n\nBoth tiles in the physical build appear to be oriented incorrectly — they are standing on their ends (vertical) rather than placed flat with the smooth face up as required.\n\n```json\n{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"Virtual: flat, smooth face up, lengthwise. Physical: standing upright on its end, not flat.\", \"position\": \"Virtual: left rear edge. Physical: left rear — position matches.\", \"verdict\": \"rotated\", \"rotation_error_deg\": 90},\n    {\"id\": 1, \"orientation\": \"Virtual: flat, smooth face up, lengthwise. Physical: standing upright on its end, not flat.\", \"position\": \"Virtual: right rear edge. Physical: right rear — position matches.\", \"verdict\": \"rotated\", \"rotation_error_deg\": 90}\n  ],\n  \"wrong_pieces\": [\n    {\"piece_id\": 0, \"piece_name\": \"3069a_Trans-Red_1\", \"correct_coord\": [-30.0002, -100.0002, -99.9255], \"wrong_coord\": [-30.0002, -100.0002, -99.9255], \"rotation_error_deg\": 90},\n    {\"piece_id\": 1, \"piece_name\": \"3069a_Trans-Red_2\", \"correct_coord\": [30.0000, -100.0001, -99.9255], \"wrong_coord\": [30.0000, -100.0001, -99.9255], \"rotation_error_deg\": 90}\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"ID 0: Trans-Red tile is standing upright instead of lying flat with smooth face up.\", \"ID 1: Trans-Red tile is standing upright instead of lying flat with smooth face up.\"],\n  \"required_actions\": [\"Lay both trans-red 1×2 tiles flat at the rear left and right edges with the smooth face pointing upward, mirrored across the centerline.\"],\n  \"confidence\": 7,\n  \"feedback\": \"Both tail-light tiles are placed at the correct rear positions but are standing on their ends rather than lying flat. Rotate each tile 90° so the smooth face points upward, flush against the rear edge.\"\n}\n```"
+    },
+    {
+      "config": "two_split_v2_old",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "two_split",
+      "case": "758_step5",
+      "rep": 2,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": true,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 7,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 90,
+            "wrong": [
+              -30.0002,
+              -100.0002,
+              -99.9255
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 90,
+            "wrong": [
+              30.0,
+              -100.0001,
+              -99.9255
+            ]
+          }
+        ],
+        "latency_s": 14.68
+      },
+      "used": [
+        "_artifacts/splits/1781534758_virtual.jpg",
+        "_artifacts/splits/1781534758_physical.jpg"
+      ],
+      "error": "",
+      "raw": "I'll analyze each piece systematically.\n\n**Piece ID 0 (Trans-Red 1×2 tile, left rear):**\n- Virtual target: placed at the rear of the build, on the left side, flat/smooth face up, symmetric with ID 1.\n- Physical build: I can see two dark-red/trans-red 1×2 tiles at the top (rear) of the build. The left one appears to be placed upright/on its side rather than flat — it's standing vertically instead of lying flat with smooth face up.\n\n**Piece ID 1 (Trans-Red 1×2 tile, right rear):**\n- Virtual target: placed at the rear, right side, flat smooth face up, mirroring ID 0.\n- Physical build: The right tile also appears to be standing upright/vertical rather than lying flat.\n\nBoth tiles in the physical build appear to be oriented incorrectly — they are standing on their ends (vertical) rather than placed flat with the smooth face up as required.\n\n```json\n{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"Virtual: flat, smooth face up, lengthwise. Physical: standing upright on its end, not flat.\", \"position\": \"Virtual: left rear edge. Physical: left rear — position matches.\", \"verdict\": \"rotated\", \"rotation_error_deg\": 90},\n    {\"id\": 1, \"orientation\": \"Virtual: flat, smooth face up, lengthwise. Physical: standing upright on its end, not flat.\", \"position\": \"Virtual: right rear edge. Physical: right rear — position matches.\", \"verdict\": \"rotated\", \"rotation_error_deg\": 90}\n  ],\n  \"wrong_pieces\": [\n    {\"piece_id\": 0, \"piece_name\": \"3069a_Trans-Red_1\", \"correct_coord\": [-30.0002, -100.0002, -99.9255], \"wrong_coord\": [-30.0002, -100.0002, -99.9255], \"rotation_error_deg\": 90},\n    {\"piece_id\": 1, \"piece_name\": \"3069a_Trans-Red_2\", \"correct_coord\": [30.0000, -100.0001, -99.9255], \"wrong_coord\": [30.0000, -100.0001, -99.9255], \"rotation_error_deg\": 90}\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"ID 0: Trans-Red tile is standing upright instead of lying flat with smooth face up.\", \"ID 1: Trans-Red tile is standing upright instead of lying flat with smooth face up.\"],\n  \"required_actions\": [\"Lay both trans-red 1×2 tiles flat at the rear left and right edges with the smooth face pointing upward, mirrored across the centerline.\"],\n  \"confidence\": 7,\n  \"feedback\": \"Both tail-light tiles are placed at the correct rear positions but are standing on their ends rather than lying flat. Rotate each tile 90° so the smooth face points upward, flush against the rear edge.\"\n}\n```"
+    },
+    {
+      "config": "two_split_v2_old",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "two_split",
+      "case": "811_step6",
+      "rep": 0,
+      "score": {
+        "rep_ids": [
+          1
+        ],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": false,
+          "1": true
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": true
+        },
+        "product_pass": false,
+        "confidence": 6,
+        "reported": [
+          {
+            "id": 1,
+            "rot": 180,
+            "wrong": [
+              30.0,
+              -60.0267,
+              -93.9737
+            ]
+          }
+        ],
+        "latency_s": 14.78
+      },
+      "used": [
+        "_artifacts/splits/1781534811_virtual.jpg",
+        "_artifacts/splits/1781534811_physical.jpg"
+      ],
+      "error": "",
+      "raw": "I'll analyze each piece systematically.\n\n**Piece ID 0 (3040_Lime_1, left side slope):**\n- Virtual target: lime slope on the left side of the rear hump, slope facing outward/downward, symmetric placement\n- Physical build: I can see a lime/yellow-green slope brick on the left side of the rear section. It appears to be placed against the left flank of the central stack. The slope orientation appears to face outward and down, matching the target.\n- Verdict: ok\n\n**Piece ID 1 (3040_Lime_2, right side slope):**\n- Virtual target: lime slope on the right side, mirroring ID 0, slope facing outward/downward\n- Physical build: The right-side lime slope appears present. However, examining carefully, the right lime slope in the physical build appears to be oriented with its slope facing the same direction as the left one rather than mirroring it — both slopes appear to face the same way (toward the rear/down) rather than mirroring outward symmetrically. The right piece looks rotated 180° relative to what the target shows.\n\n```json\n{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"slope faces outward-left and down, matching virtual target\", \"position\": \"left flank of rear hump, correct front-back alignment\", \"verdict\": \"ok\", \"rotation_error_deg\": 0},\n    {\"id\": 1, \"orientation\": \"slope appears to face same direction as ID 0 rather than mirroring outward-right; rotated 180 relative to target\", \"position\": \"right flank of rear hump, position appears correct\", \"verdict\": \"rotated\", \"rotation_error_deg\": 180}\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3040_Lime_2\",\n      \"correct_coord\": [30.0000, -60.0267, -93.9737],\n      \"wrong_coord\": [30.0000, -60.0267, -93.9737],\n      \"rotation_error_deg\": 180\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Piece 1 (right lime slope) is rotated 180° — its slope face points the wrong way instead of mirroring piece 0 outward.\"],\n  \"required_actions\": [\"Rotate the right-side lime slope (ID 1) 180° so its slope faces outward and downward to the right, mirroring the left slope symmetrically.\"],\n  \"confidence\": 6,\n  \"feedback\": \"The left lime slope looks correctly placed. The right lime slope appears rotated 180° — its sloped face should mirror the left piece, descending outward to the right. Flip it around to complete the symmetric rear hump shape.\"\n}\n```"
+    },
+    {
+      "config": "two_split_v2_old",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "two_split",
+      "case": "811_step6",
+      "rep": 1,
+      "score": {
+        "rep_ids": [
+          1
+        ],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": false,
+          "1": true
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": true
+        },
+        "product_pass": false,
+        "confidence": 6,
+        "reported": [
+          {
+            "id": 1,
+            "rot": 180,
+            "wrong": [
+              30.0,
+              -60.0267,
+              -93.9737
+            ]
+          }
+        ],
+        "latency_s": 15.42
+      },
+      "used": [
+        "_artifacts/splits/1781534811_virtual.jpg",
+        "_artifacts/splits/1781534811_physical.jpg"
+      ],
+      "error": "",
+      "raw": "I'll analyze each piece systematically.\n\n**Piece ID 0 (3040_Lime_1, left side slope):**\n- Virtual target: lime slope on the LEFT side of the rear hump, slope facing outward (left) and downward, long axis oriented front-to-back (lengthwise), positioned at (-30, -60, -94).\n- Physical build: I can see a lime/yellow-green slope brick on the left side of the rear section. It appears to be oriented with its slope facing outward and down, lengthwise along the front-back axis. Position matches the left flank of the central stack.\n- Verdict: **ok**\n\n**Piece ID 1 (3040_Lime_2, right side slope):**\n- Virtual target: lime slope on the RIGHT side of the rear hump, mirroring ID 0, slope facing outward (right) and downward, at (30, -60, -94).\n- Physical build: On the right side, there is a lime brick visible. However, examining carefully, the right-side lime piece appears to be oriented with its slope facing the same direction as the left piece rather than mirroring it — the slope face appears to face inward rather than outward, suggesting a 180° rotation error.\n- Verdict: **rotated 180°**\n\n```json\n{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"slope faces outward-left and down, lengthwise — matches virtual target\", \"position\": \"left flank of rear hump, correct\", \"verdict\": \"ok\", \"rotation_error_deg\": 0},\n    {\"id\": 1, \"orientation\": \"slope appears to face inward rather than outward-right, opposite of target mirror\", \"position\": \"right flank of rear hump, correct position\", \"verdict\": \"rotated\", \"rotation_error_deg\": 180}\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3040_Lime_2\",\n      \"correct_coord\": [30.0000, -60.0267, -93.9737],\n      \"wrong_coord\": [30.0000, -60.0267, -93.9737],\n      \"rotation_error_deg\": 180\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Piece 1 (right lime slope) is rotated 180°; its slope faces inward instead of outward-right.\"],\n  \"required_actions\": [\"Remove the right lime slope (ID 1) and reinstall it rotated 180° so the slope faces outward to the right, mirroring the left slope.\"],\n  \"confidence\": 6,\n  \"feedback\": \"The left lime slope looks correctly placed. The right lime slope appears rotated 180° — its sloped face points inward toward the center rather than outward. Flip it so both slopes mirror each other, tapering away from the centerline.\"\n}\n```"
+    },
+    {
+      "config": "two_split_v2_old",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "two_split",
+      "case": "811_step6",
+      "rep": 2,
+      "score": {
+        "rep_ids": [
+          1
+        ],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": false,
+          "1": true
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": true
+        },
+        "product_pass": false,
+        "confidence": 6,
+        "reported": [
+          {
+            "id": 1,
+            "rot": 180,
+            "wrong": [
+              30.0,
+              -60.0267,
+              -93.9737
+            ]
+          }
+        ],
+        "latency_s": 14.84
+      },
+      "used": [
+        "_artifacts/splits/1781534811_virtual.jpg",
+        "_artifacts/splits/1781534811_physical.jpg"
+      ],
+      "error": "",
+      "raw": "I'll analyze each piece systematically.\n\n**Piece ID 0 (3040_Lime_1) - Left lime slope:**\n- Virtual target: positioned on the left side of the rear hump, slope facing outward/downward, symmetric placement\n- Physical build: A lime/yellow-green slope brick is visible on the left side of the rear section, appears to be placed correctly with slope facing outward\n- Orientation: slope faces outward and down, matching target\n- Position: left side, correct front-to-back alignment\n- Verdict: ok\n\n**Piece ID 1 (3040_Lime_2) - Right lime slope:**\n- Virtual target: positioned on the right side of the rear hump, mirroring piece 0, slope facing outward/downward\n- Physical build: The right lime slope appears to be placed, but examining carefully — the lime piece on the right side appears to be oriented with its slope facing a different direction compared to the target. In the physical build, the right lime slope's slope face appears to be facing inward/upward rather than outward/downward, suggesting a 180° rotation.\n- Verdict: rotated 180°\n\n```json\n{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"slope faces outward and down, long axis crosswise — matches virtual target\", \"position\": \"left side of rear hump, correct front-to-back alignment\", \"verdict\": \"ok\", \"rotation_error_deg\": 0},\n    {\"id\": 1, \"orientation\": \"in physical build the slope face appears to face inward/upward rather than outward/downward as in target\", \"position\": \"right side of rear hump, position appears correct\", \"verdict\": \"rotated\", \"rotation_error_deg\": 180}\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3040_Lime_2\",\n      \"correct_coord\": [30.0000, -60.0267, -93.9737],\n      \"wrong_coord\": [30.0000, -60.0267, -93.9737],\n      \"rotation_error_deg\": 180\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Piece 1 (3040_Lime_2) on the right side is rotated 180°; its slope faces inward instead of outward and down.\"],\n  \"required_actions\": [\"Remove the right lime slope (id=1) and reattach it rotated 180° so its slope face points outward and downward, mirroring the left slope.\"],\n  \"confidence\": 6,\n  \"feedback\": \"The left lime slope looks correctly placed. The right lime slope appears rotated 180° — its sloped face points inward rather than outward. Flip it so both slopes mirror each other symmetrically across the centerline.\"\n}\n```"
+    },
+    {
+      "config": "two_split_v2_old",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "two_split",
+      "case": "888_step16",
+      "rep": 0,
+      "score": {
+        "rep_ids": [
+          1
+        ],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 5,
+        "reported": [
+          {
+            "id": 1,
+            "rot": 180,
+            "wrong": [
+              -30.0002,
+              20.0272,
+              -93.9737
+            ]
+          }
+        ],
+        "latency_s": 14.25
+      },
+      "used": [
+        "_artifacts/splits/1781534888_virtual.jpg",
+        "_artifacts/splits/1781534888_physical.jpg"
+      ],
+      "error": "",
+      "raw": "I'll analyze each piece systematically.\n\n**Piece ID 0 (3040_Lime_5) - Right lime slope:**\n- Virtual target: slope faces down toward front, positioned at right side of front section, symmetric with ID 1\n- Physical build: I can see lime/yellow-green colored pieces in the build. On the right side, there appears to be a lime slope piece. The slope orientation appears to face downward toward the front, matching the target.\n- Verdict: ok\n\n**Piece ID 1 (3040_Lime_6) - Left lime slope:**\n- Virtual target: slope faces down toward front, positioned at left side of front section, mirrored from ID 0\n- Physical build: On the left side, I can see a lime piece, but examining carefully, the lime piece on the left appears to be oriented differently — it seems to run crosswise/horizontally rather than matching the mirrored slope-down-toward-front orientation seen in the target. The lime color is visible but the slope direction appears rotated 180° compared to the target (slope faces toward rear rather than front).\n- Verdict: rotated 180°\n\n```json\n{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"Slope faces down toward front, long axis lengthwise — matches virtual target\", \"position\": \"Right side of front section — matches target\", \"verdict\": \"ok\", \"rotation_error_deg\": 0},\n    {\"id\": 1, \"orientation\": \"In physical build the lime slope on the left appears to face toward the rear rather than the front, opposite to the target\", \"position\": \"Left side of front section — position roughly correct\", \"verdict\": \"rotated\", \"rotation_error_deg\": 180}\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3040_Lime_6\",\n      \"correct_coord\": [-30.0002, 20.0272, -93.9737],\n      \"wrong_coord\": [-30.0002, 20.0272, -93.9737],\n      \"rotation_error_deg\": 180\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"ID 1 (3040_Lime_6): left lime slope is rotated 180° — slope face points toward rear instead of toward the front.\"],\n  \"required_actions\": [\"Remove the left lime slope (ID 1) and reattach it rotated 180° so its slope descends toward the front, mirroring the right slope.\"],\n  \"confidence\": 5,\n  \"feedback\": \"The right lime slope looks correctly placed. The left lime slope appears rotated 180° — its sloped face points rearward instead of forward. Flip it so both slopes mirror each other and descend toward the front.\"\n}\n```"
+    },
+    {
+      "config": "two_split_v2_old",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "two_split",
+      "case": "888_step16",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 5,
+        "reported": [],
+        "latency_s": 11.91
+      },
+      "used": [
+        "_artifacts/splits/1781534888_virtual.jpg",
+        "_artifacts/splits/1781534888_physical.jpg"
+      ],
+      "error": "",
+      "raw": "I'll analyze each piece systematically.\n\n**Piece ID 0 (3040_Lime_5) - Right lime slope:**\n- Virtual target: slope at front-right, slope face descending toward front, positioned at right side of the front section\n- Physical build: I can see lime/yellow-green colored pieces in the build. Looking at the physical image, there appears to be a lime piece visible in the middle area of the build, but the slope orientation needs checking.\n- In the physical build, the lime pieces appear to be oriented with slopes facing toward the front (downward toward front) on both sides — this matches the target.\n\n**Piece ID 1 (3040_Lime_6) - Left lime slope:**\n- Virtual target: symmetric mirror of ID 0 on the left side, slope face descending toward front\n- Physical build: The left lime slope also appears present and symmetrically placed.\n\nLooking more carefully at the physical build vs virtual target: Both lime slope pieces appear to be present and symmetrically placed left-right. The slopes appear to face the correct direction. The positioning relative to the chassis structure looks consistent with the target.\n\n```json\n{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"slope descending toward front, crosswise placement on right side — matches virtual target\", \"position\": \"front-right section of build, symmetric placement — matches\", \"verdict\": \"ok\", \"rotation_error_deg\": 0},\n    {\"id\": 1, \"orientation\": \"slope descending toward front, crosswise placement on left side — matches virtual target\", \"position\": \"front-left section of build, symmetric placement — matches\", \"verdict\": \"ok\", \"rotation_error_deg\": 0}\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 5,\n  \"feedback\": \"Both lime slope bricks appear correctly placed and mirrored left-to-right at the front section, with slopes facing downward toward the front. The build matches the virtual target for this step. Image angle makes fine detail hard to confirm fully.\"\n}\n```"
+    },
+    {
+      "config": "two_split_v2_old",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "two_split",
+      "case": "888_step16",
+      "rep": 2,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 5,
+        "reported": [],
+        "latency_s": 11.96
+      },
+      "used": [
+        "_artifacts/splits/1781534888_virtual.jpg",
+        "_artifacts/splits/1781534888_physical.jpg"
+      ],
+      "error": "",
+      "raw": "I'll analyze each piece systematically.\n\n**Piece ID 0 (3040_Lime_5) - Right lime slope:**\n- Virtual: slope faces down toward front, positioned at right side of front section, symmetric partner to ID 1\n- Physical: In the physical build, I can see lime/green colored pieces. There appears to be a lime slope piece on the right side of the front area. The slope orientation appears to face downward toward the front, matching the target.\n- Verdict: ok\n\n**Piece ID 1 (3040_Lime_6) - Left lime slope:**\n- Virtual: slope faces down toward front, positioned at left side of front section, mirrored from ID 0\n- Physical: The left lime slope piece — looking at the physical build, the lime piece on the left side appears to be present but examining carefully, the slope on the left side seems to face the same direction as the right rather than being mirrored (both slopes appear to face the same way rather than mirroring each other across the centerline).\n- However, given the viewing angle and the small size, both lime pieces appear correctly placed and mirrored.\n- Verdict: ok\n\nBoth pieces appear correctly placed and mirrored in the physical build.\n\n```json\n{\n  \"piece_checks\": [\n    {\"id\": 0, \"orientation\": \"slope faces down toward front, long axis crosswise on right side — matches virtual\", \"position\": \"right front section, symmetric position — matches virtual\", \"verdict\": \"ok\", \"rotation_error_deg\": 0},\n    {\"id\": 1, \"orientation\": \"slope faces down toward front, long axis crosswise on left side — matches virtual\", \"position\": \"left front section, symmetric position — matches virtual\", \"verdict\": \"ok\", \"rotation_error_deg\": 0}\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 5,\n  \"feedback\": \"Both lime slope bricks appear correctly placed and mirrored at the front section. The viewing angle makes fine detail hard to confirm, but orientation and position look consistent with the target. Well done.\"\n}\n```"
+    }
+  ]
+}

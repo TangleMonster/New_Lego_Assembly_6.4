@@ -1,0 +1,565 @@
+{
+  "metadata": {
+    "source_pdf": "21ac6054-c9ac-495e-99e2-83648410ef5e_rag.pdf",
+    "total_steps": 23,
+    "generated_at": "2026-05-19T21:37:39",
+    "model": "claude-sonnet-4-6",
+    "set_name": "LEGO 60399 Formula 1 Racing Car"
+  },
+  "steps": {
+    "1": {
+      "step_number": 1,
+      "parts_added": [
+        {
+          "quantity": 1,
+          "color": "black",
+          "lego_name": "Vehicle Base / Chassis Plate with Axle Holes 4x10",
+          "part_id": "30028",
+          "shape_cues": "wide flat rectangular plate with two open axle-pin holes along the center channel, multiple studs on top surface, notched side profiles for wheel arch clearance"
+        }
+      ],
+      "action": "Place the single black vehicle chassis base plate flat on your work surface with the axle-hole channel running lengthwise front to rear, ensuring the two axle-pin sockets are oriented along the longitudinal centerline.",
+      "placement_location": "Foundation of the entire assembly — this is the first and only piece in Step 1, centered as the car's main chassis floor.",
+      "orientation": "Stud-side up; longer axis runs front-to-rear (nose to rear of car); axle holes face downward through the plate; wheel-arch cutouts on left and right sides.",
+      "connection": "Placed flat on work surface — no existing pieces to connect to yet; this is the starting component.",
+      "reference_landmark": "No prior pieces exist; this is the foundation piece. Align the small raised 1x1 brick with axle pin (visible at rear-right corner) to face the rear of the car.",
+      "result_description": "A single all-black vehicle chassis plate sits flat, roughly 4 studs wide by 10 studs long, with a central longitudinal open channel for axles, two small axle-pin receivers on the underside corners, and a small 1x1 black brick with a lateral axle pin stub attached at the rear-center top position.",
+      "verification_check": "The two axle-hole openings should be visible as open slots running through the center of the plate when viewed from the side, and the small raised brick with pin should protrude upward at the rear-center position.",
+      "error_to_avoid": "Do not place the plate upside-down (stud-side down); the studs must face upward to accept future pieces, and the axle holes must be accessible from below for wheel axles.",
+      "car_region": "chassis",
+      "page_number": 1,
+      "part_ids_from_dae": []
+    },
+    "2": {
+      "step_number": 2,
+      "parts_added": [
+        {
+          "quantity": 2,
+          "color": "orange",
+          "lego_name": "Plate 1x4",
+          "part_id": "3710",
+          "shape_cues": "flat thin plate, 4 studs in a single row, orange color, rectangular profile"
+        }
+      ],
+      "action": "Press two orange 1x4 plates stud-side up onto the top surface of the black chassis base, placing one on the left-front section and one on the right-rear section in a staggered diagonal arrangement.",
+      "placement_location": "Top surface of the chassis base: one plate positioned toward the front-left region and one plate positioned toward the rear-right region, each offset from center by one stud row",
+      "orientation": "Stud-side up, oriented with the long axis running left-to-right (perpendicular to the car's front-to-rear axis), flat side pressed down onto existing black studs",
+      "connection": "Press firmly onto the existing black studs on the top face of the chassis base plate assembly",
+      "reference_landmark": "The two black axle/pin holders visible on the left and right outer edges of the chassis base from Step 1 serve as left/right boundary guides; each orange plate sits inboard of these pin holders",
+      "result_description": "The assembly now shows the black multi-part chassis base with two bright orange 1x4 plates on top, highlighted with red outlines — one plate sits diagonally offset toward the front-left and one toward the rear-right, creating a staggered pattern across the top of the chassis. The black technic pin/axle connectors remain visible on the outer sides.",
+      "verification_check": "Both orange plates should lie perfectly flat with all 4 studs exposed on top, no rocking, and each plate should be separated from the other by the black stud gap running diagonally across the middle of the chassis",
+      "error_to_avoid": "Do not place both orange plates side-by-side in the same row or aligned front-to-back on the same side — they must be staggered diagonally (front-left and rear-right), not parallel or adjacent",
+      "car_region": "chassis",
+      "page_number": 2,
+      "part_ids_from_dae": []
+    },
+    "3": {
+      "step_number": 3,
+      "parts_added": [
+        {
+          "quantity": 1,
+          "color": "lime green",
+          "lego_name": "Slope 45° 2x2",
+          "part_id": "3039",
+          "shape_cues": "flat wedge/slope tile shape, bright yellow-green color, no studs on top surface, angled profile"
+        },
+        {
+          "quantity": 1,
+          "color": "light gray",
+          "lego_name": "Minifigure Steering Wheel with Stand / Seat with Steering Wheel",
+          "part_id": "3829c01",
+          "shape_cues": "small circular steering wheel mounted on a gray 1x1 plate base, circular wheel element visible on top"
+        }
+      ],
+      "action": "Press the lime green 2x2 slope tile stud-side down onto the orange bricks in the center-rear cockpit area, and clip the light gray steering wheel assembly into the cockpit opening just in front of the slope.",
+      "placement_location": "Center of the model, inside the cockpit cavity — the steering wheel sits at the front-center of the cockpit opening, and the lime green slope sits immediately behind it (toward the rear) on top of the orange 2x4 plate section.",
+      "orientation": "Lime green slope: angled surface faces toward the rear of the car (slope descends from front to rear, stud-side down / smooth top faces up-rear); steering wheel: upright with wheel facing forward, base studs pressing down into the cockpit floor.",
+      "connection": "Both pieces press onto existing studs — steering wheel base presses onto 1x1 stud on the cockpit floor; lime green slope presses onto studs of the orange plate in the cockpit area.",
+      "reference_landmark": "The orange 2x4 plate that runs across the center of the model and the existing black cockpit surround bricks from step 2.",
+      "result_description": "After step 3, the assembly shows a black and orange chassis with a clearly defined cockpit area. A light gray steering wheel on a stand is visible inside the red-outlined cockpit cavity, and a bright lime green slope tile sits adjacent to it toward the rear of the cockpit. The overall shape resembles the beginning of an F1 car body with orange accent stripes.",
+      "verification_check": "The lime green slope should sit flush and level with the surrounding orange bricks, with its angled face sloping downward toward the rear, and the steering wheel should stand upright inside the cockpit cavity with the circular wheel clearly visible from above.",
+      "error_to_avoid": "Do not orient the lime green slope backwards (sloping toward the front instead of the rear), and do not confuse the steering wheel placement — it must go into the cockpit opening, not on top of the surrounding bricks.",
+      "car_region": "cockpit_interior",
+      "page_number": 3,
+      "part_ids_from_dae": []
+    },
+    "4": {
+      "step_number": 4,
+      "parts_added": [
+        {
+          "quantity": 1,
+          "color": "orange",
+          "lego_name": "Brick 2x2",
+          "part_id": "3003",
+          "shape_cues": "square 2x2 footprint, full brick height, four studs on top, orange color"
+        },
+        {
+          "quantity": 1,
+          "color": "lime green",
+          "lego_name": "Plate 2x2",
+          "part_id": "3022",
+          "shape_cues": "square 2x2 footprint, thin plate height, four studs on top, bright lime/yellow-green color"
+        }
+      ],
+      "action": "Press one orange Brick 2x2 onto the upper-center area of the existing assembly, then place one lime green Plate 2x2 on top of and slightly behind the orange brick, at the rear-center elevated section of the build.",
+      "placement_location": "Upper-center to rear-center of the car body, on top of the existing black base layers, forming the raised cockpit/engine cover region; the lime green plate sits atop the orange brick offset toward the rear-right.",
+      "orientation": "Both pieces placed stud-side up; orange brick aligned with studs parallel to the car's longitudinal axis; lime green plate placed stud-side up directly on top of or adjacent to the orange brick with standard orientation.",
+      "connection": "Press orange Brick 2x2 firmly down onto existing black/orange studs below; press lime green Plate 2x2 down onto the top studs of the orange brick or adjacent studs until fully seated.",
+      "reference_landmark": "Use the existing orange Brick 2x4 running along the center-rear of the black base plate as the positioning anchor — the new orange 2x2 brick aligns directly in front of or beside it.",
+      "result_description": "After step 4, the assembly shows a black base chassis with orange bricks running along the sides and center, a gray steering wheel element visible in the cockpit cavity, a lime green flat tile visible in the cockpit floor area, and a newly added orange 2x2 brick topped with a lime green 2x2 plate highlighted in red at the rear-center elevated section, giving the impression of the engine cover beginning to take shape.",
+      "verification_check": "The lime green Plate 2x2 should sit flush and level on top of the orange Brick 2x2 with all four studs exposed and no rocking or gap visible between the two pieces.",
+      "error_to_avoid": "Do not swap the two pieces — placing the lime green plate below and the orange brick on top will raise the profile incorrectly and misalign subsequent steps.",
+      "car_region": "cockpit_interior",
+      "page_number": 4,
+      "part_ids_from_dae": []
+    },
+    "5": {
+      "step_number": 5,
+      "parts_added": [
+        {
+          "quantity": 2,
+          "color": "transparent red",
+          "lego_name": "Plate 1x2",
+          "part_id": "3023",
+          "shape_cues": "thin flat tile, rectangular 1-wide by 2-long, transparent red tinted, visible studs on top"
+        }
+      ],
+      "action": "Press two transparent red 1x2 plates onto the top of the assembly — one at the rear-right upper position over the orange brick and one at the right side mid-level position adjacent to the lime green and orange bricks.",
+      "placement_location": "Right side of the upper assembly: one transparent red plate sits on top of the uppermost orange 2x2 brick at the rear-right, and one sits at the mid-right edge adjacent to the orange brick cluster near the right sidepod area.",
+      "orientation": "Stud-side up, oriented lengthwise along the left-right axis of the car, flat and horizontal.",
+      "connection": "Press down firmly onto two exposed studs of the underlying orange bricks so all studs engage fully.",
+      "reference_landmark": "The lime green 2x2 plate in the center-upper area and the orange 2x2 brick stack to its right — place the transparent red plates on and adjacent to those orange bricks.",
+      "result_description": "After this step the assembly shows a black baseplate chassis with orange bricks on both sides, a gray steering wheel element in the cockpit center, a lime green plate in the windshield area, and two transparent red 1x2 plates now visible highlighted with red outlines on the right upper side of the build — one on top of the rear orange brick and one at the right side mid-level.",
+      "verification_check": "Both transparent red plates should sit flush and level on top of orange bricks with no wobble, and their studs should point upward, visible from above.",
+      "error_to_avoid": "Do not place both transparent red plates stacked on the same location — they go on two different positions on the right side of the assembly, not on top of each other.",
+      "car_region": "cockpit_interior",
+      "page_number": 5,
+      "part_ids_from_dae": []
+    },
+    "6": {
+      "step_number": 6,
+      "parts_added": [
+        {
+          "quantity": 2,
+          "color": "lime green",
+          "lego_name": "Slope 45° 1x2",
+          "part_id": "3040",
+          "shape_cues": "small wedge shape with single stud row on top, angled face on one side, lime green color"
+        }
+      ],
+      "action": "Press two lime green Slope 45° 1x2 pieces onto the top of the orange body, flanking the central cockpit opening, with slopes angling downward toward the front of the car.",
+      "placement_location": "Top center of the car body, on either side of the cockpit opening — left slope on the left side of the cockpit surround, right slope on the right side of the cockpit surround, forming a V-shaped windshield base.",
+      "orientation": "Stud-side up, slopes angling downward toward the front nose end of the car; the two pieces are mirror-image of each other, creating a symmetrical sloped windshield profile.",
+      "connection": "Press onto existing orange brick studs on the top layer of the orange sidepod/body bricks, one stud per piece engaged.",
+      "reference_landmark": "The gray steering wheel element visible in the cockpit interior — place one slope immediately to the left of it and one immediately to the right of it on the orange brick layer.",
+      "result_description": "After this step, the assembly shows a black chassis base with orange sidepod bricks on top, two lime green slope pieces forming a V-shaped windshield frame around the cockpit opening, a transparent red windscreen piece behind them, and additional lime green bricks at the rear. The red outline highlights the two new lime green slopes flanking the cockpit.",
+      "verification_check": "Both lime green slopes should be symmetrically placed on either side of the cockpit gap, their angled faces pointing forward toward the nose, and their top studs should be flush and even in height with each other.",
+      "error_to_avoid": "Do not place both slopes facing the same direction (both sloping the same way) — they must be mirror images of each other, one sloping left-down and one sloping right-down, to form the correct windshield surround shape.",
+      "car_region": "windshield",
+      "page_number": 6,
+      "part_ids_from_dae": []
+    },
+    "7": {
+      "step_number": 7,
+      "parts_added": [
+        {
+          "quantity": 1,
+          "color": "black",
+          "lego_name": "Plate 1x4",
+          "part_id": "3710",
+          "shape_cues": "flat rectangular plate with 4 studs in a single row, black color, shown on left in inset box"
+        },
+        {
+          "quantity": 1,
+          "color": "black",
+          "lego_name": "Plate 1x4",
+          "part_id": "3710",
+          "shape_cues": "flat rectangular plate with 4 studs in a single row, black color, shown on right in inset box — appears identical to first piece"
+        }
+      ],
+      "action": "Place one black 1x4 plate and one black 1x4 plate side by side onto the top of the assembly, covering the upper rear section of the cockpit/roof area where the red-outlined highlight is shown.",
+      "placement_location": "Top-rear of the assembly, centered over the cockpit opening, spanning the width of the car body at the roofline level — the highlighted red-outlined region visible in the upper-center of the isometric view.",
+      "orientation": "Stud-side up, oriented lengthwise along the left-right axis of the car (perpendicular to the front-rear axis), placed flat and horizontal.",
+      "connection": "Press down firmly onto the existing studs of the lime-green and black bricks below, seating all 4 studs of each plate fully onto the underlying row.",
+      "reference_landmark": "Use the lime-green wedge/slope pieces forming the windshield as the forward boundary and the existing black 2x4 brick at the rear as the rearward anchor point.",
+      "result_description": "After this step, the top of the cockpit area is now covered by two black 1x4 plates sitting flush and level, forming a solid black roof surface. The lime-green windshield slopes are visible at the front, the transparent red/orange section is visible at the rear-right, and the orange side flanks remain prominent on both sides. The overall car shape resembles a low-slung F1 body with a closed cockpit top.",
+      "verification_check": "Looking straight down from above, the two black 1x4 plates should form a continuous flat 2x4-stud black surface with no gaps, fully covering the top of the cockpit region and sitting level with no rocking.",
+      "error_to_avoid": "Do not orient the 1x4 plates lengthwise along the front-rear axis instead of the left-right axis — they must run side to side across the car width, not from nose to tail.",
+      "car_region": "roof",
+      "page_number": 7,
+      "part_ids_from_dae": []
+    },
+    "8": {
+      "step_number": 8,
+      "parts_added": [
+        {
+          "quantity": 1,
+          "color": "black",
+          "lego_name": "Plate Modified 1x2 with Handle on Side",
+          "part_id": "2540",
+          "shape_cues": "flat 1x2 plate with a small sideways bar/handle extending from one long edge, black color, compact profile"
+        }
+      ],
+      "action": "Press 1 black Modified Plate 1x2 with Side Handle onto the rear-right area of the black base plate, oriented so the handle faces outward to the right side of the car.",
+      "placement_location": "Rear-right side of the chassis base, on the right lateral edge near the back of the assembly, adjacent to the orange side plate.",
+      "orientation": "Stud-side up, with the side handle pointing outward (to the right/starboard side of the car), aligned along the longitudinal axis of the car.",
+      "connection": "Press down onto two existing studs on the black base plate at the rear-right position.",
+      "reference_landmark": "The orange 1x4 plate running along the right side of the chassis; place the modified plate at its rearmost stud position.",
+      "result_description": "After this step the assembly shows the black base with orange side plates, lime green windshield slopes in the cockpit area, a gray steering wheel piece, transparent pink/red windshield element, black top plate over the cockpit, and the newly added black modified plate with handle now visible on the right lateral edge near the rear of the car.",
+      "verification_check": "The small horizontal handle/bar should be visible protruding outward from the right side edge of the model at the rear when viewed from above or from the right side.",
+      "error_to_avoid": "Do not place the piece with the handle facing inward toward the cockpit instead of outward to the right side of the car.",
+      "car_region": "chassis",
+      "page_number": 8,
+      "part_ids_from_dae": []
+    },
+    "9": {
+      "step_number": 9,
+      "parts_added": [
+        {
+          "quantity": 2,
+          "color": "lime green",
+          "lego_name": "Slope 45° 2x1",
+          "part_id": "3040",
+          "shape_cues": "small wedge-shaped tile, one stud on top, angled face on one side, lime green color"
+        }
+      ],
+      "action": "Press two lime green Slope 45° 2x1 pieces stud-side up onto the top of the lime green cockpit structure, forming a peaked roof over the driver opening.",
+      "placement_location": "Top-center of the cockpit/roof area, positioned side by side spanning the width of the cockpit surround, toward the rear half of the lime green upper body section.",
+      "orientation": "Stud-side up; slopes angling downward toward the rear of the car (slope face pointing rearward), placed symmetrically left and right of the centerline.",
+      "connection": "Press firmly down onto the exposed studs on top of the lime green cockpit brick beneath, engaging all studs fully.",
+      "reference_landmark": "The lime green Slope 45° 2x2 double piece already forming the lower angled body of the cockpit surround directly below.",
+      "result_description": "After this step, the assembly shows a black chassis base with orange side plates, a lime green cockpit body with sloped sides, and now two lime green slope bricks forming a small peaked roof on top outlined in red. The red-trimmed black rear section with bar/clip elements is visible at the rear right, and a gray piece sits at the front-left cockpit opening.",
+      "verification_check": "Each slope brick should sit flush with one stud visible on top and the angled face sloping toward the rear; together they should form a symmetrical peaked roofline when viewed from the front.",
+      "error_to_avoid": "Do not orient the slopes facing forward instead of rearward — the angled face must slope toward the rear of the car, not the front.",
+      "car_region": "roof",
+      "page_number": 9,
+      "part_ids_from_dae": []
+    },
+    "10": {
+      "step_number": 10,
+      "parts_added": [
+        {
+          "quantity": 2,
+          "color": "orange",
+          "lego_name": "Plate 1x2",
+          "part_id": "3023",
+          "shape_cues": "flat thin plate, two studs in a single row, orange color, rectangular profile"
+        }
+      ],
+      "action": "Press two orange 1x2 Plates side by side onto the top of the lime-green sloped roof section, centered over the cockpit opening, aligning them flush with each other to form a 1x4 surface.",
+      "placement_location": "Top-center of the assembly, on the uppermost flat surface of the lime-green roof/cockpit surround, toward the rear-center of that surface",
+      "orientation": "Stud-side up, oriented lengthwise along the left-right axis of the car (studs facing upward, long axis perpendicular to the car's front-rear centerline)",
+      "connection": "Press down onto the existing studs on top of the lime-green sloped brick beneath, engaging all four studs of both plates onto the underlying piece",
+      "reference_landmark": "The lime-green inverted slope and roof bricks already in place forming the top of the cockpit surround",
+      "result_description": "After this step, the top of the cockpit area features two orange 1x2 plates sitting flush on the lime-green roof surface, highlighted with a red outline. The overall model shows a black baseplate chassis, orange side plates, lime-green cockpit slopes, and now a pair of orange plates on the very top of the roof, with black claw/fin pieces visible at the rear.",
+      "verification_check": "Looking from directly above, two orange plates should be visible sitting level and flush on top of the lime-green roof section, each showing two studs upward, with no gap or overhang between them or beyond the green surface edge.",
+      "error_to_avoid": "Do not place the two plates end-to-end along the front-rear axis instead of side by side across the left-right axis, and do not use 1x1 plates instead of 1x2 plates.",
+      "car_region": "roof",
+      "page_number": 10,
+      "part_ids_from_dae": []
+    },
+    "11": {
+      "step_number": 11,
+      "parts_added": [
+        {
+          "quantity": 1,
+          "color": "lime green",
+          "lego_name": "Slope Curved 4x4 Double (Boat Bow / Hood)",
+          "part_id": "93587",
+          "shape_cues": "wide curved dome shape, four studs wide, slopes downward on both sides from a central ridge, lime green color"
+        }
+      ],
+      "action": "Press the 1x lime green Slope Curved 4x4 Double piece stud-side down onto the top of the lime green cockpit section, centered over the orange 1x1 round plate below it.",
+      "placement_location": "Top center of the cockpit area, directly above the previously placed lime green sloped bricks, forming the upper roof/canopy of the car body.",
+      "orientation": "Stud-side down, with the curved dome facing upward, slope angles running front-to-rear along the car's longitudinal axis, wide axis aligned left-to-right across the car.",
+      "connection": "Press firmly down onto the existing studs of the orange 1x1 round plate and surrounding lime green structure so the anti-studs on the underside engage fully.",
+      "reference_landmark": "The orange 1x1 round plate (with hole) visible on top of the cockpit assembly from the previous step serves as the central anchor point.",
+      "result_description": "The assembly now shows a completed cockpit canopy: a broad, rounded lime green curved dome sits atop the cockpit, flanked by the black side strips and orange bricks on either side. The orange 1x1 round plate is visible at the very top center of the dome. The black chassis base, orange side plates, and lime green body slopes are all visible below.",
+      "verification_check": "The curved lime green piece should sit flush and level on the cockpit without rocking, with the orange 1x1 round plate centered and visible at the peak of the dome.",
+      "error_to_avoid": "Do not place the piece backwards (slope running side-to-side instead of front-to-rear), which would misalign the curved profile with the car's longitudinal direction.",
+      "car_region": "roof",
+      "page_number": 11,
+      "part_ids_from_dae": []
+    },
+    "12": {
+      "step_number": 12,
+      "parts_added": [
+        {
+          "quantity": 1,
+          "color": "black",
+          "lego_name": "Spoiler / Wing 4x2 with Angled Sides",
+          "part_id": "98834",
+          "shape_cues": "wide curved wedge shape with angled swept-back sides, flat top surface, two small mounting tabs on underside, resembles a rear wing airfoil"
+        }
+      ],
+      "action": "Press the 1x black rear wing spoiler piece onto the rear-most stud(s) at the back of the car, with the flat top face angled slightly upward and the swept sides pointing outward left and right.",
+      "placement_location": "Rear of the car body, at the very back end above and behind the rear axle area, centered left-to-right on the rearmost attachment point.",
+      "orientation": "Stud-side down (mounting tabs/studs facing down to connect), flat upper surface facing up and slightly angled rearward, wing span running left-to-right perpendicular to the car's longitudinal axis.",
+      "connection": "Press mounting tabs/studs on the underside of the wing piece onto the corresponding stud(s) at the rear of the existing assembly.",
+      "reference_landmark": "The lime-green car body roof/cockpit section directly in front; attach the wing to the stud(s) on the black brick immediately behind the cockpit structure at the rear terminus of the build.",
+      "result_description": "After this step, the car now has a prominent black rear wing/spoiler spanning the full width of the rear end. The assembly shows an orange and lime-green body with black base plates, a lime-green cockpit roof with an orange 1x1 stud on top, and the newly added black swept rear wing visible at the back, highlighted with a red outline in the isometric view.",
+      "verification_check": "The black rear wing should sit flat and level across the back of the car, centered symmetrically left-to-right, with both swept side edges equidistant from the centerline — no rocking or tilting when viewed from behind.",
+      "error_to_avoid": "Do not attach the wing piece facing the wrong direction (nose end instead of rear end) — the swept wing tips should angle rearward and outward, not forward.",
+      "car_region": "rear_wing",
+      "page_number": 12,
+      "part_ids_from_dae": []
+    },
+    "13": {
+      "step_number": 13,
+      "parts_added": [
+        {
+          "quantity": 1,
+          "color": "black",
+          "lego_name": "Slope 30° (Curved) 1x2",
+          "part_id": "11477",
+          "shape_cues": "small curved slope tile, low profile wedge shape, single stud width, smooth curved top surface"
+        }
+      ],
+      "action": "Press 1 black curved slope 1x2 stud-side down onto the top center of the cockpit opening, with the slope angling downward toward the front of the car.",
+      "placement_location": "Top center of the car body, at the front edge of the cockpit opening directly above the driver area, between the lime green dome slopes",
+      "orientation": "Stud-side down, slope descending toward the front (nose) of the car, piece aligned longitudinally along the car's centerline",
+      "connection": "Press onto the exposed studs at the front rim of the cockpit opening on top of the lime green assembly",
+      "reference_landmark": "The black 2x2 square tile already placed on top of the lime green cockpit dome — place this curved slope immediately in front of it at the forward cockpit edge",
+      "result_description": "After this step, the car shows a black curved slope piece seated at the front of the cockpit opening, creating a smooth aerodynamic transition from the cockpit rim down toward the nose. The assembly features a lime green body with orange sidepods, a black chassis base, a rear wing at the back, and now a streamlined black curved slope at the cockpit front edge highlighted with a red outline.",
+      "verification_check": "The curved slope should sit flush with the front rim of the cockpit dome, sloping smoothly downward toward the nose with no gap or wobble, and its back edge should abut the black 2x2 tile on the cockpit top.",
+      "error_to_avoid": "Do not place the curved slope facing the wrong direction — the slope must angle downward toward the front/nose of the car, not toward the rear/spoiler end.",
+      "car_region": "cockpit_interior",
+      "page_number": 13,
+      "part_ids_from_dae": []
+    },
+    "14": {
+      "step_number": 14,
+      "parts_added": [
+        {
+          "quantity": 1,
+          "color": "black",
+          "lego_name": "Plate Round 2x4 with Curved Ends",
+          "part_id": "93604",
+          "shape_cues": "elongated oval/boat shape, flat plate with rounded ends, 2 rows of studs, black color"
+        },
+        {
+          "quantity": 1,
+          "color": "lime green",
+          "lego_name": "Slope Curved 4x1",
+          "part_id": "61678",
+          "shape_cues": "long wedge shape with smooth curved slope, 2 studs on top at thick end, lime green color"
+        }
+      ],
+      "action": "Attach the black 2x4 curved-ends plate to the frontmost underside of the nose cone, then press the lime green curved slope 4x1 stud-side up onto the front section with the slope angling downward toward the car nose.",
+      "placement_location": "Front of the car — the nose cone / front wing area; the black rounded plate forms the front wing tip and the lime green slope sits on top of the front nose section sloping downward toward the front.",
+      "orientation": "Black curved plate: stud-side up, long axis aligned front-to-rear along the car centerline at the very front nose tip. Lime green curved slope: stud-side up at the rear (thick) end, slope descending toward the car front (nose), long axis running front-to-rear.",
+      "connection": "Press both pieces firmly down onto exposed studs on the front nose assembly — the black plate clicks onto the two front-most studs of the chassis nose, and the lime green slope presses onto the studs immediately behind it.",
+      "reference_landmark": "Use the existing black front chassis bricks and the orange plate layer at the front of the car as the anchor; the new pieces extend and cover the very tip of the nose cone area.",
+      "result_description": "After this step, the front of the car now has a complete nose cone: a lime green curved slope angling downward toward the front with a black rounded oval plate at the very tip forming the front wing end-plate shape. The red outline in the main view highlights these two front pieces. The overall car now shows the characteristic F1 nose and front wing silhouette in lime green and black.",
+      "verification_check": "When viewed from the side, the lime green slope should create a smooth descending ramp from the orange/black body down to the black rounded plate at the front tip — no gaps between pieces and all studs fully engaged.",
+      "error_to_avoid": "Do not place the lime green curved slope facing the wrong direction (slope rising toward front instead of descending) — the thick studded end must face rearward toward the cockpit, not toward the nose tip.",
+      "car_region": "nose_cone",
+      "page_number": 14,
+      "part_ids_from_dae": []
+    },
+    "15": {
+      "step_number": 15,
+      "parts_added": [
+        {
+          "quantity": 2,
+          "color": "orange",
+          "lego_name": "Slope 45° 1x1",
+          "part_id": "3040",
+          "shape_cues": "small single-stud wedge tile, triangular profile, 45-degree angled top surface, orange color"
+        }
+      ],
+      "action": "Press two orange 1x1 45° slope pieces onto the front wing assembly — one on the left front canard position and one on the right front canard/nose position, with slopes angling outward toward the nose tip.",
+      "placement_location": "Front of the car — one orange slope sits on the far front-left of the lower nose/front wing area, and the second sits on the forward-center underside of the nose cone, both visible at the very front tip region of the car.",
+      "orientation": "Stud-side down connecting to underlying studs; slope face angling downward and outward toward the front/nose of the car, so the raised stud end faces rearward and the low flat end faces forward.",
+      "connection": "Press each slope piece firmly down onto a single exposed stud on the front wing/nose structure until it clicks flush.",
+      "reference_landmark": "The large lime-green triangular front wing plate that tapers toward the nose — place each orange slope at the outermost forward stud positions on either side of that wing tip.",
+      "result_description": "After this step, the car shows two small orange 1x1 slope pieces added at the front nose region: one on the left side near the front wing tip and one at the center-front underside. The rest of the car retains its lime-green bodywork, orange accent plates, black chassis, black rear wing, and the cockpit area with the black canopy piece on top.",
+      "verification_check": "Both orange slope pieces should be visible from the front of the car, symmetrically or positionally placed at the nose tip, lying flush with no gap, with their angled face pointing forward and downward.",
+      "error_to_avoid": "Do not place the slopes with the angled face pointing rearward (backward orientation) — the low end of the slope must face the front/nose of the car, not the rear.",
+      "car_region": "front_wing",
+      "page_number": 15,
+      "part_ids_from_dae": []
+    },
+    "16": {
+      "step_number": 16,
+      "parts_added": [
+        {
+          "quantity": 2,
+          "color": "lime green",
+          "lego_name": "Slope 45° 1x2",
+          "part_id": "3040",
+          "shape_cues": "small wedge-shaped brick with one stud on top, angled face on one side, roughly square footprint when viewed from above"
+        }
+      ],
+      "action": "Take two lime green Slope 45° 1x2 pieces and press them stud-side up onto the central body section just ahead of the cockpit opening, symmetrically on the left and right sides of the center line, with slopes angling downward toward the front of the car.",
+      "placement_location": "Top center of the car body, immediately in front of the cockpit opening, one piece on the left side and one on the right side of the longitudinal center axis, in the transition zone between the nose and the cockpit.",
+      "orientation": "Stud-side up; the sloped face angles downward and forward toward the nose of the car; the two pieces are mirror images of each other, with slopes facing inward/forward.",
+      "connection": "Press firmly down onto existing exposed studs on the lime green plate layer directly in front of the cockpit.",
+      "reference_landmark": "Use the black cockpit opening (steering wheel area) as the rear reference — the two slope pieces sit directly in front of that opening on the lime green body plates.",
+      "result_description": "After this step the car shows a lime green body with two small slope bricks forming a V-shaped or wedge transition just ahead of the cockpit, flanked by orange accent plates on the sides; the cockpit with steering wheel is visible behind them, the rear wing assembly is at the back, and the black chassis and wheels frame the whole model.",
+      "verification_check": "Both slope pieces should be level and symmetrical — viewed from directly above, their angled faces should point toward the nose symmetrically, with one stud visible on each piece and no rocking or gaps beneath them.",
+      "error_to_avoid": "Do not place the slopes with the angled face pointing rearward (toward the cockpit) instead of forward toward the nose — reversing the orientation would create a bump rather than a smooth downward taper.",
+      "car_region": "cockpit_interior",
+      "page_number": 16,
+      "part_ids_from_dae": []
+    },
+    "17": {
+      "step_number": 17,
+      "parts_added": [
+        {
+          "quantity": 1,
+          "color": "black",
+          "lego_name": "Plate 1x4",
+          "part_id": "3710",
+          "shape_cues": "long thin flat plate, four studs in a single row, low profile rectangular shape"
+        }
+      ],
+      "action": "Place one black Plate 1x4 horizontally across the top center of the cockpit surround area, pressing it onto the exposed studs just forward of the windshield base.",
+      "placement_location": "Top center of the car body, spanning across the cockpit opening area, slightly forward of the windshield base, between the left and right sidepod stud rows",
+      "orientation": "Stud-side up, oriented lengthwise left-to-right (perpendicular to the car's front-to-rear axis), flat and level",
+      "connection": "Press down onto four existing studs on the black layer beneath, aligning all four studs of the plate onto the corresponding receiving studs",
+      "reference_landmark": "The lime green sloped cockpit surround pieces already in place; the black 1x4 plate sits directly across the row of studs immediately in front of the windshield slope",
+      "result_description": "After this step, a black 1x4 plate is visible lying flat across the cockpit area highlighted by a red outline. The assembly shows a lime green and orange Formula 1 car body with the black plate bridging the central cockpit region, flanked by orange and lime green studs on either side, with the black rear wing visible at the rear and the nose cone pointing forward.",
+      "verification_check": "The black 1x4 plate should sit flush and level across four studs, with no rocking or lifting, and its long axis running left-to-right across the car's width",
+      "error_to_avoid": "Do not orient the 1x4 plate front-to-rear (along the car's length) instead of left-to-right (across the car's width), as this is the most likely orientation error",
+      "car_region": "cockpit_interior",
+      "page_number": 17,
+      "part_ids_from_dae": []
+    },
+    "18": {
+      "step_number": 18,
+      "parts_added": [
+        {
+          "quantity": 1,
+          "color": "orange",
+          "lego_name": "Plate 1x2",
+          "part_id": "3023",
+          "shape_cues": "flat rectangular plate, one stud wide and two studs long, bright orange color"
+        },
+        {
+          "quantity": 1,
+          "color": "lime green",
+          "lego_name": "Slope 45° 2x1",
+          "part_id": "3040",
+          "shape_cues": "wedge-shaped slope tile, lime green color, angled top surface, one stud on base"
+        }
+      ],
+      "action": "Place the orange Plate 1x2 and the lime green Slope 45° 2x1 onto the top of the cockpit area, as highlighted by the red outline in the main view.",
+      "placement_location": "Top-center of the cockpit region, just forward of the black engine cover piece and on top of the orange plate layer beneath the canopy roof slope.",
+      "orientation": "Orange Plate 1x2 placed stud-side up, oriented lengthwise front-to-rear; lime green Slope 45° 2x1 placed with slope angling downward toward the front of the car, stud-side down connecting into the assembly.",
+      "connection": "Press firmly onto existing studs on the top of the cockpit assembly so both pieces click securely into place.",
+      "reference_landmark": "The black 1x1 round plate on top of the cockpit roof and the surrounding lime green sloped canopy pieces serve as positioning guides.",
+      "result_description": "After this step, the cockpit area shows an orange 1x2 plate and a lime green slope tile added at the top-center of the car's cockpit zone. The overall assembly resembles a complete F1 car with a lime green and orange color scheme, black chassis, rear black wing, and front nose cone visible in isometric view.",
+      "verification_check": "The orange Plate 1x2 should sit flush and level on the cockpit top surface with no wobble, and the lime green slope should align seamlessly with the surrounding lime green canopy slopes forming a smooth angled surface.",
+      "error_to_avoid": "Do not orient the lime green slope facing the wrong direction — the slope must angle downward toward the front (nose) of the car, not toward the rear.",
+      "car_region": "cockpit_interior",
+      "page_number": 18,
+      "part_ids_from_dae": []
+    },
+    "19": {
+      "step_number": 19,
+      "parts_added": [
+        {
+          "quantity": 2,
+          "color": "lime green",
+          "lego_name": "Mudguard / Fender 2x4 Curved",
+          "part_id": "61068",
+          "shape_cues": "elongated oval/dome shape, smooth curved top surface, flat underside, pill-shaped silhouette"
+        }
+      ],
+      "action": "Press two lime green curved fender pieces stud-side down onto the sidepod area on the left and right sides of the car body, one on each side flanking the cockpit.",
+      "placement_location": "Lateral sidepod regions on both the left and right sides of the car body, positioned between the front axle area and the rear bodywork section, at mid-chassis level",
+      "orientation": "Stud-side down (smooth dome facing upward), aligned lengthwise parallel to the car's front-to-rear axis, with the long axis running fore-aft",
+      "connection": "Press onto existing orange and black plate studs on the top surface of each sidepod",
+      "reference_landmark": "The central orange 2x2 plate visible between the cockpit opening studs; each fender sits one position outboard of center on each side",
+      "result_description": "After this step the car shows two large lime green smooth oval dome pieces forming prominent sidepod fairings on the left and right of the cockpit area. The overall car now has a more complete aerodynamic body shape with the rounded sidepods flanking the black cockpit opening, sitting atop the orange and black lower chassis. The rear wing, nose, and front wing remain unchanged.",
+      "verification_check": "Both lime green fender pieces should sit flat and flush against the orange sidepod plates with no rocking, and their domed tops should be symmetrically level on both sides when viewed from the rear",
+      "error_to_avoid": "Do not orient the fenders perpendicular to the car axis (short-axis fore-aft) — they must run lengthwise front-to-rear to match the car body contour, and do not place both on the same side",
+      "car_region": "sidepods",
+      "page_number": 19,
+      "part_ids_from_dae": []
+    },
+    "20": {
+      "step_number": 20,
+      "parts_added": [
+        {
+          "quantity": 4,
+          "color": "light gray",
+          "lego_name": "Wheel 30.4mm D. x 20mm with No Pin Holes and Reinforced Rim",
+          "part_id": "56145",
+          "shape_cues": "circular wheel/rim with spoked hub pattern, wide barrel shape, gray color with detailed spoke design"
+        }
+      ],
+      "action": "Press 4 light gray spoked wheel rims onto the 4 axle pins protruding from the left and right sides of the front and rear axle assemblies of the car.",
+      "placement_location": "All four corners of the car: front-left, front-right, rear-left, and rear-right wheel positions, mounted on the outer ends of the horizontal axle pins extending from the side of the chassis.",
+      "orientation": "Wheel face (spoke side) facing outward away from car body, barrel/hub facing inward toward chassis, axle hole centered and horizontal.",
+      "connection": "Push onto axle pin — press the center axle hole of each wheel firmly onto the protruding axle pin until it clicks and seats flush against any existing tire or hub piece.",
+      "reference_landmark": "Use the existing black tire rubber rings already mounted on the axles as the guide — the gray wheel rim presses into the inner face of each black tire to complete the wheel assembly.",
+      "result_description": "After this step all four wheel positions now show complete wheel assemblies: a gray spoked rim visible on the outer face of each black rubber tire. The front pair of smaller wheels and the rear pair of larger wheels are all fully assembled. The car now looks complete with lime green body, orange accents, black rear wing, and four finished gray-rimmed wheels at all corners highlighted with red outlines.",
+      "verification_check": "Each of the 4 wheels should spin freely on its axle and the gray spoke pattern should be clearly visible and centered on the outer face of the black tire at all four corners.",
+      "error_to_avoid": "Do not attach only 3 wheels — all 4 positions must receive a rim; also avoid pressing the rim on backwards (spoke face should face outward, not inward toward the chassis).",
+      "car_region": "wheels",
+      "page_number": 20,
+      "part_ids_from_dae": []
+    },
+    "21": {
+      "step_number": 21,
+      "parts_added": [
+        {
+          "quantity": 4,
+          "color": "black",
+          "lego_name": "Tyre 30.4x14",
+          "part_id": "56145",
+          "shape_cues": "thick rubber ring shape, rounded outer tread surface, hollow center opening, wider than tall profile"
+        }
+      ],
+      "action": "Press all four black rubber tyres onto the four existing wheel rims already mounted on the car — two at the front axle and two at the rear axle.",
+      "placement_location": "All four wheel positions: front-left, front-right, rear-left, and rear-right, surrounding the existing grey spoked wheel rims on both axles.",
+      "orientation": "Each tyre is oriented with the hollow center aligned concentrically over the wheel rim, tread side facing outward, flat inner lip seated flush against the rim flange.",
+      "connection": "Push each rubber tyre onto the outer circumference of the grey wheel rim, stretching it over the rim lip until it seats firmly and evenly around the full circumference.",
+      "reference_landmark": "The four grey spoked wheel rims already attached to the black axle pins protruding from the lime-green and black chassis sidepods.",
+      "result_description": "After this step the car has four fully assembled wheels: each wheel shows a grey spoked rim encircled by a thick black rubber tyre with visible tread texture. The red highlights in the main isometric view outline all four completed wheels. The lime-green body with orange and black accents is now riding on four proper tyres, and the rear spoiler and front wing are also visible.",
+      "verification_check": "Each tyre should sit evenly and symmetrically around its rim with no gap between the tyre bead and the rim edge, and all four wheels should spin freely without wobbling.",
+      "error_to_avoid": "Do not mount only two or three tyres and skip the fourth — all four wheel positions must receive a tyre in this step; also avoid forcing the tyre on at an angle which would cause uneven seating.",
+      "car_region": "wheels",
+      "page_number": 21,
+      "part_ids_from_dae": []
+    },
+    "22": {
+      "step_number": 22,
+      "page_number": 22,
+      "part_ids_from_dae": [],
+      "error": "Expecting ',' delimiter: line 94 column 6 (char 2880)"
+    },
+    "23": {
+      "step_number": 23,
+      "parts_added": [
+        {
+          "quantity": 1,
+          "color": "lime green",
+          "lego_name": "Slope Curved 4x1",
+          "part_id": "44126",
+          "shape_cues": "long curved slope piece with 3 studs on top, tapers from high end to low flat end, bright lime green color"
+        },
+        {
+          "quantity": 2,
+          "color": "transparent red",
+          "lego_name": "Tile 1x2",
+          "part_id": "3069a",
+          "shape_cues": "flat rectangular tile with no studs on top surface, semi-transparent red/pink color, low-profile piece"
+        }
+      ],
+      "action": "Press one lime green Curved Slope 4x1 and two transparent red Tile 1x2 pieces onto the rear upper section of the car body, positioning the tiles symmetrically as tail light covers and the curved slope as the rear engine cover.",
+      "placement_location": "Rear upper section of the car body, on top of the engine/rear bodywork area behind the cockpit, with the transparent red tiles placed side by side symmetrically at the rearmost edge",
+      "orientation": "Lime green curved slope oriented stud-side up with the high end toward the front and the low curved end sweeping toward the rear of the car; transparent red tiles placed flat stud-side down (smooth face up) flanking the centerline at the rear",
+      "connection": "Press lime green slope firmly down onto existing studs on the rear upper chassis; press transparent red tiles onto adjacent studs so they sit flush and flat",
+      "reference_landmark": "The existing rear bodywork studs directly behind the cockpit opening, adjacent to any previously placed rear structural bricks",
+      "result_description": "After this step, the rear upper body of the car shows a sweeping lime green curved slope flowing from behind the cockpit toward the rear, giving the engine cover profile, with two small transparent red flat tiles visible at the rear suggesting tail lights or aerodynamic details",
+      "verification_check": "The lime green curved slope should sit flush with no gaps, sloping smoothly downward toward the rear, and both transparent red tiles should lie completely flat and level side by side with no rocking",
+      "error_to_avoid": "Do not place the curved slope backward with the low end facing forward — the slope must curve downward toward the rear of the car, not toward the cockpit",
+      "car_region": "roof",
+      "page_number": 23,
+      "part_ids_from_dae": []
+    }
+  }
+}

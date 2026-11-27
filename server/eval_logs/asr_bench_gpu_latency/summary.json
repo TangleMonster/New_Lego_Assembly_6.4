@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "pass": "latency",
+    "device": "cuda",
+    "compute": "float16",
+    "beam": 1,
+    "vad": false,
+    "seed": 1234,
+    "datasets": [
+      "fsc"
+    ],
+    "whisper_models": [
+      "tiny.en",
+      "base.en",
+      "small.en",
+      "distil-small.en",
+      "distil-medium.en",
+      "medium.en",
+      "small"
+    ],
+    "vosk": false,
+    "n_gsc": 0,
+    "n_fsc": 250,
+    "timestamp": "20260702_205949"
+  },
+  "results": [
+    {
+      "model": "base.en",
+      "ds": "fsc",
+      "n": 250,
+      "wer": 0.0417,
+      "cer": 0.0178,
+      "word_acc": 0.848,
+      "kw_hit": 0.86,
+      "lat_p50_ms": 143.5,
+      "lat_p95_ms": 178.4,
+      "lat_mean_ms": 147.8,
+      "rtf": 0.0583,
+      "errors": 0
+    },
+    {
+      "model": "distil-medium.en",
+      "ds": "fsc",
+      "n": 250,
+      "wer": 0.0255,
+      "cer": 0.0114,
+      "word_acc": 0.904,
+      "kw_hit": 0.904,
+      "lat_p50_ms": 220.1,
+      "lat_p95_ms": 277.4,
+      "lat_mean_ms": 227.6,
+      "rtf": 0.0898,
+      "errors": 0
+    },
+    {
+      "model": "distil-small.en",
+      "ds": "fsc",
+      "n": 250,
+      "wer": 0.0477,
+      "cer": 0.0201,
+      "word_acc": 0.804,
+      "kw_hit": 0.808,
+      "lat_p50_ms": 161.5,
+      "lat_p95_ms": 197.6,
+      "lat_mean_ms": 165.5,
+      "rtf": 0.0653,
+      "errors": 0
+    },
+    {
+      "model": "medium.en",
+      "ds": "fsc",
+      "n": 250,
+      "wer": 0.0187,
+      "cer": 0.0083,
+      "word_acc": 0.92,
+      "kw_hit": 0.928,
+      "lat_p50_ms": 298.9,
+      "lat_p95_ms": 363.3,
+      "lat_mean_ms": 306.2,
+      "rtf": 0.1209,
+      "errors": 0
+    },
+    {
+      "model": "small",
+      "ds": "fsc",
+      "n": 250,
+      "wer": 0.0187,
+      "cer": 0.01,
+      "word_acc": 0.928,
+      "kw_hit": 0.936,
+      "lat_p50_ms": 193.9,
+      "lat_p95_ms": 228.4,
+      "lat_mean_ms": 197.6,
+      "rtf": 0.078,
+      "errors": 0
+    },
+    {
+      "model": "small.en",
+      "ds": "fsc",
+      "n": 250,
+      "wer": 0.0238,
+      "cer": 0.0106,
+      "word_acc": 0.896,
+      "kw_hit": 0.908,
+      "lat_p50_ms": 194.9,
+      "lat_p95_ms": 238.0,
+      "lat_mean_ms": 199.0,
+      "rtf": 0.0785,
+      "errors": 0
+    },
+    {
+      "model": "tiny.en",
+      "ds": "fsc",
+      "n": 250,
+      "wer": 0.0528,
+      "cer": 0.0225,
+      "word_acc": 0.824,
+      "kw_hit": 0.832,
+      "lat_p50_ms": 126.9,
+      "lat_p95_ms": 175.6,
+      "lat_mean_ms": 136.6,
+      "rtf": 0.0539,
+      "errors": 0
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "timestamp": "20260628_222832",
+  "git_commit": "07c8c12",
+  "reps": 2,
+  "temperature": 0.0,
+  "groups": [
+    "core",
+    "models",
+    "models_composite"
+  ],
+  "cases": [
+    "136_step2",
+    "659_step3",
+    "720_step4",
+    "758_step5",
+    "811_step6",
+    "888_step16"
+  ],
+  "summaries": [
+    {
+      "config": "composite_prod",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "composite",
+      "note": "THE production path: single composited metacam crop + production audit prompt",
+      "n_scored": 12,
+      "primary_acc": 0.0,
+      "id_acc": 0.0,
+      "rot_acc": 0.083,
+      "shift_acc": 0.167,
+      "avg_latency": 15.35,
+      "per_case_primary": {
+        "136_step2": 0.0,
+        "659_step3": 0.0,
+        "720_step4": 0.0,
+        "758_step5": 0.0,
+        "811_step6": 0.0,
+        "888_step16": 0.0
+      },
+      "errors": []
+    },
+    {
+      "config": "two_split_audit",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "two_split",
+      "note": "best known lever: virtual + physical as two angle-matched images",
+      "n_scored": 12,
+      "primary_acc": 0.25,
+      "id_acc": 0.5,
+      "rot_acc": 0.333,
+      "shift_acc": 0.417,
+      "avg_latency": 15.59,
+      "per_case_primary": {
+        "136_step2": 0.5,
+        "659_step3": 0.0,
+        "720_step4": 1.0,
+        "758_step5": 0.0,
+        "811_step6": 0.0,
+        "888_step16": 0.0
+      },
+      "errors": []
+    },
+    {
+      "config": "two_clean_audit",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "two_clean",
+      "note": "crisp top-down labeled render as the virtual ref + physical half",
+      "n_scored": 12,
+      "primary_acc": 0.083,
+      "id_acc": 0.333,
+      "rot_acc": 0.25,
+      "shift_acc": 0.25,
+      "avg_latency": 16.0,
+      "per_case_primary": {
+        "136_step2": 0.0,
+        "659_step3": 0.0,
+        "720_step4": 0.5,
+        "758_step5": 0.0,
+        "811_step6": 0.0,
+        "888_step16": 0.0
+      },
+      "errors": []
+    },
+    {
+      "config": "rect_prod",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "rect",
+      "note": "single ArUco-rectified top-down whole board (only 3 cases exist)",
+      "n_scored": 6,
+      "primary_acc": 0.0,
+      "id_acc": 0.167,
+      "rot_acc": 0.333,
+      "shift_acc": 0.0,
+      "avg_latency": 16.27,
+      "per_case_primary": {
+        "136_step2": 0.0,
+        "659_step3": 0.0,
+        "720_step4": 0.0
+      },
+      "errors": []
+    },
+    {
+      "config": "two_split_sonnet",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "two_split",
+      "note": "",
+      "n_scored": 12,
+      "primary_acc": 0.333,
+      "id_acc": 0.583,
+      "rot_acc": 0.333,
+      "shift_acc": 0.333,
+      "avg_latency": 16.19,
+      "per_case_primary": {
+        "136_step2": 1.0,
+        "659_step3": 0.0,
+        "720_step4": 1.0,
+        "758_step5": 0.0,
+        "811_step6": 0.0,
+        "888_step16": 0.0
+      },
+      "errors": []
+    },
+    {
+      "config": "two_split_opus",
+      "model": "anthropic/claude-opus-4.8",
+      "mode": "two_split",
+      "note": "",
+      "n_scored": 12,
+      "primary_acc": 0.083,
+      "id_acc": 0.167,
+      "rot_acc": 0.167,
+      "shift_acc": 0.25,
+      "avg_latency": 8.57,
+      "per_case_primary": {
+        "136_step2": 0.0,
+        "659_step3": 0.0,
+        "720_step4": 0.5,
+        "758_step5": 0.0,
+        "811_step6": 0.0,
+        "888_step16": 0.0
+      },
+      "errors": []
+    },
+    {
+      "config": "two_split_gemini",
+      "model": "google/gemini-2.5-pro",
+      "mode": "two_split",
+      "note": "",
+      "n_scored": 12,
+      "primary_acc": 0.0,
+      "id_acc": 0.0,
+      "rot_acc": 0.0,
+      "shift_acc": 0.167,
+      "avg_latency": 26.21,
+      "per_case_primary": {
+        "136_step2": 0.0,
+        "659_step3": 0.0,
+        "720_step4": 0.0,
+        "758_step5": 0.0,
+        "811_step6": 0.0,
+        "888_step16": 0.0
+      },
+      "errors": []
+    },
+    {
+      "config": "two_split_gpt",
+      "model": "openai/gpt-5.5",
+      "mode": "two_split",
+      "note": "",
+      "n_scored": 12,
+      "primary_acc": 0.083,
+      "id_acc": 0.083,
+      "rot_acc": 0.083,
+      "shift_acc": 0.25,
+      "avg_latency": 31.11,
+      "per_case_primary": {
+        "136_step2": 0.5,
+        "659_step3": 0.0,
+        "720_step4": 0.0,
+        "758_step5": 0.0,
+        "811_step6": 0.0,
+        "888_step16": 0.0
+      },
+      "errors": []
+    },
+    {
+      "config": "composite_sonnet",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "composite",
+      "note": "",
+      "n_scored": 12,
+      "primary_acc": 0.0,
+      "id_acc": 0.0,
+      "rot_acc": 0.083,
+      "shift_acc": 0.167,
+      "avg_latency": 15.03,
+      "per_case_primary": {
+        "136_step2": 0.0,
+        "659_step3": 0.0,
+        "720_step4": 0.0,
+        "758_step5": 0.0,
+        "811_step6": 0.0,
+        "888_step16": 0.0
+      },
+      "errors": []
+    },
+    {
+      "config": "composite_opus",
+      "model": "anthropic/claude-opus-4.8",
+      "mode": "composite",
+      "note": "",
+      "n_scored": 12,
+      "primary_acc": 0.167,
+      "id_acc": 0.25,
+      "rot_acc": 0.25,
+      "shift_acc": 0.25,
+      "avg_latency": 9.08,
+      "per_case_primary": {
+        "136_step2": 0.5,
+        "659_step3": 0.0,
+        "720_step4": 0.0,
+        "758_step5": 0.5,
+        "811_step6": 0.0,
+        "888_step16": 0.0
+      },
+      "errors": []
+    },
+    {
+      "config": "composite_gemini",
+      "model": "google/gemini-2.5-pro",
+      "mode": "composite",
+      "note": "",
+      "n_scored": 12,
+      "primary_acc": 0.0,
+      "id_acc": 0.0,
+      "rot_acc": 0.0,
+      "shift_acc": 0.167,
+      "avg_latency": 17.73,
+      "per_case_primary": {
+        "136_step2": 0.0,
+        "659_step3": 0.0,
+        "720_step4": 0.0,
+        "758_step5": 0.0,
+        "811_step6": 0.0,
+        "888_step16": 0.0
+      },
+      "errors": []
+    },
+    {
+      "config": "composite_gpt",
+      "model": "openai/gpt-5.5",
+      "mode": "composite",
+      "note": "",
+      "n_scored": 12,
+      "primary_acc": 0.167,
+      "id_acc": 0.167,
+      "rot_acc": 0.167,
+      "shift_acc": 0.333,
+      "avg_latency": 25.22,
+      "per_case_primary": {
+        "136_step2": 1.0,
+        "659_step3": 0.0,
+        "720_step4": 0.0,
+        "758_step5": 0.0,
+        "811_step6": 0.0,
+        "888_step16": 0.0
+      },
+      "errors": []
+    }
+  ]
+}

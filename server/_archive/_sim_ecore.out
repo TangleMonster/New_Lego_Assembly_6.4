@@ -1,0 +1,7 @@
+[sim] 40 FSC clips, cpu_threads=4, variant=ecore
+  affinity set -> 4 E-cores (Quest-closer) (cpus [12, 13, 14, 15])
+model          p50ms   p95ms  meanms    RTF
+------------------------------------------
+tiny.en          697     799     734  0.297
+base.en         1283    1478    1315  0.533
+small.en        3749    4037    3778   1.53

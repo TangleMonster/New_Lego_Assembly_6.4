@@ -1,0 +1,20 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+openai
+anthropic
+python-multipart
+# rag.py is now plain-JSON (instructions_store/*.json); chromadb + sentence-transformers
+# (and their torch/embedding-model download) are no longer needed. Re-run the one-time
+# export_rag_to_json.py only if migrating a legacy rag_db/ — it still imports chromadb.
+faster-whisper
+# Pin PyAV (pulled in by faster-whisper) to a version whose PREBUILT wheels install without a compiler on
+# every target machine. faster-whisper only requires av>=11, so the resolver otherwise grabs the newest av
+# (18.x), whose Apple-Silicon wheel is tagged macosx_14_0 — it needs macOS 14 (Sonoma)+, so on an older
+# macOS it falls back to compiling from source (needs pkg-config + ffmpeg, which participants won't have).
+# av 13.1.0's arm64 wheel is tagged macosx_11_0 (Big Sur), covering EVERY Apple-Silicon Mac + all Intel Macs
+# + Windows/Linux, all cp312/cp313. Functionally identical for whisper (av only decodes the audio).
+av==13.1.0
+Pillow                  # cropper.py — image decode/encode (Method 1 + 2)
+scipy                   # cropper.py — baseplate/blob morphology (Method 1)
+opencv-contrib-python   # cropper.py — cv2.aruco (Method 2; optional, lazy import)

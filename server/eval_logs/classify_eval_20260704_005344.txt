@@ -1,0 +1,46 @@
+================================================================
+Intent classifier eval — deepseek/deepseek-v4-flash
+timestamp 20260704_005344   cases 64
+================================================================
+Small-model accuracy (raw haiku, ALL cases) : 31/64 = 48.4%
+Pipeline accuracy   (alias+haiku, production): 38/64 = 59.4%
+Small-model accuracy on non-alias cases     : 26/52 = 50.0%
+
+Per-category (expected → correct):
+  command  model 14/29 (48%)   pipeline 21/29 (72%)
+  verify   model 9/11 (82%)   pipeline 9/11 (82%)
+  chat     model 8/24 (33%)   pipeline 8/24 (33%)
+
+Confusion (rows=expected, cols=small-model category):
+            command    verify      chat     ERROR   UNPARSE
+  command        14         0         0         9         6
+  verify          0         9         0         2         0
+  chat            0         0         8        15         1
+
+Pipeline mismatches (26):
+  [command → ERROR] "move on to the next one"   (natural)   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [command → ERROR] "zoom in a little"   (natural)   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [command → UNPARSED] "spin it right"   (natural)   raw={"category":"
+  [command → ERROR] "show the piece numbers"   (natural)   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [command → ERROR] "toggle the labels"   (natural)   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [command → ERROR] "show the current step again"   (natural)   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [command → UNPARSED] "repeat that"   (natural)   raw={"category":"command","action
+  [verify → ERROR] "did I do this correctly?"   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [verify → ERROR] "can you check whether this matches?"   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → ERROR] "what piece goes here?"   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → ERROR] "what color is this brick?"   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → ERROR] "how many steps are left?"   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → ERROR] "what is this part called?"   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → ERROR] "I'm a bit confused here"   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → ERROR] "this is hard"   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → ERROR] "tell me about this model"   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → UNPARSED] "how long will this take?"   raw={"
+  [chat → ERROR] "what comes next?"   (tricky: question, not a 'next' command)   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → ERROR] "go back to what you just said"   (tricky: 'go back' but conversational)   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → ERROR] "how do I rotate this thing?"   (tricky: 'rotate' but asking how)   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → ERROR] "did the previous step have a red brick?"   (tricky: 'previous' but a question)   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → ERROR] "do I zoom in here or not?"   (held-out: question w/ 'zoom in')   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → ERROR] "which way do I rotate this piece?"   (held-out: question w/ 'rotate')   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → ERROR] "what's the point of checking now?"   (held-out: 'check' but a question)   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [chat → ERROR] "tell me when to go back"   (held-out: 'go back' but conversational)   ERR=AttributeError: 'NoneType' object has no attribute 'strip'
+  [command → ERROR] "go to the next step now"   (held-out: clear imperative)   ERR=AttributeError: 'NoneType' object has no attribute 'strip'

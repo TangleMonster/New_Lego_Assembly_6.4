@@ -1,0 +1,13 @@
+config,model,mode,case,rep,product_pass,id_recall,primary_pass,id_set_ok,rot_ok,shift_ok,extra_ids,confidence,latency_s,rep_ids,gt_ids,error
+ts_sonnet46,anthropic/claude-sonnet-4.6,two_split,136_step2,0,0,0,0,0,0,0,[1],7,20.18,[1],[0],
+ts_sonnet46,anthropic/claude-sonnet-4.6,two_split,136_step2,1,0,0,0,0,0,0,[1],7,21.0,[1],[0],
+ts_sonnet46,anthropic/claude-sonnet-4.6,two_split,659_step3,0,0,0,0,0,0,0,[],7,16.92,[],[0],
+ts_sonnet46,anthropic/claude-sonnet-4.6,two_split,659_step3,1,0,0,0,0,0,0,[],7,16.23,[],[0],
+ts_sonnet46,anthropic/claude-sonnet-4.6,two_split,720_step4,0,1,1,1,1,1,1,[],7,16.29,[1],[1],
+ts_sonnet46,anthropic/claude-sonnet-4.6,two_split,720_step4,1,1,1,1,1,1,1,[],7,16.32,[1],[1],
+ts_sonnet46,anthropic/claude-sonnet-4.6,two_split,758_step5,0,0,0,0,0,0,0,[],6,16.14,[0],"[0, 1]",
+ts_sonnet46,anthropic/claude-sonnet-4.6,two_split,758_step5,1,0,0,0,0,0,0,[],6,16.58,[0],"[0, 1]",
+ts_sonnet46,anthropic/claude-sonnet-4.6,two_split,811_step6,0,0,0,0,0,0,1,[],6,13.53,[0],"[0, 1]",
+ts_sonnet46,anthropic/claude-sonnet-4.6,two_split,811_step6,1,0,0,0,0,0,1,[],6,13.78,[0],"[0, 1]",
+ts_sonnet46,anthropic/claude-sonnet-4.6,two_split,888_step16,0,0,0,0,0,0,0,[],5,16.73,[],"[0, 1]",
+ts_sonnet46,anthropic/claude-sonnet-4.6,two_split,888_step16,1,0,0,0,0,0,0,[],5,17.98,[],"[0, 1]",

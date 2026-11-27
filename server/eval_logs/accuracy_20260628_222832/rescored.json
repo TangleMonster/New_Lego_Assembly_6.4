@@ -1,0 +1,1993 @@
+{
+  "agg": {
+    "composite_gemini": {
+      "n": 12,
+      "strict": 0,
+      "product": 0,
+      "id_recall": 0
+    },
+    "composite_gpt": {
+      "n": 6,
+      "strict": 2,
+      "product": 2,
+      "id_recall": 2
+    },
+    "composite_opus": {
+      "n": 12,
+      "strict": 2,
+      "product": 3,
+      "id_recall": 3
+    },
+    "composite_prod": {
+      "n": 12,
+      "strict": 0,
+      "product": 1,
+      "id_recall": 1
+    },
+    "composite_sonnet": {
+      "n": 12,
+      "strict": 0,
+      "product": 1,
+      "id_recall": 1
+    },
+    "rect_prod": {
+      "n": 12,
+      "strict": 0,
+      "product": 2,
+      "id_recall": 3
+    },
+    "two_clean_audit": {
+      "n": 12,
+      "strict": 1,
+      "product": 3,
+      "id_recall": 6
+    },
+    "two_split_audit": {
+      "n": 12,
+      "strict": 3,
+      "product": 4,
+      "id_recall": 7
+    },
+    "two_split_gemini": {
+      "n": 11,
+      "strict": 0,
+      "product": 0,
+      "id_recall": 0
+    },
+    "two_split_gpt": {
+      "n": 5,
+      "strict": 1,
+      "product": 1,
+      "id_recall": 1
+    },
+    "two_split_opus": {
+      "n": 12,
+      "strict": 1,
+      "product": 2,
+      "id_recall": 2
+    },
+    "two_split_sonnet": {
+      "n": 12,
+      "strict": 4,
+      "product": 4,
+      "id_recall": 7
+    }
+  },
+  "rows": [
+    {
+      "config": "composite_gemini",
+      "case": "136_step2",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "composite_gemini",
+      "case": "136_step2",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "composite_gemini",
+      "case": "659_step3",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "composite_gemini",
+      "case": "659_step3",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "composite_gemini",
+      "case": "720_step4",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        1
+      ]
+    },
+    {
+      "config": "composite_gemini",
+      "case": "720_step4",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        1
+      ]
+    },
+    {
+      "config": "composite_gemini",
+      "case": "758_step5",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "composite_gemini",
+      "case": "758_step5",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "composite_gemini",
+      "case": "811_step6",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "composite_gemini",
+      "case": "811_step6",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "composite_gemini",
+      "case": "888_step16",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "composite_gemini",
+      "case": "888_step16",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "composite_gpt",
+      "case": "136_step2",
+      "rep": 0,
+      "strict": true,
+      "product": true,
+      "id_recall": true,
+      "extra_ids": [],
+      "rep_ids": [
+        0
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "composite_gpt",
+      "case": "136_step2",
+      "rep": 1,
+      "strict": true,
+      "product": true,
+      "id_recall": true,
+      "extra_ids": [],
+      "rep_ids": [
+        0
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "composite_gpt",
+      "case": "659_step3",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "composite_gpt",
+      "case": "659_step3",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "composite_gpt",
+      "case": "811_step6",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "composite_gpt",
+      "case": "888_step16",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "composite_opus",
+      "case": "136_step2",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "composite_opus",
+      "case": "136_step2",
+      "rep": 1,
+      "strict": true,
+      "product": true,
+      "id_recall": true,
+      "extra_ids": [],
+      "rep_ids": [
+        0
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "composite_opus",
+      "case": "659_step3",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "composite_opus",
+      "case": "659_step3",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [
+        1
+      ],
+      "rep_ids": [
+        1
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "composite_opus",
+      "case": "720_step4",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        1
+      ]
+    },
+    {
+      "config": "composite_opus",
+      "case": "720_step4",
+      "rep": 1,
+      "strict": false,
+      "product": true,
+      "id_recall": true,
+      "extra_ids": [],
+      "rep_ids": [
+        1
+      ],
+      "gt_ids": [
+        1
+      ]
+    },
+    {
+      "config": "composite_opus",
+      "case": "758_step5",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "composite_opus",
+      "case": "758_step5",
+      "rep": 1,
+      "strict": true,
+      "product": true,
+      "id_recall": true,
+      "extra_ids": [],
+      "rep_ids": [
+        0,
+        1
+      ],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "composite_opus",
+      "case": "811_step6",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "composite_opus",
+      "case": "811_step6",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "composite_opus",
+      "case": "888_step16",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "composite_opus",
+      "case": "888_step16",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "composite_prod",
+      "case": "136_step2",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "composite_prod",
+      "case": "136_step2",
+      "rep": 1,
+      "strict": false,
+      "product": true,
+      "id_recall": true,
+      "extra_ids": [
+        1
+      ],
+      "rep_ids": [
+        0,
+        1
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "composite_prod",
+      "case": "659_step3",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [
+        1
+      ],
+      "rep_ids": [
+        1
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "composite_prod",
+      "case": "659_step3",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [
+        1
+      ],
+      "rep_ids": [
+        1
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "composite_prod",
+      "case": "720_step4",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        1
+      ]
+    },
+    {
+      "config": "composite_prod",
+      "case": "720_step4",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        1
+      ]
+    },
+    {
+      "config": "composite_prod",
+      "case": "758_step5",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "composite_prod",
+      "case": "758_step5",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "composite_prod",
+      "case": "811_step6",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "composite_prod",
+      "case": "811_step6",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "composite_prod",
+      "case": "888_step16",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "composite_prod",
+      "case": "888_step16",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [
+        0
+      ],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "composite_sonnet",
+      "case": "136_step2",
+      "rep": 0,
+      "strict": false,
+      "product": true,
+      "id_recall": true,
+      "extra_ids": [
+        1
+      ],
+      "rep_ids": [
+        0,
+        1
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "composite_sonnet",
+      "case": "136_step2",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "composite_sonnet",
+      "case": "659_step3",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [
+        1
+      ],
+      "rep_ids": [
+        1
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "composite_sonnet",
+      "case": "659_step3",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [
+        1
+      ],
+      "rep_ids": [
+        1
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "composite_sonnet",
+      "case": "720_step4",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        1
+      ]
+    },
+    {
+      "config": "composite_sonnet",
+      "case": "720_step4",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        1
+      ]
+    },
+    {
+      "config": "composite_sonnet",
+      "case": "758_step5",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "composite_sonnet",
+      "case": "758_step5",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "composite_sonnet",
+      "case": "811_step6",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "composite_sonnet",
+      "case": "811_step6",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "composite_sonnet",
+      "case": "888_step16",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [
+        0
+      ],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "composite_sonnet",
+      "case": "888_step16",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [
+        0
+      ],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "rect_prod",
+      "case": "136_step2",
+      "rep": 0,
+      "strict": false,
+      "product": true,
+      "id_recall": true,
+      "extra_ids": [
+        1
+      ],
+      "rep_ids": [
+        0,
+        1
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "rect_prod",
+      "case": "136_step2",
+      "rep": 1,
+      "strict": false,
+      "product": true,
+      "id_recall": true,
+      "extra_ids": [
+        1
+      ],
+      "rep_ids": [
+        0,
+        1
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "rect_prod",
+      "case": "659_step3",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [
+        1
+      ],
+      "rep_ids": [
+        1
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "rect_prod",
+      "case": "659_step3",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [
+        1
+      ],
+      "rep_ids": [
+        1
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "rect_prod",
+      "case": "720_step4",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        1
+      ]
+    },
+    {
+      "config": "rect_prod",
+      "case": "720_step4",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": true,
+      "extra_ids": [],
+      "rep_ids": [
+        1
+      ],
+      "gt_ids": [
+        1
+      ]
+    },
+    {
+      "config": "rect_prod",
+      "case": "758_step5",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "rect_prod",
+      "case": "758_step5",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "rect_prod",
+      "case": "811_step6",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "rect_prod",
+      "case": "811_step6",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "rect_prod",
+      "case": "888_step16",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "rect_prod",
+      "case": "888_step16",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_clean_audit",
+      "case": "136_step2",
+      "rep": 0,
+      "strict": false,
+      "product": true,
+      "id_recall": true,
+      "extra_ids": [
+        1
+      ],
+      "rep_ids": [
+        0,
+        1
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "two_clean_audit",
+      "case": "136_step2",
+      "rep": 1,
+      "strict": false,
+      "product": true,
+      "id_recall": true,
+      "extra_ids": [
+        1
+      ],
+      "rep_ids": [
+        0,
+        1
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "two_clean_audit",
+      "case": "659_step3",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [
+        1
+      ],
+      "rep_ids": [
+        1
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "two_clean_audit",
+      "case": "659_step3",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [
+        1
+      ],
+      "rep_ids": [
+        1
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "two_clean_audit",
+      "case": "720_step4",
+      "rep": 0,
+      "strict": true,
+      "product": true,
+      "id_recall": true,
+      "extra_ids": [],
+      "rep_ids": [
+        1
+      ],
+      "gt_ids": [
+        1
+      ]
+    },
+    {
+      "config": "two_clean_audit",
+      "case": "720_step4",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": true,
+      "extra_ids": [],
+      "rep_ids": [
+        1
+      ],
+      "gt_ids": [
+        1
+      ]
+    },
+    {
+      "config": "two_clean_audit",
+      "case": "758_step5",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": true,
+      "extra_ids": [],
+      "rep_ids": [
+        0,
+        1
+      ],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_clean_audit",
+      "case": "758_step5",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": true,
+      "extra_ids": [],
+      "rep_ids": [
+        0,
+        1
+      ],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_clean_audit",
+      "case": "811_step6",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [
+        1
+      ],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_clean_audit",
+      "case": "811_step6",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_clean_audit",
+      "case": "888_step16",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_clean_audit",
+      "case": "888_step16",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_split_audit",
+      "case": "136_step2",
+      "rep": 0,
+      "strict": true,
+      "product": true,
+      "id_recall": true,
+      "extra_ids": [],
+      "rep_ids": [
+        0
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "two_split_audit",
+      "case": "136_step2",
+      "rep": 1,
+      "strict": false,
+      "product": true,
+      "id_recall": true,
+      "extra_ids": [
+        1
+      ],
+      "rep_ids": [
+        0,
+        1
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "two_split_audit",
+      "case": "659_step3",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [
+        1
+      ],
+      "rep_ids": [
+        1
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "two_split_audit",
+      "case": "659_step3",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [
+        1
+      ],
+      "rep_ids": [
+        1
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "two_split_audit",
+      "case": "720_step4",
+      "rep": 0,
+      "strict": true,
+      "product": true,
+      "id_recall": true,
+      "extra_ids": [],
+      "rep_ids": [
+        1
+      ],
+      "gt_ids": [
+        1
+      ]
+    },
+    {
+      "config": "two_split_audit",
+      "case": "720_step4",
+      "rep": 1,
+      "strict": true,
+      "product": true,
+      "id_recall": true,
+      "extra_ids": [],
+      "rep_ids": [
+        1
+      ],
+      "gt_ids": [
+        1
+      ]
+    },
+    {
+      "config": "two_split_audit",
+      "case": "758_step5",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": true,
+      "extra_ids": [],
+      "rep_ids": [
+        0,
+        1
+      ],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_split_audit",
+      "case": "758_step5",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": true,
+      "extra_ids": [],
+      "rep_ids": [
+        0,
+        1
+      ],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_split_audit",
+      "case": "811_step6",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_split_audit",
+      "case": "811_step6",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [
+        1
+      ],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_split_audit",
+      "case": "888_step16",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": true,
+      "extra_ids": [],
+      "rep_ids": [
+        0,
+        1
+      ],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_split_audit",
+      "case": "888_step16",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_split_gemini",
+      "case": "136_step2",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "two_split_gemini",
+      "case": "136_step2",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "two_split_gemini",
+      "case": "659_step3",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "two_split_gemini",
+      "case": "659_step3",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "two_split_gemini",
+      "case": "720_step4",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        1
+      ]
+    },
+    {
+      "config": "two_split_gemini",
+      "case": "720_step4",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        1
+      ]
+    },
+    {
+      "config": "two_split_gemini",
+      "case": "758_step5",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_split_gemini",
+      "case": "758_step5",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_split_gemini",
+      "case": "811_step6",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_split_gemini",
+      "case": "811_step6",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_split_gemini",
+      "case": "888_step16",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_split_gpt",
+      "case": "136_step2",
+      "rep": 1,
+      "strict": true,
+      "product": true,
+      "id_recall": true,
+      "extra_ids": [],
+      "rep_ids": [
+        0
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "two_split_gpt",
+      "case": "659_step3",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "two_split_gpt",
+      "case": "659_step3",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "two_split_gpt",
+      "case": "758_step5",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_split_gpt",
+      "case": "811_step6",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_split_opus",
+      "case": "136_step2",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "two_split_opus",
+      "case": "136_step2",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "two_split_opus",
+      "case": "659_step3",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "two_split_opus",
+      "case": "659_step3",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "two_split_opus",
+      "case": "720_step4",
+      "rep": 0,
+      "strict": false,
+      "product": true,
+      "id_recall": true,
+      "extra_ids": [],
+      "rep_ids": [
+        1
+      ],
+      "gt_ids": [
+        1
+      ]
+    },
+    {
+      "config": "two_split_opus",
+      "case": "720_step4",
+      "rep": 1,
+      "strict": true,
+      "product": true,
+      "id_recall": true,
+      "extra_ids": [],
+      "rep_ids": [
+        1
+      ],
+      "gt_ids": [
+        1
+      ]
+    },
+    {
+      "config": "two_split_opus",
+      "case": "758_step5",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_split_opus",
+      "case": "758_step5",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_split_opus",
+      "case": "811_step6",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_split_opus",
+      "case": "811_step6",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_split_opus",
+      "case": "888_step16",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_split_opus",
+      "case": "888_step16",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_split_sonnet",
+      "case": "136_step2",
+      "rep": 0,
+      "strict": true,
+      "product": true,
+      "id_recall": true,
+      "extra_ids": [],
+      "rep_ids": [
+        0
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "two_split_sonnet",
+      "case": "136_step2",
+      "rep": 1,
+      "strict": true,
+      "product": true,
+      "id_recall": true,
+      "extra_ids": [],
+      "rep_ids": [
+        0
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "two_split_sonnet",
+      "case": "659_step3",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [
+        1
+      ],
+      "rep_ids": [
+        1
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "two_split_sonnet",
+      "case": "659_step3",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [
+        1
+      ],
+      "rep_ids": [
+        1
+      ],
+      "gt_ids": [
+        0
+      ]
+    },
+    {
+      "config": "two_split_sonnet",
+      "case": "720_step4",
+      "rep": 0,
+      "strict": true,
+      "product": true,
+      "id_recall": true,
+      "extra_ids": [],
+      "rep_ids": [
+        1
+      ],
+      "gt_ids": [
+        1
+      ]
+    },
+    {
+      "config": "two_split_sonnet",
+      "case": "720_step4",
+      "rep": 1,
+      "strict": true,
+      "product": true,
+      "id_recall": true,
+      "extra_ids": [],
+      "rep_ids": [
+        1
+      ],
+      "gt_ids": [
+        1
+      ]
+    },
+    {
+      "config": "two_split_sonnet",
+      "case": "758_step5",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": true,
+      "extra_ids": [],
+      "rep_ids": [
+        0,
+        1
+      ],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_split_sonnet",
+      "case": "758_step5",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": true,
+      "extra_ids": [],
+      "rep_ids": [
+        0,
+        1
+      ],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_split_sonnet",
+      "case": "811_step6",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [
+        1
+      ],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_split_sonnet",
+      "case": "811_step6",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [
+        1
+      ],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_split_sonnet",
+      "case": "888_step16",
+      "rep": 0,
+      "strict": false,
+      "product": false,
+      "id_recall": true,
+      "extra_ids": [],
+      "rep_ids": [
+        0,
+        1
+      ],
+      "gt_ids": [
+        0,
+        1
+      ]
+    },
+    {
+      "config": "two_split_sonnet",
+      "case": "888_step16",
+      "rep": 1,
+      "strict": false,
+      "product": false,
+      "id_recall": false,
+      "extra_ids": [],
+      "rep_ids": [],
+      "gt_ids": [
+        0,
+        1
+      ]
+    }
+  ]
+}

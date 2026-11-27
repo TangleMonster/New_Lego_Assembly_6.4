@@ -1,0 +1,42 @@
+{
+  "timestamp": "dom0704a_ts_qwen3vl235",
+  "git_commit": "07c8c12",
+  "reps": 2,
+  "temperature": 0.0,
+  "groups": [
+    "domestic"
+  ],
+  "cases": [
+    "136_step2",
+    "659_step3",
+    "720_step4",
+    "758_step5",
+    "811_step6",
+    "888_step16"
+  ],
+  "summaries": [
+    {
+      "config": "ts_qwen3vl235",
+      "model": "qwen/qwen3-vl-235b-a22b-instruct",
+      "mode": "two_split",
+      "note": "Alibaba flagship VL → DashScope",
+      "n_scored": 12,
+      "product_acc": 0.167,
+      "primary_acc": 0.0,
+      "id_recall": 0.167,
+      "id_acc": 0.0,
+      "rot_acc": 0.167,
+      "shift_acc": 0.167,
+      "avg_latency": 7.83,
+      "per_case_product": {
+        "136_step2": 0.0,
+        "659_step3": 0.0,
+        "720_step4": 1.0,
+        "758_step5": 0.0,
+        "811_step6": 0.0,
+        "888_step16": 0.0
+      },
+      "errors": []
+    }
+  ]
+}

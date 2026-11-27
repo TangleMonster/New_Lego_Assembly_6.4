@@ -1,0 +1,23 @@
+================================================================
+Intent classifier eval — z-ai/glm-4.7-flash
+timestamp 20260704_012514   cases 64
+================================================================
+Small-model accuracy (raw haiku, ALL cases) : 62/64 = 96.9%
+Pipeline accuracy   (alias+haiku, production): 62/64 = 96.9%
+Model-call latency (non-alias cases)         : avg 6843ms  p95 12024ms
+Small-model accuracy on non-alias cases     : 50/52 = 96.2%
+
+Per-category (expected → correct):
+  command  model 28/29 (97%)   pipeline 28/29 (97%)
+  verify   model 11/11 (100%)   pipeline 11/11 (100%)
+  chat     model 23/24 (96%)   pipeline 23/24 (96%)
+
+Confusion (rows=expected, cols=small-model category):
+            command    verify      chat     ERROR   UNPARSE
+  command        28         0         0         0         1
+  verify          0        11         0         0         0
+  chat            0         0        23         0         1
+
+Pipeline mismatches (2):
+  [command → UNPARSED] "take me to the last step"   (natural)
+  [chat → UNPARSED] "go back to what you just said"   (tricky: 'go back' but conversational)

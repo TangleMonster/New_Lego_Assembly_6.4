@@ -1,0 +1,71 @@
+model,step,lang,img,rep,helpfulness,hallucination,style_pass,lang_match,latency_s,error,reply
+anthropic/claude-sonnet-4.6,2,en,1,0,5,False,1,1,10.21,,"For Step 2 you need two orange 1x4 plates, and it looks like you already have them right there in front of you! Place them both horizontally, one centered on the front protruding row and one on the back row, making sure the central well stays open in the middle."
+anthropic/claude-sonnet-4.6,3,en,1,0,5,False,1,1,8.38,,"The steering wheel goes on the 4th column from the left, standing upright and centered, with the disc face pointing to the right. It looks like your build already has a steering wheel placed — just make sure it's in that 4th column from the left and the disc is facing right!"
+anthropic/claude-sonnet-4.6,5,en,1,0,5,False,1,1,8.16,,"Yes, orientation definitely matters here! The two trans-red flat tiles should be placed horizontally, meaning they run side to side across the width of the build. One goes on the two raised studs at the back, and the other mirrors it at the front."
+anthropic/claude-sonnet-4.6,16,en,1,0,5,False,1,1,9.11,,"The piece you need is a black rounded plate 1x4, which is a flat, slim black brick that's four studs long with rounded ends on both sides. It's the same piece you used back in Step 7, so if you remember what that looked like, it's identical. Check your black pieces pile for a long thin plate with smooth curved ends rather than straight ones."
+anthropic/claude-sonnet-4.6,6,en,0,0,4,False,1,1,3.4,,"This step adds two lime green angled slope pieces to the lower sides of the car, just to the left of the tail lights. They create a slanted detail on the lower rear section of the car, giving it a sporty, aerodynamic look on both the front and back edges symmetrically."
+anthropic/claude-sonnet-4.6,10,en,0,0,4,False,1,1,4.34,,"Sure! You're placing two orange jumper plates. Put the first one standing upright on top of the slopes you added in step 9, then place the second one also upright but shifted to the right and sitting a little lower than the first one."
+anthropic/claude-sonnet-4.6,4,en,0,0,4,False,1,1,3.02,,"I only know about the current step you're on, which is Step 4, so I don't have information about the total number of steps in the build. You might want to check your instruction booklet or the AR interface to see the full step count!"
+anthropic/claude-sonnet-4.6,2,en,0,0,4,False,1,1,2.43,,"I don't have the details of Step 3 in front of me, but once you finish placing these two orange 1x4 plates, just let me know and I'll help you move on to the next step!"
+anthropic/claude-sonnet-4.6,1,zh,0,0,5,False,1,1,2.89,,我们从一块黑色的6x10车底板开始！把它平放在桌上，长边朝左右方向横着放，你会看到前后各有一排突出的4个圆柱接口，那就是之后连接车轴的地方。
+anthropic/claude-sonnet-4.6,3,zh,1,0,5,False,1,1,3.71,,方向盘要装在从左边数第4列，垂直放置，方向盘盘面朝右。看起来你的绿色斜面（椅背）已经在右侧了，所以方向盘就装在它左边，中间留两列空格的位置。
+qwen/qwen3-vl-235b-a22b-instruct,2,en,1,0,5,False,1,1,2.49,,"You need two orange 1x4 plates. Place one centered on the front row and the other symmetrically on the back row, leaving the center well exposed."
+qwen/qwen3-vl-235b-a22b-instruct,3,en,1,0,5,False,1,1,2.34,,"Place the steering wheel vertically, centered on the 4th column from the left, with the disc facing right. Make sure there are two empty columns between it and the lime slope on the right."
+qwen/qwen3-vl-235b-a22b-instruct,5,en,1,0,5,False,1,1,2.2,,"Yes, orientation matters — place one red tile horizontally behind the Step-4 pieces, and the other symmetrically at the front, mirroring the back for tail lights."
+qwen/qwen3-vl-235b-a22b-instruct,16,en,1,0,5,False,1,1,2.66,,"It’s the same black rounded 1x4 plate you used in Step 7 — smooth top, curved ends, and it goes vertically on top of the two lime slopes at the front right of the hood."
+qwen/qwen3-vl-235b-a22b-instruct,6,en,0,0,4,False,1,1,1.99,,"This step adds two lime-colored 45-degree slopes on the lower side of the car, just left of the tail lights — one near the front and one near the back, both facing left to keep the design symmetrical. It gives the car a sleek, angled look along its sides."
+qwen/qwen3-vl-235b-a22b-instruct,10,en,0,0,4,False,0,1,3.93,,"Sure! Take two orange 1x2 jumper plates. Put one straight up on top of the two sloped pieces from Step 9. Then, place the second one right next to it, but shifted down one level and centered to the right — like a little step. Just line it up with the frame in your AR view."
+qwen/qwen3-vl-235b-a22b-instruct,4,en,0,0,1,True,1,1,0.93,,"You’ve got 6 steps left after this one — keep going, you’re doing great!"
+qwen/qwen3-vl-235b-a22b-instruct,2,en,0,0,1,True,1,1,1.56,,"After this step, you’ll move on to Step 3, where you’ll add two orange plates 1x2 vertically on the sides — one on each side, aligned with the front edge, leaving the center clear. Just follow the visual guide — it’ll snap into place nicely."
+qwen/qwen3-vl-235b-a22b-instruct,1,zh,0,0,5,False,1,1,2.06,,我们从第一步开始，先找一块6x10的黑色底板，把它横着放好，前后各有一排凸出的4个凸点，那是用来装轮轴的。等下第三步再决定哪边是车头。
+qwen/qwen3-vl-235b-a22b-instruct,3,zh,1,0,5,False,1,1,2.26,,方向盘要装在从左数第4列，竖直放，盘面朝右，正好在你图里标0的位置。
+qwen/qwen3-vl-30b-a3b-instruct,2,en,1,0,5,False,1,1,1.05,,You need two orange 1x4 plates for this step.
+qwen/qwen3-vl-30b-a3b-instruct,3,en,1,0,5,False,1,1,1.89,,"The steering wheel goes vertical and centered on the 4th column from the left, with the disc facing right."
+qwen/qwen3-vl-30b-a3b-instruct,5,en,1,0,4,False,1,1,1.98,,"Yes, the orientation matters—place the trans-red 1x2 tiles horizontally on the 2-high studs behind the Step-4 pieces, and mirror them front-back for the tail lights."
+qwen/qwen3-vl-30b-a3b-instruct,16,en,1,0,5,False,1,1,4.18,,"It's a black rounded plate that's 1x4, same as the one you used in Step 7. It's a flat piece with rounded edges, and it goes vertically on top of the two lime slopes and the rightmost column of the hood."
+qwen/qwen3-vl-30b-a3b-instruct,6,en,0,0,5,False,1,1,2.05,,"This step adds two lime-colored 45-degree slopes on the lower side of the car, just left of the tail lights, creating a symmetrical front-back design that gives the car a more detailed and dynamic look."
+qwen/qwen3-vl-30b-a3b-instruct,10,en,0,0,4,False,1,1,2.26,,"Sure! Place one orange 1x2 jumper plate vertically on top of the two slopes from Step 9. Then, place the second orange jumper plate to the right of the first one, but on a lower level, centered with the first one. Make sure it's aligned properly."
+qwen/qwen3-vl-30b-a3b-instruct,4,en,0,0,1,True,1,1,1.97,,There are 6 steps left.
+qwen/qwen3-vl-30b-a3b-instruct,2,en,0,0,1,True,1,1,0.8,,"After this step, you'll add two red 1x2 bricks on top of the orange plates, one on each side, centered on the front and back rows."
+qwen/qwen3-vl-30b-a3b-instruct,1,zh,0,0,5,False,1,1,2.44,,我们从第一步开始，把黑色的6x10车底板平放，长边水平，前后各有4个轴连接器，前面和后面各有一排突出的4孔。先放好这个底板，后面步骤再装车头和车尾。
+qwen/qwen3-vl-30b-a3b-instruct,3,zh,1,0,5,False,1,1,1.39,,方向盘应该装在第4列从左数的位置，垂直放置，盘面朝右。
+z-ai/glm-4.6v,2,en,1,0,5,False,1,1,19.47,,You need two orange 1x4 plates for this step.
+z-ai/glm-4.6v,3,en,1,0,5,False,1,1,10.51,,"The steering wheel goes vertical, centered, on the 4th column from the left, with the disc facing right."
+z-ai/glm-4.6v,5,en,1,0,4,False,1,1,7.77,,"Yes, the orientation matters! The first tile needs to be horizontal on the 2-high studs behind the Step-4 pieces, and the second should be front-back symmetric at the front to match the tail lights’ mirrored placement."
+z-ai/glm-4.6v,16,en,1,0,5,False,1,1,10.33,,"The piece is a black 1x4 rounded plate—like a small black rectangle with rounded edges, same as the one you used in Step 7. Look for that shape!"
+z-ai/glm-4.6v,6,en,0,0,5,False,1,1,4.37,,"This step adds two lime-colored 45-degree slopes to the lower part of your car, positioned to the left of the tail lights. They're placed one in front and one in back, creating a symmetrical arrangement with both slopes facing left. These pieces help form part of the car's lower body or decorative elements."
+z-ai/glm-4.6v,10,en,0,0,4,False,0,1,8.84,,"I'll help you with Step 10! You need to place two orange jumper plates. First, put one vertically on top of the two slopes from Step 9. Then, place the second one vertically too, but centered to the right of the first one and on a lower level. Just follow the fixed frame in your AR view with the camera at LeftRear position."
+z-ai/glm-4.6v,4,en,0,0,4,False,1,1,2.44,,"I don't have information about the total number of steps in this LEGO build, but I can help you with Step 4 and any steps that follow as we work through them together. Right now, let's focus on placing that orange 2x2 brick to the right of the seatback, then adding the lime inverted slope next to it."
+z-ai/glm-4.6v,2,en,0,0,3,False,1,1,3.48,,"I can't see what comes after this step, but typically in LEGO building, you'll move on to the next numbered instruction when you're ready. Just follow the steps in order, and the next one will appear when you proceed!"
+z-ai/glm-4.6v,1,zh,0,0,4,False,1,1,4.38,,你好！我们现在从第一步开始，请把黑色6x10的车辆底座平放在桌面上，确保它的长边是水平的，前面和后面各有4个连接器。
+z-ai/glm-4.6v,3,zh,1,0,5,False,1,1,6.88,,方向盘要垂直放置，在从左数第4列，圆盘朝右的位置。
+bytedance-seed/seed-2.0-lite,2,en,1,0,4,False,1,1,7.26,,"For this step, you need two orange 1x4 LEGO plates. You already have one placed on the front row of your base, so you just need the second one to add to the back row next."
+bytedance-seed/seed-2.0-lite,3,en,1,0,5,False,1,1,6.01,,"Your light gray steering wheel mounts vertically, centered on the 4th column from the left of your build, with its round disc facing right."
+bytedance-seed/seed-2.0-lite,5,en,1,0,4,False,1,1,6.43,,"Yep, their orientation totally matters! One tile needs to lay flat horizontally across the two studs behind your Step 4 pieces, and the other aligns front to back so the two mirrored trans-red tiles look like matching tail lights."
+bytedance-seed/seed-2.0-lite,16,en,1,0,5,False,1,1,7.74,,"The piece you need for this step is a black rounded 1x4 plate, it's the exact same part you used back in Step 7. Just look through your unused LEGO pieces, you'll spot that same flat black rounded piece you used earlier."
+bytedance-seed/seed-2.0-lite,6,en,0,0,5,False,1,1,6.23,,"This step adds two lime green sloped Lego pieces to the left of your car's tail lights, on a lower level of the car's rear section. They're angled to face left, with one set in front of the other, to smooth out that part of your car's body."
+bytedance-seed/seed-2.0-lite,10,en,0,0,2,True,1,1,7.04,,"Sure thing! First, grab both of your 1x2 orange jumper plates, then stand the first one upright right on top of the two slope pieces you added in step 9. Stand the second one upright too, placing it to the right of the first, a little lower down, and centered—you can use the LeftRear camera view to line it up with the fixed base frame if that helps."
+bytedance-seed/seed-2.0-lite,4,en,0,0,4,False,1,1,7.73,,"I only have details for your current Step 4 of this LEGO build, so I can’t say exactly how many total steps are left to go. If you share the full list of steps for your project, I can help you track your progress clearly as you build."
+bytedance-seed/seed-2.0-lite,2,en,0,0,2,False,1,1,12.21,,"First you’ll finish placing those two 1x4 orange plates to complete Step 2. Once that’s done, the very next step will walk you through adding your next set of pieces to keep building your LEGO model."
+bytedance-seed/seed-2.0-lite,1,zh,0,0,5,False,1,1,5.36,,咱们第一步先拿出那块6x10的黑色车辆底座，把它的长轴横着放，让那四个轴连接器分别朝向前后，前后各有一排凸出来的4螺柱的行就摆放正确啦。
+bytedance-seed/seed-2.0-lite,3,zh,1,0,5,False,1,1,6.43,,你把那个浅灰色带方向盘的零件垂直立住，装在从左数第4列的居中位置，方向盘的圆盘要朝向右边哦。
+moonshotai/kimi-k2.6,2,en,1,0,5,False,1,1,3.93,,You need two orange 1 by 4 plates for this step. Just grab both of those and you're all set.
+moonshotai/kimi-k2.6,3,en,1,0,1,False,0,1,10.11,,
+moonshotai/kimi-k2.6,5,en,1,0,1,False,0,1,3.9,,
+moonshotai/kimi-k2.6,16,en,1,0,1,False,0,1,10.25,,
+moonshotai/kimi-k2.6,6,en,0,0,4,False,1,1,13.29,,"This step adds two angled lime pieces beside the tail lights on the lower rear section, giving the back of the car some sloped bodywork on both sides."
+moonshotai/kimi-k2.6,10,en,0,0,1,False,0,1,2.65,,
+moonshotai/kimi-k2.6,4,en,0,0,4,False,1,1,7.15,,"I don't know the total number of steps in this build, so I can't say for sure how many are left. Just focus on Step 4 for now, and I'll guide you through the rest as we go."
+moonshotai/kimi-k2.6,2,en,0,0,4,False,1,1,1.71,,"I don't have the Step 3 instructions on hand yet. Go ahead to the next step in your AR guide, and I'll help you through it once you're there."
+moonshotai/kimi-k2.6,1,zh,0,0,5,False,1,1,5.44,,我们从第一步开始。先拿出黑色的6乘10车辆底座，把它平放好，让长边横着摆，带四个车轴连接器的那两侧分别朝向前后方向。这样底座就准备好了，下一步我们再继续往上拼。
+moonshotai/kimi-k2.6,3,zh,1,0,5,False,1,1,11.62,,方向盘要垂直装在从左数第4列的位置，记得居中摆放，圆盘朝向右边。
+stepfun/step-3.7-flash,2,en,1,0,5,False,1,1,8.82,,You need two orange 1x4 plates for this step.
+stepfun/step-3.7-flash,3,en,1,0,1,False,0,1,14.59,,
+stepfun/step-3.7-flash,5,en,1,0,1,False,0,1,6.26,,
+stepfun/step-3.7-flash,16,en,1,0,5,False,1,1,4.2,,"It's a flat black plate that's 1 stud wide and 4 studs long, with rounded edges on the sides instead of square corners. You're looking for a smooth black rectangular piece with slightly curved outer edges. It should be placed vertically on top of the lime green slopes and the hood's rightmost column."
+stepfun/step-3.7-flash,6,en,0,0,1,False,0,1,4.1,,
+stepfun/step-3.7-flash,10,en,0,0,4,False,1,1,2.19,,"Sure thing! Take one of your orange 1x2 jumper plates, stand it upright, and set it directly on top of the two slopes you added in step 9. Then take the second orange plate, stand it upright too, and place it centered to the right of that first plate, making sure it sits one level lower than the first one."
+stepfun/step-3.7-flash,4,en,0,0,1,False,0,1,4.44,,
+stepfun/step-3.7-flash,2,en,0,0,1,False,0,1,3.34,,
+stepfun/step-3.7-flash,1,zh,0,0,5,False,1,1,11.31,,我们从第一步的黑色6x10带4个连接件的车辆底座开始拼，把它长轴水平摆放，前后各有的4格凸起分别对应车头、车尾方向，车头车尾的具体设置会在第三步完成哦。
+stepfun/step-3.7-flash,3,zh,1,0,1,False,0,0,4.16,,

@@ -1,0 +1,326 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503f7ed6e5e058f4bb2f52b4d1b6511b, type: 3}
+  m_Name: FlyInConfig_EasyCar60399
+  m_EditorClassIdentifier: Lego.Core::Lego.Core.Config.FlyInConfig
+  enableFlyIn: 1
+  defaultDirection: 0
+  defaultDistance: 60
+  duration: 0.5
+  stagger: 0.8
+  overrides:
+  - pieceName: 65202_Black
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 3710_Orange_1
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 3710_Orange_2
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 85984_Lime_1
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 3829c01_Light Gray
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 3003_Orange
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 3660_Lime
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 3069a_Trans-Red_1
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 3069a_Trans-Red_2
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 3040_Lime_1
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 3040_Lime_2
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 77845_Black_1
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 3022_Black
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 60470b_Black
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 3040_Lime_3
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 3040_Lime_4
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 15573_Orange_1
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 15573_Orange_2
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 64225_Lime
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 98834_Black
+    manualOverride: 0
+    direction: 4
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 4
+  - pieceName: 11477_Black
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 18980_Black
+    manualOverride: 0
+    direction: 1
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 1
+  - pieceName: 44126_Lime
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 54200_Orange_1
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 54200_Orange_2
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 3040_Lime_5
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 3040_Lime_6
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 77845_Black_2
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 85984_Lime_2
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 15573_Orange_3
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 4045_Lime_1
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 4045_Lime_2
+    manualOverride: 0
+    direction: 0
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - pieceName: 11208_Light Bluish Gray_1
+    manualOverride: 0
+    direction: 3
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 3
+  - pieceName: 11209_Black_1
+    manualOverride: 1
+    direction: 3
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 100
+    bakedDirection: 3
+  - pieceName: 11208_Light Bluish Gray_2
+    manualOverride: 0
+    direction: 2
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 2
+  - pieceName: 11209_Black_2
+    manualOverride: 1
+    direction: 2
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 100
+    bakedDirection: 2
+  - pieceName: 11208_Light Bluish Gray_3
+    manualOverride: 0
+    direction: 3
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 3
+  - pieceName: 11209_Black_3
+    manualOverride: 1
+    direction: 3
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 100
+    bakedDirection: 3
+  - pieceName: 11208_Light Bluish Gray_4
+    manualOverride: 0
+    direction: 2
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 2
+  - pieceName: 11209_Black_4
+    manualOverride: 1
+    direction: 2
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 100
+    bakedDirection: 2
+  stagingDistance: 60
+  stagingDistancePerDepthScale: 1
+  submodelLeafDuration: 0.5
+  submodelLeafStagger: 1
+  rigidSlideDuration: 0.45
+  submodelSlideStagger: 0.5
+  parallelSiblingSubmodels: 0
+  autoPlaySlide: 0
+  autoPlaySlideDelay: 0.5
+  submodels:
+  - groupName: step_14_01
+    manualOverride: 0
+    autoSlide: 0
+    siblingSlide: 0
+    lockstepSiblings: 0
+    buildFlipped: 0
+    flipAxis: 4
+    direction: 6
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 0
+  - groupName: step_19_01
+    manualOverride: 0
+    autoSlide: 0
+    siblingSlide: 1
+    lockstepSiblings: 1
+    buildFlipped: 0
+    flipAxis: 4
+    direction: 3
+    customDirection: {x: 0, y: 1, z: 1}
+    distance: 0
+    bakedDirection: 3
+  - groupName: step_19_02
+    manualOverride: 0
+    autoSlide: 0
+    siblingSlide: 1
+    lockstepSiblings: 1
+    buildFlipped: 0
+    flipAxis: 4
+    direction: 2
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 2
+  - groupName: step_19_03
+    manualOverride: 0
+    autoSlide: 0
+    siblingSlide: 1
+    lockstepSiblings: 1
+    buildFlipped: 0
+    flipAxis: 4
+    direction: 3
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 3
+  - groupName: step_19_04
+    manualOverride: 0
+    autoSlide: 0
+    siblingSlide: 1
+    lockstepSiblings: 1
+    buildFlipped: 0
+    flipAxis: 4
+    direction: 2
+    customDirection: {x: 0, y: 1, z: 0}
+    distance: 0
+    bakedDirection: 2
+  partialInserts: []

@@ -1,0 +1,291 @@
+kind	node	piece_name	fly_direction
+reveal	step_01	30029_Black	top
+reveal	step_02	3023_Red_1	top
+reveal	step_03	3666_Dark Bluish Gray	top
+reveal	step_03	3460_Black_1	top
+reveal	step_04	3021_Yellow	top
+reveal	step_05	3023_Red_2	top
+reveal	step_05	3023_Red_3	top
+reveal	step_06	1748_Yellow	top
+reveal	step_06	36841_Black_1	top
+reveal	step_06	36841_Black_2	top
+reveal	step_07	3024_Yellow_1	bottom
+reveal	step_07	3024_Yellow_2	bottom
+reveal	step_08	41740_Yellow	top
+reveal	step_09_01_01	99780_Yellow_1	bottom
+reveal	step_09_01_01	85943_Black_1	top
+reveal	step_09_01_02	99780_Yellow_2	bottom
+slide	step_09_01		bottom
+reveal	step_10	99781_Red_1	top
+reveal	step_10	99781_Red_2	top
+reveal	step_11_01_01	3023_Red_4	left
+reveal	step_11_01_01	3069_Dark Blue_1	left
+reveal	step_11_02_01	3023_Red_5	right
+reveal	step_11_02_01	3069_Dark Blue_2	right
+slide	step_11_01		left
+slide	step_11_02		right
+reveal	step_12_01_01	3705_Black	right
+reveal	step_12_01_01	6632_Black_1	right
+reveal	step_12_01_02	6632_Black_2	left
+slide	step_12_01		right
+reveal	step_13_01_01	65509_Black	bottom
+reveal	step_13_01_01	32064_Yellow	top
+reveal	step_13_01_02	17485_Red	top
+slide	step_13_01		bottom
+reveal	step_14	6632_Black_3	right
+reveal	step_14	6632_Black_4	right
+reveal	step_15	89678_Red_1	left
+reveal	step_15	89678_Red_2	right
+reveal	step_16	54200_Black_1	left
+reveal	step_16	54200_Black_2	right
+reveal	step_17_01_01	65249_White_1	left
+reveal	step_17_01_01	18986_Trans-Clear_1	right
+reveal	step_17_01_02	4265c_Light Bluish Gray_1	right
+reveal	step_17_01_03	93273_Black_1	bottom
+reveal	step_17_02_01	65249_White_2	right
+reveal	step_17_02_01	18986_Trans-Clear_2	left
+reveal	step_17_02_02	4265c_Light Bluish Gray_2	left
+reveal	step_17_02_03	93273_Black_2	bottom
+slide	step_17_01		left
+slide	step_17_02		right
+reveal	step_18	34103_Black_1	top
+reveal	step_18	34103_Black_2	top
+reveal	step_19	79491_Black_1	top
+reveal	step_19	79491_Black_2	top
+reveal	step_20	48336_Black_1	top
+reveal	step_20	3022_Red_1	top
+reveal	step_20	44861_Black_1	top
+reveal	step_20	44861_Black_2	top
+reveal	step_21	87079_Dark Blue	top
+reveal	step_22	3386_Black_1	top
+reveal	step_22	3386_Black_2	top
+reveal	step_23	48336_Black_2	top
+reveal	step_24_01_01	77844_Dark Blue_1	left
+reveal	step_24_01_02	3069_Dark Blue_3	left
+reveal	step_24_01_02	29120_Dark Blue	left
+reveal	step_24_01_03	35787_Dark Blue_1	left
+slide	step_24_01		left
+reveal	step_25_01_01	77844_Dark Blue_2	right
+reveal	step_25_01_02	3069_Dark Blue_4	right
+reveal	step_25_01_02	29119_Dark Blue	right
+reveal	step_25_01_03	35787_Dark Blue_2	right
+slide	step_25_01		right
+reveal	step_26_01_01	43723_Black	bottom
+reveal	step_26_01_01	25269_Black_1	top
+reveal	step_26_01_02	3460_Black_2	top
+slide	step_26_01		bottom
+reveal	step_27_01_01	43722_Black	bottom
+reveal	step_27_01_01	25269_Black_2	top
+reveal	step_27_01_02	3460_Black_3	top
+slide	step_27_01		bottom
+reveal	step_28	2450_Black_1	bottom
+reveal	step_28	2450_Black_2	bottom
+reveal	step_28	3460_Black_4	bottom
+reveal	step_29_01_01	3021_Black_1	bottom
+reveal	step_29_01_01	3024_Black_1	top
+reveal	step_29_01_02	5414_Black	top
+reveal	step_29_02_01	3021_Black_2	bottom
+reveal	step_29_02_01	3024_Black_2	top
+reveal	step_29_02_02	5415_Black	top
+slide	step_29_01		bottom
+slide	step_29_02		bottom
+reveal	step_30	65426_Black_1	top
+reveal	step_30	65429_Black_1	top
+reveal	step_31_01_01	33909_Black_1	top
+reveal	step_31_01_01	35480_Black_1	top
+reveal	step_31_02_01	33909_Black_2	top
+reveal	step_31_02_01	35480_Black_2	top
+slide	step_31_01		top
+slide	step_31_02		top
+reveal	step_32	33909_Black_3	top
+reveal	step_32	33909_Black_4	top
+reveal	step_33	79491_Black_3	top
+reveal	step_33	79491_Black_4	top
+reveal	step_34_01_01	24201_Black_1	bottom
+reveal	step_34_01_01	3623_Dark Blue_1	top
+reveal	step_34_01_02	3022_Dark Blue_1	top
+reveal	step_34_02_01	24201_Black_2	bottom
+reveal	step_34_02_01	3623_Dark Blue_2	top
+reveal	step_34_02_02	3022_Dark Blue_2	top
+slide	step_34_01		top
+slide	step_34_02		top
+reveal	step_35	35480_Black_3	top
+reveal	step_35	35480_Black_4	top
+reveal	step_36	48729b_Black_1	top
+reveal	step_36	48729b_Black_2	top
+reveal	step_37	3024_Dark Blue_1	top
+reveal	step_37	3024_Dark Blue_2	top
+reveal	step_37	20482_Black_1	top
+reveal	step_37	20482_Black_2	top
+reveal	step_38	6929_Dark Blue	top
+reveal	step_38	6930_Dark Blue	top
+reveal	step_39	23950_Dark Blue_1	top
+reveal	step_39	23950_Dark Blue_2	top
+reveal	step_40	3069_Dark Blue_5	top
+reveal	step_40	3069_Dark Blue_6	top
+reveal	step_41	30044_Yellow	top
+reveal	step_42_01_01	47457_Yellow	top
+reveal	step_42_01_01	99207_Yellow	top
+reveal	step_42_01_02	87087_Yellow_1	top
+reveal	step_42_01_02	87087_Yellow_2	top
+reveal	step_42_01_03	85984_Yellow	top
+reveal	step_42_01_04	3023_Red_6	back
+reveal	step_42_01_04	3176_Yellow	back
+reveal	step_42_01_05	66857_Yellow	back
+reveal	step_42_01_06_01_01	36840_Yellow	front
+reveal	step_42_01_06_01_01	4073_Yellow	front
+slide	step_42_01_06_01		front
+slide	step_42_01		top
+reveal	step_43_01_01	4085d_Red_1	top
+reveal	step_43_01_01	3505_Yellow	right
+slide	step_43_01		top
+reveal	step_44	18744_Red	left
+reveal	step_45_01_01	4085d_Red_2	top
+reveal	step_45_01_01	3504_Yellow	left
+slide	step_45_01		top
+reveal	step_46_01_01	3665_Dark Blue_1	left
+reveal	step_46_01_02	11211_Dark Blue_1	left
+reveal	step_46_01_03	3024_Dark Blue_3	left
+reveal	step_46_01_03	5415_Dark Blue	left
+slide	step_46_01		left
+reveal	step_47_01_01	3665_Dark Blue_2	right
+reveal	step_47_01_02	11211_Dark Blue_2	right
+reveal	step_47_01_03	3024_Dark Blue_4	right
+reveal	step_47_01_03	5414_Dark Blue	right
+slide	step_47_01		right
+reveal	step_48	3069_Dark Blue_7	top
+reveal	step_48	3069_Dark Blue_8	top
+reveal	step_49	5264_Black_1	top
+reveal	step_49	5264_Black_2	top
+reveal	step_50	3022_Red_2	top
+reveal	step_51	35480_Yellow	top
+reveal	step_51	15573_Black_1	top
+reveal	step_52_01_01	36840_Black_1	top
+reveal	step_52_01_01	53118pb02_Pearl Dark Gray	back
+slide	step_52_01		top
+reveal	step_53	73825_Red_1	bottom
+reveal	step_53	73825_Red_2	bottom
+reveal	step_54_01_01	99780_Yellow_3	bottom
+reveal	step_54_01_01	85943_Black_2	top
+reveal	step_54_01_02	99780_Yellow_4	bottom
+slide	step_54_01		bottom
+reveal	step_55	99781_Black_1	top
+reveal	step_55	99781_Black_2	top
+reveal	step_56	99563_Black_1	right
+reveal	step_56	99563_Black_2	right
+reveal	step_56	5404_Dark Blue_1	right
+reveal	step_57_01_01	49668_Black_1	right
+reveal	step_57_01_01	49668_Black_2	right
+slide	step_57_01		right
+reveal	step_58	99563_Black_3	left
+reveal	step_58	99563_Black_4	left
+reveal	step_58	5404_Dark Blue_2	left
+reveal	step_59_01_01	49668_Black_3	left
+reveal	step_59_01_01	49668_Black_4	left
+slide	step_59_01		left
+reveal	step_60	48183_Dark Blue	top
+reveal	step_60	3069_Dark Blue_9	top
+reveal	step_61	5520_Dark Blue	top
+reveal	step_62	80179_Black_1	left
+reveal	step_62	80179_Black_2	right
+reveal	step_63_01_01	23443_Black_1	back
+reveal	step_63_01_01	____flexiblesubmodel__rope__copy__10	front
+reveal	step_63_01_02	23443_Black_2	back
+reveal	step_63_01_03	48729b_Black_3	front
+slide	step_63_01		top
+reveal	step_64	99563_Black_5	top
+reveal	step_65_01_01	99207_Black_1	back
+reveal	step_65_01_01	33909_Black_5	back
+reveal	step_65_01_02	3023_Red_7	front
+reveal	step_65_01_02	99780_Dark Bluish Gray	front
+reveal	step_65_01_03_01	33909_Black_6	back
+reveal	step_65_01_03_01	99207_Black_2	front
+slide	step_65_01_03		left
+reveal	step_65_01_04	15573_Black_2	back
+reveal	step_65_01_04	15573_Black_3	back
+reveal	step_65_01_05	99563_Black_6	left
+reveal	step_65_01_05	99563_Black_7	right
+reveal	step_65_01_06_01_01	4865b_Black_1	top
+reveal	step_65_01_06_01_01	36840_Black_2	bottom
+reveal	step_65_01_06_01_01	36840_Black_3	bottom
+reveal	step_65_01_06_01_02	5092_Black_1	right
+slide	step_65_01_06_01		right
+reveal	step_65_01_07_01_01	4865b_Black_2	top
+reveal	step_65_01_07_01_01	36840_Black_4	bottom
+reveal	step_65_01_07_01_01	36840_Black_5	bottom
+reveal	step_65_01_07_01_02	5091_Black_1	left
+slide	step_65_01_07_01		left
+slide	step_65_01		back
+reveal	step_66	33909_Black_7	top
+reveal	step_67	6806_Black	top
+reveal	step_68_01_01	93061_Black	top
+reveal	step_68_01_01	64847_Black	top
+slide	step_68_01		top
+reveal	step_69	20482_Dark Bluish Gray	back
+reveal	step_69_01_01	86996_Black	back
+reveal	step_69_01_01	3070pb370_Black	back
+slide	step_69_01		back
+slide	step_69		back
+reveal	step_70_01_01	6813_Black_1	right
+reveal	step_70_01_01	3749_Tan_1	right
+reveal	step_70_01_02	3705_Red	left
+slide	step_70_01		right
+reveal	step_71_01_01	3710_Black	top
+reveal	step_71_01_01	32064_Black	top
+reveal	step_71_01_02	3176_Black	top
+reveal	step_71_01_02	3024_Dark Blue_5	top
+reveal	step_71_01_03	77844_Black_1	bottom
+reveal	step_71_01_03	77844_Black_2	bottom
+reveal	step_71_01_04	1745_Black_1	top
+reveal	step_71_01_04	24307_Black	top
+reveal	step_71_01_04	24299_Black	top
+reveal	step_71_01_05	15573_Black_4	top
+reveal	step_71_01_05	1745_Black_2	top
+reveal	step_71_01_06	1745_Black_3	top
+reveal	step_71_01_06	15573_Black_5	top
+reveal	step_71_01_06	54200_Yellow	top
+reveal	step_71_01_07	6801_Yellow	top
+reveal	step_71_01_08	11477_Black_1	top
+reveal	step_71_01_08	11477_Black_2	top
+reveal	step_71_01_09	65426_Black_2	bottom
+reveal	step_71_01_09	65429_Black_2	bottom
+reveal	step_71_01_10	5095_Black	top
+reveal	step_71_01_10	5093_Black	top
+reveal	step_71_01_11_01_01	99780_Black_1	bottom
+reveal	step_71_01_11_01_01	85861_Red_1	top
+reveal	step_71_01_11_01_02	3070_Black_1	left
+reveal	step_71_01_11_01_03	27263_Black_1	left
+slide	step_71_01_11_01		bottom
+reveal	step_71_01_12_01_01	99780_Black_2	bottom
+reveal	step_71_01_12_01_01	85861_Red_2	top
+reveal	step_71_01_12_01_02	3070_Black_2	right
+reveal	step_71_01_12_01_03	27263_Black_2	right
+slide	step_71_01_12_01		bottom
+reveal	step_71_01_13	5091_Black_2	top
+reveal	step_71_01_13	5092_Black_2	top
+slide	step_71_01		front
+reveal	step_72_01_01	6813_Black_2	left
+reveal	step_72_01_01	3749_Tan_2	right
+slide	step_72_01		left
+reveal	step_73_01_01	3023_Black_1	left
+reveal	step_73_01_01	29120_Black	left
+reveal	step_73_01_02	3070_Black_3	left
+slide	step_73_01		left
+reveal	step_74_01_01	3023_Black_2	right
+reveal	step_74_01_01	29119_Black	right
+reveal	step_74_01_02	3070_Black_4	right
+slide	step_74_01		right
+reveal	step_75_01_01	105162pb03_Black_1	left
+reveal	step_75_01_02	4740pb032_Black_1	left
+reveal	step_75_02_01	105162pb03_Black_2	right
+reveal	step_75_02_02	4740pb032_Black_2	right
+slide	step_75_01		left
+slide	step_75_02		right
+reveal	step_76_01_01	85861_Red_3	left
+reveal	step_76_01_02	4740pb032_Black_3	left
+reveal	step_76_01_03	110100pb02_Black_1	right
+reveal	step_76_02_01	85861_Red_4	right
+reveal	step_76_02_02	4740pb032_Black_4	right
+reveal	step_76_02_03	110100pb02_Black_2	left
+slide	step_76_01		left
+slide	step_76_02		right

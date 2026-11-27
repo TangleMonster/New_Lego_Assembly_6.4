@@ -1,0 +1,43 @@
+{
+  "timestamp": "fix0704_fx_kimik26",
+  "git_commit": "07c8c12",
+  "reps": 2,
+  "temperature": 0.0,
+  "groups": [
+    "domestic_fix"
+  ],
+  "cases": [
+    "136_step2",
+    "659_step3",
+    "720_step4",
+    "758_step5",
+    "811_step6",
+    "888_step16"
+  ],
+  "summaries": [
+    {
+      "config": "fx_kimik26",
+      "model": "moonshotai/kimi-k2.6",
+      "mode": "two_split",
+      "note": "",
+      "n_scored": 12,
+      "product_acc": 0.0,
+      "primary_acc": 0.0,
+      "id_recall": 0.0,
+      "id_acc": 0.0,
+      "rot_acc": 0.0,
+      "shift_acc": 0.167,
+      "avg_latency": 161.59,
+      "per_case_product": {
+        "136_step2": 0.0,
+        "659_step3": 0.0,
+        "720_step4": 0.0,
+        "758_step5": 0.0,
+        "811_step6": 0.0,
+        "888_step16": 0.0
+      },
+      "n_errors": 0,
+      "errors": []
+    }
+  ]
+}

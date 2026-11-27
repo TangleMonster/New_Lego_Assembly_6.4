@@ -1,0 +1,24 @@
+{
+  "pass": "accuracy",
+  "device": "cuda",
+  "compute": "float16",
+  "beam": 5,
+  "vad": false,
+  "seed": 1234,
+  "datasets": [
+    "gsc",
+    "fsc"
+  ],
+  "whisper_models": [
+    "tiny.en",
+    "base.en",
+    "small.en",
+    "distil-small.en",
+    "distil-medium.en",
+    "medium.en"
+  ],
+  "vosk": true,
+  "n_gsc": 700,
+  "n_fsc": 800,
+  "timestamp": "20260702_182003"
+}

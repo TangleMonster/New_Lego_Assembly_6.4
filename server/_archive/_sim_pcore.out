@@ -1,0 +1,7 @@
+[sim] 40 FSC clips, cpu_threads=4, variant=pcore
+  affinity set -> P-cores (strong, optimistic) (cpus [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11])
+model          p50ms   p95ms  meanms    RTF
+------------------------------------------
+tiny.en          631     757     675  0.273
+base.en          999    1076    1005  0.407
+small.en        2782    3474    2947  1.194

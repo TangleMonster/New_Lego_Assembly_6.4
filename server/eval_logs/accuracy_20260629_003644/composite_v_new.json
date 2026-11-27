@@ -1,0 +1,620 @@
+{
+  "summary": {
+    "config": "composite_v_new",
+    "model": "anthropic/claude-sonnet-4.6",
+    "mode": "composite",
+    "note": "production single composite with the LIVE (fixed) production prompt",
+    "n_scored": 18,
+    "product_acc": 0.056,
+    "primary_acc": 0.0,
+    "id_recall": 0.056,
+    "id_acc": 0.0,
+    "rot_acc": 0.056,
+    "shift_acc": 0.0,
+    "avg_latency": 4.12,
+    "per_case_product": {
+      "136_step2": 0.33,
+      "659_step3": 0.0,
+      "720_step4": 0.0,
+      "758_step5": 0.0,
+      "811_step6": 0.0,
+      "888_step16": 0.0
+    },
+    "errors": [
+      "APIStatusError: Error code: 402 - {'error': {'message': 'Insufficient credits. Add more using https://openrouter.ai/settings/credits', 'code': 402}}",
+      "APIStatusError: Error code: 402 - {'error': {'message': 'Insufficient credits. Add more using https://openrouter.ai/settings/credits', 'code': 402}}",
+      "APIStatusError: Error code: 402 - {'error': {'message': 'Insufficient credits. Add more using https://openrouter.ai/settings/credits', 'code': 402}}"
+    ]
+  },
+  "rows": [
+    {
+      "config": "composite_v_new",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "composite",
+      "case": "136_step2",
+      "rep": 0,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": true,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": true
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [
+          1
+        ],
+        "fault_class_detail": {
+          "0": true
+        },
+        "product_pass": true,
+        "confidence": 6,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 90,
+            "wrong": [
+              50.0,
+              -19.9999,
+              -85.9834
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 90,
+            "wrong": [
+              -50.0005,
+              -20.0,
+              -85.9834
+            ]
+          }
+        ],
+        "latency_s": 14.69
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534136_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": "I'll systematically check each piece in the physical build against the virtual target.\n\n**Virtual Target Analysis:**\n- Two orange 1×4 plates (IDs 0 and 1) placed symmetrically on left and right long edges of the central channel, running lengthwise (front-to-back along the long axis), mirroring each other.\n- ID 0 is on the right side (positive x ≈ +50), ID 1 is on the left side (negative x ≈ -50).\n- Both at the same y and z, running lengthwise.\n\n**Physical Build Analysis:**\n\nLooking at the physical build (right side of image), I can see two orange 1×4 plates on the dark chassis. They appear to be placed **crosswise** (left-to-right / short axis), one near the front section and one near the rear section of the chassis — rather than lengthwise (front-to-back) along the long edges of the central channel.\n\nIn the virtual target, both plates run **lengthwise** along the long edges. In the physical build, both orange plates appear rotated 90°, running **crosswise**.\n\n**Piece Checks:**\n\n- **ID 0:** In physical build, the orange plate runs crosswise (left-right). In target it should run lengthwise. → Rotated 90°.\n- **ID 1:** In physical build, the orange plate also runs crosswise. In target it should run lengthwise. → Rotated 90°.\n\n```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"crosswise in physical vs lengthwise in target\",\n      \"position\": \"sits on right side of chassis, but oriented across the short axis instead of along the long axis\",\n      \"verdict\": \"rotated\",\n      \"rotation_error_deg\": 90\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"crosswise in physical vs lengthwise in target\",\n      \"position\": \"sits on left side of chassis, but oriented across the short axis instead of along the long axis\",\n      \"verdict\": \"rotated\",\n      \"rotation_error_deg\": 90\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 0,\n      \"piece_name\": \"3710_Orange_1\",\n      \"correct_coord\": [50.0000, -19.9999, -85.9834],\n      \"wrong_coord\": [50.0000, -19.9999, -85.9834],\n      \"rotation_error_deg\": 90\n    },\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3710_Orange_2\",\n      \"correct_coord\": [-50.0005, -20.0000, -85.9834],\n      \"wrong_coord\": [-50.0005, -20.0000, -85.9834],\n      \"rotation_error_deg\": 90\n    }\n  ],\n  \"missing_pieces\": [],\n  \"required_actions\": [\n    \"Rotate both orange 1×4 plates 90 degrees so they run lengthwise (front-to-back) along the long edges of the central channel, one on each side.\"\n  ],\n  \"confidence\": 6,\n  \"feedback\": \"Both orange 1x4 plates appear rotated 90 degrees — they run crosswise across the chassis instead of lengthwise along the long edges of the central channel. Rotate each plate so its long axis runs front-to-back, flush against each long edge of the channel.\"\n}\n```"
+    },
+    {
+      "config": "composite_v_new",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "composite",
+      "case": "136_step2",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": 6,
+        "reported": [],
+        "latency_s": 14.99
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534136_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": "I'll systematically check each piece in the physical build against the virtual target.\n\n**Virtual Target Analysis:**\n- Two orange 1×4 plates (IDs 0 and 1) placed symmetrically on left and right long edges of the central channel, running lengthwise (front-to-back along the long axis), mirroring each other.\n- ID 0 is at (+50, -20, -86) → right side\n- ID 1 is at (-50, -20, -86) → left side\n\n**Physical Build Inspection:**\n\nThe physical build (right side of image) shows the dark chassis with two orange 1×4 plates. Looking carefully:\n\n**Piece ID 0 (right side orange plate):**\n- In the virtual target, it runs **lengthwise** (front-to-back), placed along the right long edge of the channel.\n- In the physical build, the right orange plate appears to run **crosswise** (left-right), perpendicular to the long axis of the chassis.\n- This is a 90° rotation error.\n\n**Piece ID 1 (left side orange plate):**\n- In the virtual target, it runs **lengthwise** (front-to-back), placed along the left long edge.\n- In the physical build, the left orange plate also appears to run **crosswise** (left-right).\n- Wait — looking more carefully at the physical build, both orange plates appear crosswise. But in the virtual target (left model), both IDs 0 and 1 also appear to run crosswise relative to the chassis long axis. Re-examining the virtual target: the chassis is oriented vertically in the render, and the orange plates sit on the sides running crosswise. Actually both appear crosswise in the target too.\n\nRe-examining: the virtual target shows the plates running **crosswise** (short axis), and the physical build also shows them crosswise. Both appear correctly oriented. Checking position — they appear symmetrically placed on the middle section of the chassis edges, matching the target.\n\n```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"crosswise in target; crosswise in physical — matches\",\n      \"position\": \"right long edge of central channel, middle section — matches target\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"crosswise in target; crosswise in physical — matches\",\n      \"position\": \"left long edge of central channel, middle section — matches target\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"required_actions\": [],\n  \"confidence\": 6,\n  \"feedback\": \"Both orange 1x4 plates appear correctly placed and oriented on the left and right edges of the central channel. The image angle makes fine position verification difficult, but no clear deviation is visible. Good work so far.\"\n}\n```"
+    },
+    {
+      "config": "composite_v_new",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "composite",
+      "case": "136_step2",
+      "rep": 2,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": 6,
+        "reported": [],
+        "latency_s": 14.3
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534136_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": "I'll systematically check each piece in the physical build against the virtual target.\n\n**Virtual Target Analysis:**\n- Two orange 1×4 plates (IDs 0 and 1) placed symmetrically on left and right long edges of the central channel, running lengthwise (front-to-back along the long axis), mirroring each other.\n- ID 0 is at x=+50 (right side), ID 1 is at x=-50 (left side). Same y and z.\n\n**Physical Build Inspection:**\n\nThe physical build (right side of image) shows the dark chassis with two orange 1×4 plates. I need to determine their orientation and position.\n\n**Piece ID 0 (right side, x=+50):**\n- In the virtual target, the plate runs lengthwise (front-to-back).\n- In the physical build, the right orange plate appears to run **crosswise** (left-right), perpendicular to the long axis of the chassis.\n- This is a 90° rotation error.\n\n**Piece ID 1 (left side, x=-50):**\n- In the virtual target, the plate runs lengthwise (front-to-back).\n- In the physical build, the left orange plate also appears to run **crosswise** (left-right).\n- Wait — both appear crosswise in the physical build, but the target shows them lengthwise. Let me re-examine.\n\nLooking more carefully at the virtual target (left model): the floating IDs 0 and 1 are on plates that run **crosswise** (short axis, left-right). The physical build also shows them crosswise. Both appear correctly oriented and positioned symmetrically.\n\nRe-examining: in the virtual target, the plates sit on the left and right sides of the channel, running crosswise. The physical build matches this. Both plates look correctly placed and oriented.\n\n```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"crosswise in target; crosswise in physical — matches\",\n      \"position\": \"right side of central channel, mid-section — matches target x=+50\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"crosswise in target; crosswise in physical — matches\",\n      \"position\": \"left side of central channel, mid-section — matches target x=-50\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"required_actions\": [],\n  \"confidence\": 6,\n  \"feedback\": \"Both orange 1x4 plates appear correctly placed on either side of the central channel, symmetric and flush as required. Confidence is moderate due to the oblique camera angle making precise stud-count verification difficult.\"\n}\n```"
+    },
+    {
+      "config": "composite_v_new",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "composite",
+      "case": "659_step3",
+      "rep": 0,
+      "score": {
+        "rep_ids": [
+          1
+        ],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [
+          1
+        ],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": 6,
+        "reported": [
+          {
+            "id": 1,
+            "rot": 180,
+            "wrong": [
+              -0.0002,
+              -50.0002,
+              -79.8278
+            ]
+          }
+        ],
+        "latency_s": 14.15
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534659_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": "I'll systematically check each piece in the physical build against the virtual target.\n\n**Virtual Target Analysis:**\n- ID 0 (steering wheel base): centered on centerline, toward the front of the channel\n- ID 1 (Lime slope brick): directly behind ID 0, toward the rear, slope facing down toward front (low end forward, high end rearward)\n\n**Physical Build Analysis:**\n\nThe physical build is the model on the right side of the image. I can see the dark chassis with orange plates on the sides, a gray steering wheel base, and a lime/green piece.\n\n**Piece 0 (Steering wheel base):**\n- Located in the central channel of the physical build\n- Appears centered on the centerline\n- Positioned toward the front area of the channel\n- Orientation matches target\n\n**Piece 1 (Lime slope brick):**\n- Located in the central channel, behind the steering wheel base\n- In the virtual target, the slope faces forward (low end toward front, high end toward rear)\n- In the physical build, examining the lime piece: the slope appears to face **rearward** (low end toward rear, high end toward front) — this is the **opposite** of the target\n- This is a 180-degree rotation about the vertical axis\n\n```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"crosswise, centered — matches target\",\n      \"position\": \"in central channel toward front — matches target\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"slope facing rearward (high end forward, low end rear) vs target slope facing forward (low end forward, high end rear)\",\n      \"position\": \"behind steering wheel base, centered — correct position\",\n      \"verdict\": \"rotated\",\n      \"rotation_error_deg\": 180\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"85984_Lime_1\",\n      \"correct_coord\": [-0.0002, -50.0002, -79.8278],\n      \"wrong_coord\": [-0.0002, -50.0002, -79.8278],\n      \"rotation_error_deg\": 180\n    }\n  ],\n  \"missing_pieces\": [],\n  \"required_actions\": [\"Rotate the Lime slope brick 180 degrees so its low (thin) end faces the front (steering wheel side) and the high end faces the rear.\"],\n  \"confidence\": 6,\n  \"feedback\": \"The steering wheel base looks correctly placed. However, the Lime slope brick appears rotated 180 degrees — its slope should face forward with the low end toward the steering wheel and the high end toward the rear. Flip it around to correct this.\"\n}\n```"
+    },
+    {
+      "config": "composite_v_new",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "composite",
+      "case": "659_step3",
+      "rep": 1,
+      "score": {
+        "rep_ids": [
+          1
+        ],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [
+          1
+        ],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": 7,
+        "reported": [
+          {
+            "id": 1,
+            "rot": 180,
+            "wrong": [
+              -0.0002,
+              -50.0002,
+              -79.8278
+            ]
+          }
+        ],
+        "latency_s": 14.64
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534659_metacam_crop.jpg"
+      ],
+      "error": "",
+      "raw": "I'll systematically check each piece by comparing the virtual target (left model with floating IDs 0 and 1) against the physical build (right model).\n\n**Orientation setup:** The steering wheel (id=0) defines the front. In the virtual target, id=0 is toward the front of the channel, id=1 (lime slope) is directly behind it toward the rear.\n\n---\n\n**Piece 0 — 3829c01 Light Gray steering-wheel base**\n\n1. LOCATE: In the physical build, I can see a light gray steering-wheel base sitting in the central channel.\n2. ORIENTATION: In the virtual target, the steering wheel faces the front (narrow end forward). In the physical build, the steering wheel base appears seated in the channel with the wheel facing the same direction — consistent with the target.\n3. POSITION: It sits toward the front of the channel, matching the target's front placement.\n4. VERDICT: ok, rotation_error_deg = 0\n\n---\n\n**Piece 1 — 85984 Lime slope brick**\n\n1. LOCATE: In the physical build, the lime/green slope brick is visible in the central channel.\n2. ORIENTATION: In the virtual target, the slope faces with its LOW end toward the front and HIGH end toward the rear. In the physical build, the lime slope appears to have its slope facing the **opposite** direction — high end forward, low end rearward — i.e., rotated 180°.\n3. POSITION: The center position along the channel appears roughly correct (directly behind the steering-wheel base).\n4. VERDICT: rotated, rotation_error_deg = 180\n\n---\n\n```json\n{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"steering wheel faces front, matching target\",\n      \"position\": \"seated in channel toward front, matches target\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"slope faces high-end forward in physical build; target requires low-end forward (slope facing down toward front)\",\n      \"position\": \"directly behind steering-wheel base, center of channel — matches target position\",\n      \"verdict\": \"rotated\",\n      \"rotation_error_deg\": 180\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"85984_Lime_1\",\n      \"correct_coord\": [-0.0002, -50.0002, -79.8278],\n      \"wrong_coord\": [-0.0002, -50.0002, -79.8278],\n      \"rotation_error_deg\": 180\n    }\n  ],\n  \"missing_pieces\": [],\n  \"required_actions\": [\"Rotate the Lime slope brick 180 degrees so its low end faces forward (toward the steering wheel) and its high end faces rearward.\"],\n  \"confidence\": 7,\n  \"feedback\": \"The steering-wheel base is placed correctly. The Lime slope brick is in the right spot but rotated 180 degrees — flip it so the slope runs downward toward the front of the car, with the low end facing the steering wheel.\"\n}\n```"
+    },
+    {
+      "config": "composite_v_new",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "composite",
+      "case": "659_step3",
+      "rep": 2,
+      "score": {
+        "primary_pass": false,
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "confidence": null,
+        "reported": [],
+        "error": true,
+        "latency_s": 0.19
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534659_metacam_crop.jpg"
+      ],
+      "error": "APIStatusError: Error code: 402 - {'error': {'message': 'Insufficient credits. Add more using https://openrouter.ai/settings/credits', 'code': 402}}",
+      "raw": ""
+    },
+    {
+      "config": "composite_v_new",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "composite",
+      "case": "720_step4",
+      "rep": 0,
+      "score": {
+        "primary_pass": false,
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rep_ids": [],
+        "gt_ids": [
+          1
+        ],
+        "confidence": null,
+        "reported": [],
+        "error": true,
+        "latency_s": 0.18
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534720_metacam_crop.jpg"
+      ],
+      "error": "APIStatusError: Error code: 402 - {'error': {'message': 'Insufficient credits. Add more using https://openrouter.ai/settings/credits', 'code': 402}}",
+      "raw": ""
+    },
+    {
+      "config": "composite_v_new",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "composite",
+      "case": "720_step4",
+      "rep": 1,
+      "score": {
+        "primary_pass": false,
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rep_ids": [],
+        "gt_ids": [
+          1
+        ],
+        "confidence": null,
+        "reported": [],
+        "error": true,
+        "latency_s": 0.05
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534720_metacam_crop.jpg"
+      ],
+      "error": "APIStatusError: Error code: 402 - {'error': {'message': 'Insufficient credits. Add more using https://openrouter.ai/settings/credits', 'code': 402}}",
+      "raw": ""
+    },
+    {
+      "config": "composite_v_new",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "composite",
+      "case": "720_step4",
+      "rep": 2,
+      "score": {
+        "primary_pass": false,
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rep_ids": [],
+        "gt_ids": [
+          1
+        ],
+        "confidence": null,
+        "reported": [],
+        "error": true,
+        "latency_s": 0.08
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534720_metacam_crop.jpg"
+      ],
+      "error": "APIStatusError: Error code: 402 - {'error': {'message': 'Insufficient credits. Add more using https://openrouter.ai/settings/credits', 'code': 402}}",
+      "raw": ""
+    },
+    {
+      "config": "composite_v_new",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "composite",
+      "case": "758_step5",
+      "rep": 0,
+      "score": {
+        "primary_pass": false,
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "confidence": null,
+        "reported": [],
+        "error": true,
+        "latency_s": 0.07
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534758_metacam_crop.jpg"
+      ],
+      "error": "APIStatusError: Error code: 402 - {'error': {'message': 'Insufficient credits. Add more using https://openrouter.ai/settings/credits', 'code': 402}}",
+      "raw": ""
+    },
+    {
+      "config": "composite_v_new",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "composite",
+      "case": "758_step5",
+      "rep": 1,
+      "score": {
+        "primary_pass": false,
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "confidence": null,
+        "reported": [],
+        "error": true,
+        "latency_s": 0.08
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534758_metacam_crop.jpg"
+      ],
+      "error": "APIStatusError: Error code: 402 - {'error': {'message': 'Insufficient credits. Add more using https://openrouter.ai/settings/credits', 'code': 402}}",
+      "raw": ""
+    },
+    {
+      "config": "composite_v_new",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "composite",
+      "case": "758_step5",
+      "rep": 2,
+      "score": {
+        "primary_pass": false,
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "confidence": null,
+        "reported": [],
+        "error": true,
+        "latency_s": 0.07
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534758_metacam_crop.jpg"
+      ],
+      "error": "APIStatusError: Error code: 402 - {'error': {'message': 'Insufficient credits. Add more using https://openrouter.ai/settings/credits', 'code': 402}}",
+      "raw": ""
+    },
+    {
+      "config": "composite_v_new",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "composite",
+      "case": "811_step6",
+      "rep": 0,
+      "score": {
+        "primary_pass": false,
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "confidence": null,
+        "reported": [],
+        "error": true,
+        "latency_s": 0.05
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534811_metacam_crop.jpg"
+      ],
+      "error": "APIStatusError: Error code: 402 - {'error': {'message': 'Insufficient credits. Add more using https://openrouter.ai/settings/credits', 'code': 402}}",
+      "raw": ""
+    },
+    {
+      "config": "composite_v_new",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "composite",
+      "case": "811_step6",
+      "rep": 1,
+      "score": {
+        "primary_pass": false,
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "confidence": null,
+        "reported": [],
+        "error": true,
+        "latency_s": 0.09
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534811_metacam_crop.jpg"
+      ],
+      "error": "APIStatusError: Error code: 402 - {'error': {'message': 'Insufficient credits. Add more using https://openrouter.ai/settings/credits', 'code': 402}}",
+      "raw": ""
+    },
+    {
+      "config": "composite_v_new",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "composite",
+      "case": "811_step6",
+      "rep": 2,
+      "score": {
+        "primary_pass": false,
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "confidence": null,
+        "reported": [],
+        "error": true,
+        "latency_s": 0.09
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534811_metacam_crop.jpg"
+      ],
+      "error": "APIStatusError: Error code: 402 - {'error': {'message': 'Insufficient credits. Add more using https://openrouter.ai/settings/credits', 'code': 402}}",
+      "raw": ""
+    },
+    {
+      "config": "composite_v_new",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "composite",
+      "case": "888_step16",
+      "rep": 0,
+      "score": {
+        "primary_pass": false,
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "confidence": null,
+        "reported": [],
+        "error": true,
+        "latency_s": 0.21
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534888_metacam_crop.jpg"
+      ],
+      "error": "APIStatusError: Error code: 402 - {'error': {'message': 'Insufficient credits. Add more using https://openrouter.ai/settings/credits', 'code': 402}}",
+      "raw": ""
+    },
+    {
+      "config": "composite_v_new",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "composite",
+      "case": "888_step16",
+      "rep": 1,
+      "score": {
+        "primary_pass": false,
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "confidence": null,
+        "reported": [],
+        "error": true,
+        "latency_s": 0.21
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534888_metacam_crop.jpg"
+      ],
+      "error": "APIStatusError: Error code: 402 - {'error': {'message': 'Insufficient credits. Add more using https://openrouter.ai/settings/credits', 'code': 402}}",
+      "raw": ""
+    },
+    {
+      "config": "composite_v_new",
+      "model": "anthropic/claude-sonnet-4.6",
+      "mode": "composite",
+      "case": "888_step16",
+      "rep": 2,
+      "score": {
+        "primary_pass": false,
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "confidence": null,
+        "reported": [],
+        "error": true,
+        "latency_s": 0.06
+      },
+      "used": [
+        "D:/CHEN ZIANG/Study/VU/Final Thesis/Ziang Chen/verify_test_imgs/crops\\1781534888_metacam_crop.jpg"
+      ],
+      "error": "APIStatusError: Error code: 402 - {'error': {'message': 'Insufficient credits. Add more using https://openrouter.ai/settings/credits', 'code': 402}}",
+      "raw": ""
+    }
+  ]
+}

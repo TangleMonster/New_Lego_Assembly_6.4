@@ -1,0 +1,541 @@
+Title|LEGO 77243 Oracle Red Bull Racing RB20 — Text Building Instructions
+|Generated from the fly-in step table + Bricks-for-the-Blind text; stickers omitted. Conventions: tail side follows each step's viewpoint (announced in text); flips are explicit front-back; holes are position-only.
+Heading1|Part I — English Instructions (179 steps)
+Heading3|Step 1  (global 1)
+|Parts: Black vehicle base 4x10 with center recess x1
+|Lay the black 4x10 vehicle base long-axis horizontal. Its two ends are narrower (2 studs wide) and the middle is wider (4 studs) with a 2x4 recess on top. This is the car floor.
+Heading3|Step 2  (global 2)
+|Parts: Red plate 1x2 x1
+|Place the red 1x2 plate vertical on the rightmost column. The end now carrying the red plate is the TAIL (right); the other end is the HEAD (left).
+Heading3|Step 3  (global 3)
+|Parts: Black plate 1x8 x1; Dark Bluish Gray plate 1x6 x1
+|Place the black 1x8 plate vertical on the 2nd column from the right, centered front-back. Place the dark-grey 1x6 plate vertical just left of it, centered front-back.
+Heading3|Step 4  (global 4)
+|Parts: Yellow plate 2x3 x1; Red plate 1x2 x1; Red plate 1x2 x1
+|Place the yellow 2x3 plate horizontal, centered front-back, spanning the 3 rightmost columns (over the red/black/grey). Place two red 1x2 plates vertical on the 2nd column from the right, one on the front side and one on the back side of the yellow plate.
+Heading3|Step 5  (global 5)
+|Parts: Yellow tile 1x2 with rounded end x1; Black plate 1x1 with downward side stud x1; Black plate 1x1 with downward side stud x1
+|Place two black 1x1 downward-side-stud plates on the 3rd column from the left, front row and back row, side studs facing front and back respectively. Place the yellow 1x2 rounded tile vertical between them, rounded side facing right.
+Heading3|Step 6  (global 6)
+|Parts: Yellow plate 1x1 x1; Yellow plate 1x1 x1
+|Flip the model FRONT-BACK so its bottom now faces up; tail still on the right. On this now-up-facing surface, place two yellow 1x1 plates at the 2nd column from the right, 3rd row from front and its front-back mirror.
+Heading3|Step 7  (global 7)
+|Parts: Yellow tile 1x4 with 2 studs x1
+|Flip the model FRONT-BACK back to top-up; tail on the right. Place the yellow 1x4 (2-stud) tile vertical on the 2nd column from the right, centered front-back.
+Heading3|Step 8  (global 8)
+|Parts: Yellow bracket 1x2 with 2 upright side studs x1; Yellow bracket 1x2 with 2 upright side studs x1
+|Place two yellow 1x2 upright-side-stud brackets from BELOW onto the front and back rows of the rightmost column, 1 column exposed to the right, side studs facing front and back respectively.
+Heading3|Step 9  (global 9)
+|Parts: Black technic brick 1x2 pinhole + 2 thin lift-arms x1
+|Place the black 1x2 pinhole brick with 2 thin lift-arms vertical on the rightmost column, lift-arms extending to the right.
+Heading3|Step 10  (global 10)
+|Parts: Red bracket 1x2 with 2 downward side studs x1; Red bracket 1x2 with 2 downward side studs x1
+|Place two red 1x2 downward-side-stud brackets on the 2 rightmost columns, front row and back row, side studs facing front and back respectively.
+Heading3|Step 11  (global 11)
+|Parts: Red plate 1x2 x1; Red plate 1x2 x1; Dark Blue tile 1x2 x1; Dark Blue tile 1x2 x1
+|Place two red 1x2 plates upright on the front-facing and back-facing side studs (2nd column of side studs from the right), then place two dark-blue 1x2 tiles upright on top of them; front and back symmetric.
+Heading3|Step 12  (global 12)
+|Parts: Black technic axle 4L x1; Yellow brick 1x2 with axle hole x1
+|Place the yellow 1x2 axle-hole brick between the two thin lift-arms at the tail, axle hole aligned with the lift-arm holes. Insert the black 4L axle front-back through the rightmost axle hole, centered.
+Heading3|Step 13  (global 13)
+|Parts: Black tile 2x4 with 2 studs x1
+|Slide the black 2x4 (2-stud) tile UNDER the yellow axle brick, its left stud catching the yellow brick, right half exposed toward the tail, studs up.
+Heading3|Step 14  (global 14)
+|Parts: Red round brick 2x2 with pinhole x1
+|Place the red 2x2 round pinhole brick on the exposed studs of the black 2x4 tile (right of the yellow brick), pinhole running front-back.
+Heading3|Step 15  (global 15)
+|Parts: Black technic thin lift-arm 3L x1; Black technic thin lift-arm 3L x1; Black technic thin lift-arm 3L x1; Black technic thin lift-arm 3L x1
+|Take four black 3L thin lift-arms. Using their leftmost axle hole, mount two onto the back-facing axle and two onto the front-facing axle, all overhanging toward the tail (right); front and back pairs stacked.
+Heading3|Step 16  (global 16)
+|Parts: Red technic pin 1L with stud x1; Red technic pin 1L with stud x1
+|Insert two red 1L pins-with-stud into the front and back pinholes, studs facing front and back respectively.
+Heading3|Step 17  (global 17)
+|Parts: Black slope tile 1x1 (cheese) x1; Black slope tile 1x1 (cheese) x1
+|Place two black 1x1 cheese slopes upright, slopes facing left; front and back symmetric.
+Heading3|Step 18  (global 18)
+|Parts: White technic pin-axle 3L x1
+|Begin pre-building the FIRST suspension part off-model. Take one white 3L pin-axle as the starting piece.
+Heading3|Step 19  (global 19)
+|Parts: Trans-Clear round plate 1x2 with neck hole x1
+|Slide the trans-clear 1x2 neck-hole plate onto the white pin-axle, neck hole facing FRONT.
+Heading3|Step 20  (global 20)
+|Parts: Light Bluish Gray technic bush / bearing x1
+|Attach the light-grey bearing onto the backward-pointing end of the axle, pushed fully in.
+Heading3|Step 21  (global 21)
+|Parts: Black double-sloped curved tile 1x4 x1
+|Add the black double-sloped curved tile as the base at the bottom of the part (curve down); the first suspension part is complete.
+Heading3|Step 22  (global 22)
+|Parts: White technic pin-axle 3L x1
+|View switches to RightRear — NOW THE TAIL IS ON THE LEFT. Begin pre-building the SECOND suspension part (mirror of the first). Take one white 3L pin-axle as the start.
+Heading3|Step 23  (global 23)
+|Parts: Trans-Clear round plate 1x2 with neck hole x1
+|Slide the trans-clear neck-hole plate onto the axle, neck hole facing BACK.
+Heading3|Step 24  (global 24)
+|Parts: Light Bluish Gray technic bush / bearing x1
+|Attach the light-grey bearing onto the forward-pointing end of the axle, pushed fully in.
+Heading3|Step 25  (global 25)
+|Parts: Black double-sloped curved tile 1x4 x1
+|Add the black double-sloped curved tile as the base (curve down); the second suspension part is complete.
+Heading3|Step 26  (global 26-27)
+|Parts: (sub-assembly attach)
+|View back to LeftRear — tail back on the RIGHT. Attach BOTH suspension parts to the tail's rightmost axle holes: part 1's pin into the rightmost hole (double-curved tile down, pin forward), part 2 into the neighbouring hole (double-curved tile down, pin backward).
+Heading3|Step 27  (global 28)
+|Parts: Black jumper plate 1x3 x1; Black jumper plate 1x3 x1
+|Place one black 1x3 jumper plate (2 studs) vertical on the 3rd column from the right, centered front-back. Place another vertical just to its left, centered front-back.
+Heading3|Step 28  (global 29)
+|Parts: Black curved corner plate 2x2 x1; Black curved corner plate 2x2 x1
+|Place two black 1x2 plates-with-stud-and-clip horizontal, one in front of the other, on the 2nd and 3rd columns from the right, together centered front-back, clips on the right.
+Heading3|Step 29  (global 30)
+|Parts: Red plate 2x2 x1; Black plate 1x2 with bar on long side x1; Black plate 1x2 with bar on long side x1; Black plate 1x2 with bar on long side x1
+|Place the red 2x2 plate to the left of the two clip plates. Then place a black 1x2 bar plate (bar on long side) vertical to its left, centered front-back, bar facing left; the second black bar plate is placed with it per the layout (front-back pair).
+Heading3|Step 30  (global 31)
+|Parts: Dark Blue tile 2x4 x1
+|Place the dark-blue 2x4 tile flat on top of the four previously placed pieces, centered front-back.
+Heading3|Step 31  (global 32)
+|Parts: Black round brick 1x1 with side stud x1; Black round brick 1x1 with side stud x1
+|Place two black 1x1 round bricks-with-side-stud, one in front of the other, on the rightmost column, together centered front-back, side studs facing right.
+Heading3|Step 32  (global 33)
+|Parts: Black plate 1x2 with bar on long side x1
+|Place the black 1x2 bar plate vertical on top of the two round bricks, bar facing left.
+Heading3|Step 33  (global 34)
+|Parts: Dark Blue corner plate 3x3 / L-plate x1
+|Begin pre-building the LEFT cockpit-flank part off-model. Place the dark-blue 3x3 corner plate so its right angle faces the back-left.
+Heading3|Step 34  (global 35)
+|Parts: Dark Blue tile 1x2 x1; Dark Blue angled sloped curved tile 1x2 (left) x1
+|Place a dark-blue 1x2 tile on the back-left corner. Then place a dark-blue 1x2 angled-sloped-curved tile to its right, sloping and overhanging right, angled part to the back-right.
+Heading3|Step 35  (global 36)
+|Parts: Dark Blue triangle tile 2x2 x1
+|Place the dark-blue 2x2 triangle tile on the front 2 rows, right angle to the back-left, overhanging 1 column right. Left flank part complete.
+Heading3|Step 36  (global 37)
+|Parts: (sub-assembly attach)
+|Stand the part's front 2 rows upright on the 2 front-facing side studs at the 5th column from the right, 1 row overhanging to the top.
+Heading3|Step 37  (global 38)
+|Parts: Dark Blue corner plate 3x3 / L-plate x1
+|View switches to RightRear — NOW THE TAIL IS ON THE LEFT. Begin the RIGHT cockpit-flank part (mirror). Place the dark-blue 3x3 corner plate, right angle facing the back-right.
+Heading3|Step 38  (global 39)
+|Parts: Dark Blue tile 1x2 x1; Dark Blue angled sloped curved tile 1x2 (right) x1
+|Place a dark-blue 1x2 tile on the back-right corner. Place a dark-blue 1x2 angled-sloped-curved tile to its left, sloping and overhanging left, angled part to the back-left.
+Heading3|Step 39  (global 40)
+|Parts: Dark Blue triangle tile 2x2 x1
+|Place the dark-blue 2x2 triangle tile on the front 2 rows, right angle to the back-right, overhanging 1 column left. Right flank part complete.
+Heading3|Step 40  (global 41)
+|Parts: (sub-assembly attach)
+|Stand the part upright on the 2 back-facing side studs at the 5th column from the right, 1 row overhanging to the top.
+Heading3|Step 41  (global 42)
+|Parts: Black angled plate 2x3 (left) x1
+|View back to LeftRear — tail on the RIGHT. Begin a part off-model: place the black 2x3 angled plate so its angled side faces front and short end faces right.
+Heading3|Step 42  (global 43)
+|Parts: Black plate 1x8 x1; Black quarter-circle tile 1x1 x1
+|Place a black 1x1 quarter-circle tile on the rightmost column, curve to the front-right. Then place a black 1x8 plate to its left, 6 columns overhanging left.
+Heading3|Step 43  (global 44)
+|Parts: Black angled plate 2x3 (right) x1
+|Begin the mirror part: black 2x3 angled plate, angled side facing back, short end facing right.
+Heading3|Step 44  (global 45)
+|Parts: Black plate 1x8 x1; Black quarter-circle tile 1x1 x1
+|Black 1x1 quarter-circle tile on the rightmost column, curve to the back-right. Black 1x8 plate to its left, 6 columns overhanging left.
+Heading3|Step 45  (global 46-47)
+|Parts: (sub-assembly attach)
+|Flip the main build FRONT-BACK (bottom faces up), tail still right. Place BOTH parts upside-down on the 8th–9th columns from the left: part 1 on the 2nd row from the back, part 2 on the 2nd row from the front; each 1x8 plate overhangs 4 columns left, sitting left of a double-curved tile.
+Heading3|Step 46  (global 48)
+|Parts: Black plate 3x3 with cut corner x1; Black plate 3x3 with cut corner x1; Black plate 1x8 x1
+|(Still flipped, bottom up.) Place a black 1x8 plate vertical to the left of the 2x3 angled plates, centered front-back. Then place a black 3x3 cut-corner plate to the left of its front 3 rows, 1 row overhanging front, cut corner to the front-left; repeat symmetric to the back.
+Heading3|Step 47  (global 49)
+|Parts: Black plate 2x3 x1; Black plate 2x3 x1
+|Begin a pair of small parts off-model: place two black 2x3 plates horizontal as the bases (one for the front part, one for the back part).
+Heading3|Step 48  (global 50)
+|Parts: Black plate 1x1 x1; Black plate 1x1 x1
+|Add a black 1x1 plate on the back-right corner of one base and mirror it on the other.
+Heading3|Step 49  (global 51)  ⚠CHECK
+|Parts: Black angled sloped curved tile 1x3 (L) / wedge x1; Black angled sloped curved tile 1x3 (R) / wedge x1
+|Place a black 1x3 sloped-curved tile vertical on the rightmost column of each base, 1 row overhanging front (mirrored on the pair). Then attach the two parts vertical on the front/back 2 rows to the left of the 3x3 cut-corner plates, sloped tiles overhanging outward and sloping right.
+Heading3|Step 50  (global 52)  ⚠CHECK
+|Parts: Black wedge plate 2x3 (left) x1; Black wedge plate 2x3 (right) x1
+|Place two black 2x3 wedge plates to the right of the front and back 2 rows of the 9th column from the left, angled sides facing outward, short ends facing right.
+Heading3|Step 51  (global 53)  ⚠CHECK
+|Parts: Black tile 2x2 with 2 studs x1; Black tile 2x2 with 2 studs x1; Black plate round 1x2 x1; Black plate round 1x2 x1
+|Place a black 2x2 tile-with-2-studs on the 2nd–3rd rows from the front of the 6th–7th columns from the left, studs to the right; place a black 1x2 rounded plate vertical on top of it. Repeat both symmetrically to the back.
+Heading3|Step 52  (global 54)
+|Parts: Black tile 2x2 with 2 studs x1; Black tile 2x2 with 2 studs x1
+|Place two black 2x2 tiles-with-2-studs on the 2nd–3rd rows (front and back) of the 4th–5th columns from the left, studs to the LEFT.
+Heading3|Step 53  (global 55)  ⚠CHECK
+|Parts: Black curved corner plate 2x2 x1; Black curved corner plate 2x2 x1
+|Place the right column of a black 2x2 curved-corner plate on the left column of the front tile, curve to the front-right; repeat symmetrically to the back (curve back-right).
+Heading3|Step 54  (global 56)
+|Parts: Dark Blue plate 1x3 x1
+|Begin pre-building the FRONT cockpit-floor part off-model. Place a dark-blue 1x3 plate vertical as the starting piece.
+Heading3|Step 55  (global 57)
+|Parts: Black inverted sloped curved tile 1x2 x1
+|Slot a black 1x2 inverted sloped-curved tile UNDER the front row of the 1x3 plate, sloping left (order-inverted from the braille: the tile is the visual front edge).
+Heading3|Step 56  (global 58)
+|Parts: Dark Blue plate 2x2 x1
+|Place a dark-blue 2x2 plate on the front 2 rows so it overhangs at the back-left corner. Front part complete.
+Heading3|Step 57  (global 59)
+|Parts: Dark Blue plate 1x3 x1
+|Begin the BACK cockpit-floor part (mirror). Place a dark-blue 1x3 plate vertical.
+Heading3|Step 58  (global 60)
+|Parts: Black inverted sloped curved tile 1x2 x1
+|Slot a black 1x2 inverted sloped-curved tile UNDER the back row, sloping left (mirrored).
+Heading3|Step 59  (global 61)
+|Parts: Dark Blue plate 2x2 x1
+|Place a dark-blue 2x2 plate on the back 2 rows, overhanging at the front-left corner. Back part complete.
+Heading3|Step 60  (global 62-63)
+|Parts: (sub-assembly attach)
+|Attach BOTH cockpit-floor parts onto the build: each on the front/back 3 rows of the 7th–8th columns from the left, inverted tiles facing outward; the back row of each part's left column sits on the front stud of a 1x2 rounded plate.
+Heading3|Step 61  (global 64)  ⚠CHECK
+|Parts: Black plate round 1x2 x1; Black plate round 1x2 x1
+|Place two black 1x2 rounded plates horizontal on the 3rd rows from the back and from the front, each sitting inboard of the 2x2 plate of the cockpit-floor parts.
+Heading3|Step 62  (global 65)  ⚠CHECK
+|Parts: Black claw / bar clip x1; Black claw / bar clip x1
+|Place two black claws on the left columns of those rounded plates, claw hands facing left-right; front and back symmetric.
+Heading3|Step 63  (global 66)
+|Parts: Dark Blue plate 1x1 x1; Dark Blue plate 1x1 x1; Black round tile 1x1 with upright bar x1; Black round tile 1x1 with upright bar x1
+|Place two black 1x1 round tiles-with-upright-bar on the front and back rows of the 3rd column from the left; place a dark-blue 1x1 plate diagonally inboard of each. All sit on the curved-corner plates.
+Heading3|Step 64  (global 67)
+|Parts: Dark Blue angled sloped curved brick 2x3 (right) x1; Dark Blue angled sloped curved brick 2x3 (left) x1
+|Place the two dark-blue 2x3 angled sloped-curved bricks on the front/back 2 rows of the 8th–10th columns from the left, sloping right, angled parts facing outward-right; each leftmost column sits on the right column of a 2x2 plate.
+Heading3|Step 65  (global 68)
+|Parts: Dark Blue tile 1x2 x1; Dark Blue tile 1x2 x1
+|Place two dark-blue 1x2 tiles vertical on the front/back 2 rows to the left of the angled bricks.
+Heading3|Step 66  (global 69)
+|Parts: Dark Blue panel 1x3 x1; Dark Blue panel 1x3 x1
+|Place two dark-blue 1x3 panels horizontal outboard of the angled bricks, walls facing inward; front and back symmetric.
+Heading3|Step 67  (global 70)
+|Parts: Red plate 1x1 with clip x1
+|Begin the BACK engine-cover flap off-model. Place a red 1x1 plate-with-clip as the start, clip facing back.
+Heading3|Step 68  (global 71)
+|Parts: Yellow angled slope brick 2x4 printed Red Bull x1
+|Attach the yellow 2x4 angled slope brick (printed with a red bull) so it slopes to the front, short end facing right; the clip sits underneath its back-left corner.
+Heading3|Step 69  (global 72)
+|Parts: (sub-assembly attach)
+|Clip the flap onto the bar to the right of the rounded window, anti-studs facing front; it sits to the right of the window's back row.
+Heading3|Step 70  (global 73)
+|Parts: Red ski 1x5 x1
+|Place the red 1x5 ski upright on the bottom row of front-facing anti-studs of the flap, flat side of the ski to the right.
+Heading3|Step 71  (global 74)
+|Parts: Red plate 1x1 with clip x1
+|Begin the FRONT engine-cover flap (mirror). Place a red 1x1 plate-with-clip, clip facing front.
+Heading3|Step 72  (global 75)
+|Parts: Yellow angled slope brick 2x4 printed Red Bull x1
+|Attach the yellow 2x4 angled slope brick (printed) mirrored: sloping to the back, short end right; clip under its front-left corner.
+Heading3|Step 73  (global 76)
+|Parts: (sub-assembly attach)
+|Clip the front flap onto the bar symmetric to the back one.
+Heading3|Step 74  (global 77)
+|Parts: Yellow rounded window frame 1x2x3 x1
+|Place the yellow 1x2x3 rounded window frame vertical on the 8th column from the left, centered front-back, sitting left of a bar.
+Heading3|Step 75  (global 78)
+|Parts: Yellow sloped curved brick 2x2 with 2 studs x1
+|Begin pre-building the SEAT module off-model. Place the yellow 2x2 sloped-curved brick with 2 studs, studs facing front.
+Heading3|Step 76  (global 79)
+|Parts: Yellow plate 1x2 with 2x2 upright side studs x1
+|Place the yellow 1x2 plate with 2x2 upright side studs on top, side studs facing back.
+Heading3|Step 77  (global 80)
+|Parts: Yellow brick 1x1 with side stud x1; Yellow brick 1x1 with side stud x1
+|Place two yellow 1x1 bricks-with-side-stud on the left and right columns, side studs facing outward left/right.
+Heading3|Step 78  (global 81)
+|Parts: Yellow slope tile 1x2 x1
+|Place the yellow 1x2 slope tile on top, sloping to the front.
+Heading3|Step 79  (global 82)
+|Parts: Red plate 1x2 x1; Yellow plate 2x3 with round side and pinhole x1
+|Lay the module on its side (anti-studs back, the 2x2 side studs facing up-front). Place a red 1x2 plate on the 2nd row from the front, then the yellow 2x3 round-side plate with pinhole in front of it, round side overhanging 2 rows front.
+Heading3|Step 80  (global 83)
+|Parts: Yellow rounded tile 2x4 x1
+|Place the yellow 2x4 rounded tile on top, its round side aligned with the round side below.
+Heading3|Step 81  (global 84)
+|Parts: Yellow plate 1x1 with upright side stud x1
+|Stand the module upright (2x4 rounded tile facing back). Place a yellow 1x1 plate-with-upright-side-stud onto the front-facing pinhole, side stud up, anti-stud front.
+Heading3|Step 82  (global 85)
+|Parts: Yellow round plate 1x1 x1
+|Place a yellow 1x1 round plate upright on that front-facing anti-stud. Seat module complete.
+Heading3|Step 83  (global 86)
+|Parts: (sub-assembly attach)
+|Mount the seat module on the 6th–7th columns from the left, centered front-back, sitting left of the rounded window; its 1x2 slope tile slopes to the left.
+Heading3|Step 84  (global 87)
+|Parts: Dark Blue inverted slope brick 1x2 x1
+|Begin the FRONT sidepod part off-model. Place a dark-blue 1x2 inverted-slope brick sloping right.
+Heading3|Step 85  (global 88)
+|Parts: Dark Blue brick 1x2 with 2 side studs x1
+|Place a dark-blue 1x2 brick with 2 side studs on top, side studs facing back.
+Heading3|Step 86  (global 89)
+|Parts: Dark Blue plate 1x1 x1
+|Place a dark-blue 1x1 plate on the left column.
+Heading3|Step 87  (global 90)
+|Parts: Dark Blue angled sloped curved tile 1x3 (R) / wedge x1
+|Place a dark-blue 1x3 angled sloped-curved tile on top, sloping and overhanging right, angled side back-right. Then rotate the part 180° so the tile slopes left.
+Heading3|Step 88  (global 91)
+|Parts: (sub-assembly attach)
+|Stand the part upright on the front-facing side stud at the 6th column from the left, the 1x3 tile sloping left.
+Heading3|Step 89  (global 92)
+|Parts: Dark Blue inverted slope brick 1x2 x1
+|Begin the BACK sidepod part (mirror). Place a dark-blue 1x2 inverted-slope brick sloping left.
+Heading3|Step 90  (global 93)
+|Parts: Dark Blue brick 1x2 with 2 side studs x1
+|Place a dark-blue 1x2 brick on top (side studs backing per mirror).
+Heading3|Step 91  (global 94)
+|Parts: Dark Blue plate 1x1 x1
+|Place a dark-blue 1x1 plate on the left column.
+Heading3|Step 92  (global 95)
+|Parts: Dark Blue angled sloped curved tile 1x3 (L) / wedge x1
+|Place a dark-blue 1x3 angled sloped-curved tile on top, sloping and overhanging left, angled side back-left.
+Heading3|Step 93  (global 96)
+|Parts: (sub-assembly attach)
+|Stand the part upright on the back-facing side stud at the 6th column from the left, tile sloping left.
+Heading3|Step 94  (global 97)
+|Parts: Dark Blue tile 1x2 x1; Dark Blue tile 1x2 x1
+|Place two dark-blue 1x2 tiles horizontal in front of / behind the 2 leftmost columns of the sidepod parts, each overhanging 1 column to the left.
+Heading3|Step 95  (global 98)
+|Parts: Black round plate 1x1 with downward clip x1; Black round plate 1x1 with downward clip x1
+|Place two black 1x1 round plates-with-downward-clip onto the upright bars behind/in front of those tiles, clips up, clip hands facing left-right.
+Heading3|Step 96  (global 99)
+|Parts: Red plate 2x2 x1; Black jumper plate 1x2 x1; Yellow plate round 1x2 x1
+|Place the red 2x2 plate on the 2 leftmost columns. Then place the yellow 1x2 rounded plate vertical on the leftmost column, and a black 1x2 jumper plate vertical to its right.
+Heading3|Step 97  (global 100)
+|Parts: Black plate 1x1 with upright side stud x1; Pearl Dark Gray game controller / steering wheel (printed) x1
+|Place a black 1x1 plate-with-upright-side-stud on top of the jumper (side stud right), then hang the dark-grey game controller (steering wheel) upright on that side stud, curved parts down. Then attach as one unit.
+Heading3|Step 98  (global 101)
+|Parts: (sub-assembly attach)
+|Attach the steering-wheel unit onto the cockpit as one piece.
+Heading3|Step 99  (global 102)
+|Parts: Red plate 1x1 with 2 upright side studs x1; Red plate 1x1 with 2 upright side studs x1
+|Place two red 1x1 plates with 2 upright side studs from BELOW under the front and back rows of the 2nd column from the left, side studs facing front and back respectively.
+Heading3|Step 100  (global 103)
+|Parts: Yellow bracket 1x2 with 2 upright side studs x1; Yellow bracket 1x2 with 2 upright side studs x1
+|Place two yellow 1x2 upright-side-stud brackets from BELOW under the front/back rows of the leftmost column, 1 column exposed to the left, side studs facing front/back.
+Heading3|Step 101  (global 104)
+|Parts: Black technic brick 1x2 pinhole + 2 thin lift-arms x1
+|Place the black 1x2 pinhole brick with 2 thin lift-arms vertical on the leftmost column, lift-arms extending LEFT (this is the front-axle mount at the HEAD).
+Heading3|Step 102  (global 105)
+|Parts: Black bracket 1x2 with 2 downward side studs x1; Black bracket 1x2 with 2 downward side studs x1
+|Place two black 1x2 downward-side-stud brackets on the front/back rows of the 2 leftmost columns, side studs facing front/back.
+Heading3|Step 103  (global 106)  ⚠CHECK
+|Parts: Dark Blue trapezoid plate 3x4 with 1x2 gap x1; Black ingot tile 1x2 x1; Black ingot tile 1x2 x1
+|View is RightFront — the TAIL IS ON THE LEFT. On the front face: place a black 1x2 ingot tile vertical on the leftmost column of side studs, another upright on the bottom row to its right, and the dark-blue 3x4 trapezoid... (this gs actually places the trapezoid pair per table: dark-blue trapezoid element + 2 black ingot tiles).
+Heading3|Step 104  (global 107)
+|Parts: Black plate 1x1 with tooth x1; Black plate 1x1 with tooth x1
+|Stack two black 1x1 tooth plates upright on the front-facing side stud to the right of those tiles, teeth facing left.
+Heading3|Step 105  (global 108)  ⚠CHECK
+|Parts: Dark Blue trapezoid plate 3x4 with 1x2 gap x1; Black ingot tile 1x2 x1; Black ingot tile 1x2 x1
+|View switches to LeftFront — TAIL BACK ON THE RIGHT. Mirror the ingot/slope cladding on the back face (rotated side).
+Heading3|Step 106  (global 109)
+|Parts: Black plate 1x1 with tooth x1; Black plate 1x1 with tooth x1
+|Stack two black 1x1 tooth plates upright on that face's side stud, teeth facing right (mirror).
+Heading3|Step 107  (global 110)
+|Parts: Dark Blue tile 1x2 x1; Dark Blue tile 1x2 (in gap) x1
+|Place the dark-blue trapezoid plate (with 1x2 gap) on the 2 leftmost columns, centered front-back, gap on the right; place a dark-blue 1x2 tile vertical in the gap.
+Heading3|Step 108  (global 111)
+|Parts: Dark Blue tile 2x2 with rounded side x1
+|Place the dark-blue 2x2 rounded-side tile on the 2 leftmost columns, round side facing left (the nose tip).
+Heading3|Step 109  (global 112)
+|Parts: Black spoon (mirror) x1; Black spoon (mirror) x1
+|Attach the two black spoons (mirrors) to the front and back clips, spoon heads outward, rounded sides facing left.
+Heading3|Step 110  (global 113)
+|Parts: Black bar holder with handle x1
+|Begin the HALO assembly off-model. Attach one black bar-holder-with-handle to one side of the bar (handle vertical).
+Heading3|Step 111  (global 114)  ⚠CHECK
+|Parts:    flexiblesubmodel  rope  copy  [] x1
+|Take the black 8L bendable bar — this is the halo hoop itself. (Table anomaly: this row is tagged step_67 in the sheet but belongs to the halo.)
+Heading3|Step 112  (global 115)
+|Parts: Black bar holder with handle x1
+|Attach the second bar-holder-with-handle to the other side of the bar, symmetric.
+Heading3|Step 113  (global 116)
+|Parts: Black claw / bar clip x1
+|Attach a black claw to the top-middle of the bendable bar, centered, claw bar facing up.
+Heading3|Step 114  (global 117)
+|Parts: (sub-assembly attach)
+|Mount the halo: clip the two handles into the back and front top-facing claws on the build (bar bends into a U), then bend the hoop all the way to the LEFT.
+Heading3|Step 115  (global 118)
+|Parts: Black ingot tile 1x2 x1
+|Place a black 1x2 ingot tile vertical on the stud of the upright-side-stud plate left of the rounded window, centered front-back; it sits between the two top-facing claws.
+Heading3|Step 116  (global 119)
+|Parts: Black plate 1x2 with 2x2 upright side studs x1
+|Begin pre-building the REAR WING off-model. Place a black 1x2 plate with 2x2 upright side studs horizontal, side studs facing back.
+Heading3|Step 117  (global 120)
+|Parts: Black tile 2x2 with 2 studs x1
+|Place a black 2x2 tile-with-2-studs on top so the studs overhang 1 row to the front.
+Heading3|Step 118  (global 121)
+|Parts: Red plate 1x2 x1; Dark Bluish Gray bracket 1x2 with 2 upright side studs x1
+|From BELOW: place a red 1x2 plate vertical under the front-right corner (1 row exposed front) and a dark-grey 1x2 plate with 2 upright side studs under the front-left corner (1 row exposed front, side studs facing left).
+Heading3|Step 119  (global 122)
+|Parts: Black tile 2x2 with 2 studs x1
+|Place a black 2x2 tile-with-2-studs on the front row, 1 row overhanging front, studs at the back.
+Heading3|Step 120  (global 123)
+|Parts: Black plate 1x2 with 2x2 upright side studs x1
+|Place a black 1x2 plate with 2x2 upright side studs from BELOW under the front row, side studs facing front.
+Heading3|Step 121  (global 124)
+|Parts: Black jumper plate 1x2 x1; Black jumper plate 1x2 x1
+|Place two black 1x2 jumper plates vertical on the left and right columns, each centered front-back.
+Heading3|Step 122  (global 125)
+|Parts: Black ingot tile 1x2 x1; Black ingot tile 1x2 x1
+|Place two black 1x2 ingot tiles upright on the left/right columns of front-facing side studs.
+Heading3|Step 123  (global 126)
+|Parts: Black panel 1x2 x1
+|View RightRear — tail on the LEFT. Begin the first wing endplate: place a black 1x2 panel upright as its wall.
+Heading3|Step 124  (global 127)
+|Parts: Black plate 1x1 with upright side stud x1; Black plate 1x1 with upright side stud x1
+|Add two black 1x1 plates-with-upright-side-stud under the panel (side studs front), forming its base.
+Heading3|Step 125  (global 128)
+|Parts: Black tile 1x2 with cutoff corner x1
+|Place a black 1x2 cutoff-corner tile on top, cutoff corner to the back-left. First endplate complete.
+Heading3|Step 126  (global 129)
+|Parts: (sub-assembly attach)
+|Attach the first endplate upright onto the back-facing side studs of the wing, panel to the left.
+Heading3|Step 127  (global 130)
+|Parts: Black panel 1x2 x1
+|View LeftRear — tail on the RIGHT. Begin the second endplate (mirror): black 1x2 panel upright.
+Heading3|Step 128  (global 131)
+|Parts: Black plate 1x1 with upright side stud x1; Black plate 1x1 with upright side stud x1
+|Add its two black 1x1 plates-with-upright-side-stud (side studs front).
+Heading3|Step 129  (global 132)
+|Parts: Black tile 1x2 with cutoff corner x1
+|Place a black 1x2 cutoff-corner tile on top, cutoff to the back-right (mirror). Second endplate complete.
+Heading3|Step 130  (global 133-134)
+|Parts: (sub-assembly attach)
+|Attach the second endplate upright onto the front-facing side studs, panel to the left.
+Heading3|Step 131  (global 135)
+|Parts: Black tile 2x2 with 2 studs x1
+|Place a black 2x2 tile-with-2-studs on the 2 rightmost columns of the deck, centered front-back, studs on the right.
+Heading3|Step 132  (global 136)
+|Parts: Black sloped curved tile 2x6 x1
+|Place the black 2x6 sloped-curved tile: its left column on the studs of the previous tile, 1 column overhanging right, sloping left (the engine cover).
+Heading3|Step 133  (global 137)
+|Parts: Black tile 1x1 printed grid x1; Dark Bluish Gray round tile 1x1 with upright bar x1; Black brick 1x1 short x1
+|On the right face of the tail: hang the dark-grey 1x1 round tile-with-bar upright on the top right-facing stud (anti-stud right), place a short black 1x1 brick upright below it, then the black 1x1 printed grid tile upright on that (the rain light).
+Heading3|Step 134  (global 138)
+|Parts: Black bent bar with clips x1
+|Begin the T-wing/antenna part: place the black bent bar-with-clips element.
+Heading3|Step 135  (global 139)
+|Parts: Black L-shaped horn / antenna x1
+|Add the black L-shaped horn element to its clip, facing right.
+Heading3|Step 136  (global 140)
+|Parts: (sub-assembly attach)
+|Attach the part to the rightmost top-facing bar left of the engine cover, centered front-back, upper clip facing right.
+Heading3|Step 137  (global 141)
+|Parts: Black plate 1x4 x1
+|Begin pre-building the FRONT WING off-model. Place a black 1x4 plate horizontal as the spine.
+Heading3|Step 138  (global 142)
+|Parts: Dark Blue plate 1x1 x1; Black brick 1x2 with axle hole x1
+|Place a black 1x2 brick-with-axle-hole on the 2 rightmost columns of the spine; place a dark-blue 1x1 plate to its left.
+Heading3|Step 139  (global 143)
+|Parts: Black plate 2x3 with round side and pinhole x1
+|Hook the pinhole of the black 2x3 round-side plate onto the left end so 2 columns overhang left, round side facing right.
+Heading3|Step 140  (global 144)
+|Parts: Black corner plate 3x3 / L-plate x1; Black corner plate 3x3 / L-plate x1
+|From BELOW: place two black 3x3 L-shaped plates under the front/back rows of the 2 leftmost columns, corners facing inboard-right, 2 rows exposed outward, 1 column exposed left.
+Heading3|Step 141  (global 145)
+|Parts: Black jumper plate 1x2 with round side x1; Black wedge plate 2x2 (left) x1; Black wedge plate 2x2 (right) x1
+|Place a black 1x2 round-side jumper vertical on the leftmost column (round side left); place black 2x2 wedge plates on the front and back 2 rows, angled sides overhanging right, short ends inboard.
+Heading3|Step 142  (global 146)
+|Parts: Black jumper plate 1x2 with round side x1; Black jumper plate 1x2 x1
+|Place a black 1x2 round-side jumper vertical on the rightmost column (centered, round side left) and a black 1x2 jumper on the 3rd column from the right (centered).
+Heading3|Step 143  (global 147)
+|Parts: Black jumper plate 1x2 with round side x1; Black jumper plate 1x2 x1; Yellow slope tile 1x1 (cheese) x1
+|Place the yellow 1x1 slope tile (printed NRC) on the leftmost column sloping left; a black round-side jumper to its right (round side left); a black 1x2 jumper to the right of that (centered).
+Heading3|Step 144  (global 148)
+|Parts: Yellow sloped curved brick 1x6 printed (VISA/RedBull/Zoom/Mobil) x1; Black sloped curved tile 1x2 x1; Black sloped curved tile 1x2 x1
+|Place the printed dark-blue-and-yellow 1x6 sloped-curved brick on the 6 rightmost columns (centered, sloping left); place two black 1x2 sloped-curved tiles on the 2nd rows from front/back, sloping and overhanging left.
+Heading3|Step 145  (global 149)
+|Parts: Black wedge plate 2x3 (left) x1; Black wedge plate 2x3 (right) x1
+|From BELOW: place two black 2x3 wedge plates under the overhangs, angled sides inboard, 1 stud exposed outward.
+Heading3|Step 146  (global 150)
+|Parts: Black angled sloped curved tile 2x2 x1; Black angled sloped curved tile 2x2 x1
+|Place two black 2x2 angled sloped-curved tiles on the front and back rows, sloping left, short ends overhanging outward (the wing tips).
+Heading3|Step 147  (global 151)
+|Parts: Black bracket 1x2 with 2 upright side studs x1
+|Begin the FRONT wing-endplate: place a black 1x2 plate with 2 upright side studs (side studs front); add a red 1x1 round plate on its right column.
+Heading3|Step 148  (global 152)
+|Parts: Red round plate 1x1 x1
+|Place the black 1x1 printed tile (red bull with wings) upright on the right front-facing side stud.
+Heading3|Step 149  (global 153)
+|Parts: Black tile 1x1 (printed) x1; Black corner tile 2x2 with cutoff x1
+|Place the black 2x2 cutoff-corner tile upright on the side stud (cutoff top-left, 1 row overhanging top). Attach the endplate under the front wing-tip overhang, upright tiles facing front.
+Heading3|Step 150  (global 154)
+|Parts: (sub-assembly attach)
+|Attach the front endplate under the front wing-tip overhang (as built).
+Heading3|Step 151  (global 155)
+|Parts: Black bracket 1x2 with 2 upright side studs x1
+|View RightFront — tail on the LEFT. Begin the BACK endplate (mirror): black 1x2 plate with 2 upright side studs; red 1x1 round plate on its left column.
+Heading3|Step 152  (global 156)
+|Parts: Red round plate 1x1 x1
+|Place the printed red-bull tile upright on the left side stud.
+Heading3|Step 153  (global 157)
+|Parts: Black tile 1x1 (printed) x1; Black corner tile 2x2 with cutoff x1
+|Place the black 2x2 cutoff-corner tile upright (cutoff top-right), rotate the part 180°, and attach under the back wing-tip overhang, tiles facing back.
+Heading3|Step 154  (global 158)
+|Parts: (sub-assembly attach)
+|Attach the back endplate under the back wing-tip overhang.
+Heading3|Step 155  (global 159)
+|Parts: Black tile 1x2 with cutoff corner x1; Black tile 1x2 with cutoff corner x1
+|Place two black 1x2 cutoff-corner tiles vertical on the front/back rows right of the wing tips, cutoffs inboard-right.
+Heading3|Step 156  (global 160)
+|Parts: (sub-assembly attach)
+|Attach the FRONT WING to the head of the car: slot its rightmost axle hole between the thin lift-arms at the LEFT end of the main build (the axle will be pushed through in the suspension step).
+Heading3|Step 157  (global 161)
+|Parts: Black suspension block with 2 axle holes x1
+|Begin the BACK suspension block: place the black suspension block (2 axle holes) with its curved part at the back-top, axle holes running front-back.
+Heading3|Step 158  (global 162)
+|Parts: Red technic axle 4L x1
+|Insert the red 4L axle into its axle hole (the pin-axle is added later).
+Heading3|Step 159  (global 163)
+|Parts: (sub-assembly attach)
+|Attach: insert the 4L axle into the leftmost axle hole of the thin lift-arm so it does NOT pass through; then push the axle forward through the front wing's axle hole so it sticks out the front.
+Heading3|Step 160  (global 164)
+|Parts: Black suspension block with 2 axle holes x1
+|Place the FRONT suspension block onto the protruding front axle, curved side facing front.
+Heading3|Step 161  (global 165)
+|Parts: Tan technic pin-axle 2L (tan) x1; Tan technic pin-axle 2L (tan) x1
+|Insert the two tan 2L pin-axles: one into the back block's axle hole (pin backward), one into the front block's (pin forward). These are the wheel pins.
+Heading3|Step 162  (global 166)
+|Parts: Black plate 1x2 x1
+|Begin the FRONT nose flap: place a black 1x2 plate horizontal.
+Heading3|Step 163  (global 167)
+|Parts: Black tile 1x1 (printed) x1; Black angled sloped curved tile 1x2 (left) x1
+|Place a black 1x1 tile on its right column, then a black 1x2 angled sloped-curved tile to the left, sloping and overhanging left, angled part front-left.
+Heading3|Step 164  (global 168)
+|Parts: (sub-assembly attach)
+|Attach the flap upright on the front-facing side stud right of the head's front pin, sloping/overhanging left.
+Heading3|Step 165  (global 169)
+|Parts: Black plate 1x2 x1
+|View RightFront — tail on the LEFT. Begin the BACK nose flap (mirror): black 1x2 plate horizontal.
+Heading3|Step 166  (global 170)
+|Parts: Black tile 1x1 (printed) x1; Black angled sloped curved tile 1x2 (right) x1
+|Black 1x1 tile on its left column; black 1x2 angled sloped-curved tile to the right, sloping/overhanging right, angled part front-right.
+Heading3|Step 167  (global 171)
+|Parts: (sub-assembly attach)
+|Attach it upright on the back-facing side stud right of the head's back pin, sloping/overhanging left (as mounted).
+Heading3|Step 168  (global 172)
+|Parts: Black tire thin (printed red) x1
+|Front wheels, first assembly: press a black 2x2 dish (red outline) into a black THINNER tire (red lettering).
+Heading3|Step 169  (global 173)
+|Parts: Black dish 2x2 (printed) x1
+|Second front-wheel assembly: identical dish + thinner tire.
+Heading3|Step 170  (global 174)
+|Parts: Black tire thin (printed red) x1
+|View RightFront — tail on the LEFT. (Front wheels continued on the other side.)
+Heading3|Step 171  (global 175)
+|Parts: Black dish 2x2 (printed) x1
+|(Second side's dish+tire assembly ready.)
+Heading3|Step 172  (global 176-177)
+|Parts: (sub-assembly attach)
+|Mount BOTH front wheels upright onto the head's front and back pins (the leftmost pins), dishes facing outward.
+Heading3|Step 173  (global 178)
+|Parts: Red round plate 1x1 x1
+|Rear wheels: place a black 2x2 dish (red outline) on a red 1x1 round plate.
+Heading3|Step 174  (global 179)
+|Parts: Black dish 2x2 (printed) x1
+|Press that into a black THICKER tire (Pirelli lettering).
+Heading3|Step 175  (global 180)
+|Parts: Black tire thick (printed Pirelli) x1
+|(First rear wheel complete.)
+Heading3|Step 176  (global 181)
+|Parts: Red round plate 1x1 x1
+|View RightRear — tail on the LEFT. Build the second rear wheel: dish on red round plate.
+Heading3|Step 177  (global 182)
+|Parts: Black dish 2x2 (printed) x1
+|Press into the second thicker tire.
+Heading3|Step 178  (global 183)
+|Parts: Black tire thick (printed Pirelli) x1
+|(Second rear wheel complete.)
+Heading3|Step 179  (global 184-185)
+|Parts: (sub-assembly attach)
+|Mount BOTH rear wheels upright onto the tail's front and back pins (the rightmost pins), dishes facing outward. The car is complete!
+|

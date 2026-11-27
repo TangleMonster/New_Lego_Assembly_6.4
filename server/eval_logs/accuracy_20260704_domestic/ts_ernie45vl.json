@@ -1,0 +1,703 @@
+{
+  "summary": {
+    "config": "ts_ernie45vl",
+    "model": "baidu/ernie-4.5-vl-424b-a47b",
+    "mode": "two_split",
+    "note": "Baidu VL → Qianfan",
+    "n_scored": 12,
+    "product_acc": 0.5,
+    "primary_acc": 0.0,
+    "id_recall": 0.667,
+    "id_acc": 0.333,
+    "rot_acc": 0.5,
+    "shift_acc": 0.167,
+    "avg_latency": 14.43,
+    "per_case_product": {
+      "136_step2": 0.0,
+      "659_step3": 0.0,
+      "720_step4": 1.0,
+      "758_step5": 1.0,
+      "811_step6": 0.0,
+      "888_step16": 1.0
+    },
+    "errors": []
+  },
+  "rows": [
+    {
+      "config": "ts_ernie45vl",
+      "model": "baidu/ernie-4.5-vl-424b-a47b",
+      "mode": "two_split",
+      "case": "136_step2",
+      "rep": 0,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [
+          1
+        ],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": 7,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 0,
+            "wrong": [
+              30.0,
+              -20.0,
+              -85.9834
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 0,
+            "wrong": [
+              -30.0,
+              -20.0,
+              -85.9834
+            ]
+          }
+        ],
+        "latency_s": 15.06
+      },
+      "used": [
+        "_artifacts/splits/1781534136_virtual.jpg",
+        "_artifacts/splits/1781534136_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"horizontal\",\n      \"position\": \"back row\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"horizontal\",\n      \"position\": \"front row\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 0,\n      \"piece_name\": \"3710_Orange_1\",\n      \"correct_coord\": [50.0000, -19.9999, -85.9834],\n      \"wrong_coord\": [30.0, -20.0, -85.9834],\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3710_Orange_2\",\n      \"correct_coord\": [-50.0005, -20.0000, -85.9834],\n      \"wrong_coord\": [-30.0, -20.0, -85.9834],\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Both orange plates are shifted towards the center.\"],\n  \"required_actions\": [\"Adjust the orange plates to their correct positions as per the virtual target.\"],\n  \"confidence\": 7,\n  \"feedback\": \"Both orange plates are shifted towards the center. Check the positions against the virtual target and adjust accordingly.\"\n}"
+    },
+    {
+      "config": "ts_ernie45vl",
+      "model": "baidu/ernie-4.5-vl-424b-a47b",
+      "mode": "two_split",
+      "case": "136_step2",
+      "rep": 1,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [
+          1
+        ],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": 7,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 0,
+            "wrong": [
+              30.0,
+              -20.0,
+              -85.9834
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 0,
+            "wrong": [
+              -30.0,
+              -20.0,
+              -85.9834
+            ]
+          }
+        ],
+        "latency_s": 15.43
+      },
+      "used": [
+        "_artifacts/splits/1781534136_virtual.jpg",
+        "_artifacts/splits/1781534136_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"horizontal\",\n      \"position\": \"back row\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"horizontal\",\n      \"position\": \"front row\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 0,\n      \"piece_name\": \"3710_Orange_1\",\n      \"correct_coord\": [50.0000, -19.9999, -85.9834],\n      \"wrong_coord\": [30.0, -20.0, -85.9834],\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3710_Orange_2\",\n      \"correct_coord\": [-50.0005, -20.0000, -85.9834],\n      \"wrong_coord\": [-30.0, -20.0, -85.9834],\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Both orange plates are shifted towards the center.\"],\n  \"required_actions\": [\"Adjust the orange plates to their correct positions as per the virtual target.\"],\n  \"confidence\": 7,\n  \"feedback\": \"Both orange plates are shifted towards the center. Check the positions against the virtual target and adjust accordingly.\"\n}"
+    },
+    {
+      "config": "ts_ernie45vl",
+      "model": "baidu/ernie-4.5-vl-424b-a47b",
+      "mode": "two_split",
+      "case": "659_step3",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": 8,
+        "reported": [],
+        "latency_s": 10.76
+      },
+      "used": [
+        "_artifacts/splits/1781534659_virtual.jpg",
+        "_artifacts/splits/1781534659_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"vertical, disc facing right\",\n      \"position\": \"4th column from the left\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"vertical, slope facing left\",\n      \"position\": \"4th column from the right\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 8,\n  \"feedback\": \"Both pieces appear to be correctly placed in terms of orientation and position. Good job!\"\n}"
+    },
+    {
+      "config": "ts_ernie45vl",
+      "model": "baidu/ernie-4.5-vl-424b-a47b",
+      "mode": "two_split",
+      "case": "659_step3",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": false
+        },
+        "shift_detail": {
+          "0": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false
+        },
+        "product_pass": false,
+        "confidence": 8,
+        "reported": [],
+        "latency_s": 11.21
+      },
+      "used": [
+        "_artifacts/splits/1781534659_virtual.jpg",
+        "_artifacts/splits/1781534659_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"vertical, disc facing right\",\n      \"position\": \"4th column from the left\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"vertical, slope facing left\",\n      \"position\": \"4th column from the right\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 8,\n  \"feedback\": \"Both pieces appear to be correctly placed in terms of orientation and position. Good job!\"\n}"
+    },
+    {
+      "config": "ts_ernie45vl",
+      "model": "baidu/ernie-4.5-vl-424b-a47b",
+      "mode": "two_split",
+      "case": "720_step4",
+      "rep": 0,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": true,
+        "shift_ok": false,
+        "rot_detail": {
+          "1": true
+        },
+        "shift_detail": {
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [
+          0
+        ],
+        "fault_class_detail": {
+          "1": true
+        },
+        "product_pass": true,
+        "confidence": 7,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 0,
+            "wrong": [
+              20,
+              -80,
+              -94
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 0,
+            "wrong": [
+              40,
+              -120,
+              -94
+            ]
+          }
+        ],
+        "latency_s": 16.45
+      },
+      "used": [
+        "_artifacts/splits/1781534720_virtual.jpg",
+        "_artifacts/splits/1781534720_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"correct\",\n      \"position\": \"shifted\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"correct\",\n      \"position\": \"shifted\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 0,\n      \"piece_name\": \"3003_Orange\",\n      \"correct_coord\": [-0.0002, -80.0000, -93.9737],\n      \"wrong_coord\": [20, -80, -94],\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3660_Lime\",\n      \"correct_coord\": [-0.0002, -119.9735, -93.9737],\n      \"wrong_coord\": [40, -120, -94],\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Both pieces are shifted to the right.\"],\n  \"required_actions\": [\"Adjust the orange brick and lime slope to their correct positions as per the virtual target.\"],\n  \"confidence\": 7,\n  \"feedback\": \"Both pieces are shifted to the right. Check the alignment with the virtual target and adjust accordingly.\"\n}"
+    },
+    {
+      "config": "ts_ernie45vl",
+      "model": "baidu/ernie-4.5-vl-424b-a47b",
+      "mode": "two_split",
+      "case": "720_step4",
+      "rep": 1,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": true,
+        "shift_ok": false,
+        "rot_detail": {
+          "1": true
+        },
+        "shift_detail": {
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [
+          0
+        ],
+        "fault_class_detail": {
+          "1": true
+        },
+        "product_pass": true,
+        "confidence": 7,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 0,
+            "wrong": [
+              20,
+              -80,
+              -94
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 0,
+            "wrong": [
+              40,
+              -120,
+              -94
+            ]
+          }
+        ],
+        "latency_s": 16.11
+      },
+      "used": [
+        "_artifacts/splits/1781534720_virtual.jpg",
+        "_artifacts/splits/1781534720_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"correct\",\n      \"position\": \"shifted\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"correct\",\n      \"position\": \"shifted\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 0,\n      \"piece_name\": \"3003_Orange\",\n      \"correct_coord\": [-0.0002, -80.0000, -93.9737],\n      \"wrong_coord\": [20, -80, -94],\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3660_Lime\",\n      \"correct_coord\": [-0.0002, -119.9735, -93.9737],\n      \"wrong_coord\": [40, -120, -94],\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Both pieces are shifted to the right.\"],\n  \"required_actions\": [\"Adjust the orange brick and lime slope to their correct positions as per the virtual target.\"],\n  \"confidence\": 7,\n  \"feedback\": \"Both pieces are shifted to the right. Check the alignment with the virtual target and adjust accordingly.\"\n}"
+    },
+    {
+      "config": "ts_ernie45vl",
+      "model": "baidu/ernie-4.5-vl-424b-a47b",
+      "mode": "two_split",
+      "case": "758_step5",
+      "rep": 0,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": true,
+        "rot_ok": true,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": true,
+          "1": true
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": true,
+          "1": true
+        },
+        "product_pass": true,
+        "confidence": 7,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 0,
+            "wrong": [
+              -25,
+              -95,
+              -95
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 0,
+            "wrong": [
+              25,
+              -95,
+              -95
+            ]
+          }
+        ],
+        "latency_s": 17.07
+      },
+      "used": [
+        "_artifacts/splits/1781534758_virtual.jpg",
+        "_artifacts/splits/1781534758_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"horizontal\",\n      \"position\": \"rear\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0,\n      \"wrong_coord\": [-25, -95, -95] \n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"horizontal\",\n      \"position\": \"front\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0,\n      \"wrong_coord\": [25, -95, -95]\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 0,\n      \"piece_name\": \"3069a_Trans-Red_1\",\n      \"correct_coord\": [-30.0002, -100.0002, -99.9255],\n      \"wrong_coord\": [-25, -95, -95],\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3069a_Trans-Red_2\",\n      \"correct_coord\": [30.0000, -100.0001, -99.9255],\n      \"wrong_coord\": [25, -95, -95],\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Both Trans-Red tiles are shifted inward and slightly forward.\"],\n  \"required_actions\": [\"Adjust the Trans-Red tiles to match the correct positions as per the virtual target.\"],\n  \"confidence\": 7,\n  \"feedback\": \"Both tail light pieces are shifted. Check the alignment with the structure beneath to ensure correct placement.\"\n}"
+    },
+    {
+      "config": "ts_ernie45vl",
+      "model": "baidu/ernie-4.5-vl-424b-a47b",
+      "mode": "two_split",
+      "case": "758_step5",
+      "rep": 1,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": true,
+        "rot_ok": true,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": true,
+          "1": true
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": true,
+          "1": true
+        },
+        "product_pass": true,
+        "confidence": 6,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 0,
+            "wrong": [
+              -25,
+              -95,
+              -95
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 0,
+            "wrong": [
+              25,
+              -95,
+              -95
+            ]
+          }
+        ],
+        "latency_s": 15.87
+      },
+      "used": [
+        "_artifacts/splits/1781534758_virtual.jpg",
+        "_artifacts/splits/1781534758_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"horizontal\",\n      \"position\": \"rear\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0,\n      \"wrong_coord\": [-25, -95, -95] \n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"horizontal\",\n      \"position\": \"front\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0,\n      \"wrong_coord\": [25, -95, -95]\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 0,\n      \"piece_name\": \"3069a_Trans-Red_1\",\n      \"correct_coord\": [-30.0002, -100.0002, -99.9255],\n      \"wrong_coord\": [-25, -95, -95],\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3069a_Trans-Red_2\",\n      \"correct_coord\": [30.0000, -100.0001, -99.9255],\n      \"wrong_coord\": [25, -95, -95],\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Both Trans-Red tiles are shifted inward and slightly forward.\"],\n  \"required_actions\": [\"Adjust both Trans-Red tiles to match the correct positions as per the virtual target.\"],\n  \"confidence\": 6,\n  \"feedback\": \"Both tail light pieces are shifted. Ensure they are placed horizontally on the correct studs at the rear and front as per the instructions.\"\n}"
+    },
+    {
+      "config": "ts_ernie45vl",
+      "model": "baidu/ernie-4.5-vl-424b-a47b",
+      "mode": "two_split",
+      "case": "811_step6",
+      "rep": 0,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 8,
+        "reported": [],
+        "latency_s": 12.18
+      },
+      "used": [
+        "_artifacts/splits/1781534811_virtual.jpg",
+        "_artifacts/splits/1781534811_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"slope facing left in virtual target; in physical build, slope facing left\",\n      \"position\": \"to the left of the tail lights on a lower level in virtual target; in physical build, appears to be in similar position\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"slope facing left in virtual target; in physical build, slope facing left\",\n      \"position\": \"to the left of the tail lights on a lower level, back part in virtual target; in physical build, appears to be in similar position\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 8,\n  \"feedback\": \"Both lime slope pieces appear to be correctly placed with the right orientation and position. Good job!\"\n}"
+    },
+    {
+      "config": "ts_ernie45vl",
+      "model": "baidu/ernie-4.5-vl-424b-a47b",
+      "mode": "two_split",
+      "case": "811_step6",
+      "rep": 1,
+      "score": {
+        "rep_ids": [],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": false,
+        "rot_ok": false,
+        "shift_ok": true,
+        "rot_detail": {
+          "0": false,
+          "1": false
+        },
+        "shift_detail": {
+          "0": true,
+          "1": true
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": false,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": false,
+          "1": false
+        },
+        "product_pass": false,
+        "confidence": 8,
+        "reported": [],
+        "latency_s": 12.32
+      },
+      "used": [
+        "_artifacts/splits/1781534811_virtual.jpg",
+        "_artifacts/splits/1781534811_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"slope facing left in virtual target; in physical build, slope facing left\",\n      \"position\": \"to the left of the tail lights on a lower level in virtual target; in physical build, appears to be in similar position\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"slope facing left in virtual target; in physical build, slope facing left\",\n      \"position\": \"to the left of the tail lights on a lower level, back part in virtual target; in physical build, appears to be in similar position\",\n      \"verdict\": \"ok\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [],\n  \"required_actions\": [],\n  \"confidence\": 8,\n  \"feedback\": \"Both lime slope pieces appear to be correctly placed with the right orientation and position. Good job!\"\n}"
+    },
+    {
+      "config": "ts_ernie45vl",
+      "model": "baidu/ernie-4.5-vl-424b-a47b",
+      "mode": "two_split",
+      "case": "888_step16",
+      "rep": 0,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": true,
+        "rot_ok": true,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": true,
+          "1": true
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": true,
+          "1": true
+        },
+        "product_pass": true,
+        "confidence": 7,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 0,
+            "wrong": [
+              28.0,
+              20.0,
+              -94.0
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 0,
+            "wrong": [
+              -28.0,
+              20.0,
+              -94.0
+            ]
+          }
+        ],
+        "latency_s": 14.7
+      },
+      "used": [
+        "_artifacts/splits/1781534888_virtual.jpg",
+        "_artifacts/splits/1781534888_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"correct\",\n      \"position\": \"shifted\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"correct\",\n      \"position\": \"shifted\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 0,\n      \"piece_name\": \"3040_Lime_5\",\n      \"correct_coord\": [30.0000, 20.0274, -93.9737],\n      \"wrong_coord\": [28.0, 20.0, -94.0],\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3040_Lime_6\",\n      \"correct_coord\": [-30.0002, 20.0272, -93.9737],\n      \"wrong_coord\": [-28.0, 20.0, -94.0],\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Both Lime slopes are shifted slightly to the left.\"],\n  \"required_actions\": [\"Adjust the position of both Lime slopes to match the virtual target.\"],\n  \"confidence\": 7,\n  \"feedback\": \"Both Lime slopes are shifted slightly. Check the alignment with the reference and adjust accordingly.\"\n}"
+    },
+    {
+      "config": "ts_ernie45vl",
+      "model": "baidu/ernie-4.5-vl-424b-a47b",
+      "mode": "two_split",
+      "case": "888_step16",
+      "rep": 1,
+      "score": {
+        "rep_ids": [
+          0,
+          1
+        ],
+        "gt_ids": [
+          0,
+          1
+        ],
+        "id_set_ok": true,
+        "rot_ok": true,
+        "shift_ok": false,
+        "rot_detail": {
+          "0": true,
+          "1": true
+        },
+        "shift_detail": {
+          "0": false,
+          "1": false
+        },
+        "primary_pass": false,
+        "case_pass": false,
+        "id_recall": true,
+        "extra_ids": [],
+        "fault_class_detail": {
+          "0": true,
+          "1": true
+        },
+        "product_pass": true,
+        "confidence": 7,
+        "reported": [
+          {
+            "id": 0,
+            "rot": 0,
+            "wrong": [
+              28.0,
+              20.0,
+              -94.0
+            ]
+          },
+          {
+            "id": 1,
+            "rot": 0,
+            "wrong": [
+              -28.0,
+              20.0,
+              -94.0
+            ]
+          }
+        ],
+        "latency_s": 16.03
+      },
+      "used": [
+        "_artifacts/splits/1781534888_virtual.jpg",
+        "_artifacts/splits/1781534888_physical.jpg"
+      ],
+      "error": "",
+      "raw": "{\n  \"piece_checks\": [\n    {\n      \"id\": 0,\n      \"orientation\": \"correct\",\n      \"position\": \"shifted\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"id\": 1,\n      \"orientation\": \"correct\",\n      \"position\": \"shifted\",\n      \"verdict\": \"shifted\",\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"wrong_pieces\": [\n    {\n      \"piece_id\": 0,\n      \"piece_name\": \"3040_Lime_5\",\n      \"correct_coord\": [30.0000, 20.0274, -93.9737],\n      \"wrong_coord\": [28.0, 20.0, -94.0],\n      \"rotation_error_deg\": 0\n    },\n    {\n      \"piece_id\": 1,\n      \"piece_name\": \"3040_Lime_6\",\n      \"correct_coord\": [-30.0002, 20.0272, -93.9737],\n      \"wrong_coord\": [-28.0, 20.0, -94.0],\n      \"rotation_error_deg\": 0\n    }\n  ],\n  \"missing_pieces\": [],\n  \"incorrect_placements\": [\"Both Lime slopes are shifted slightly to the left.\"],\n  \"required_actions\": [\"Adjust the position of both Lime slopes to match the virtual target.\"],\n  \"confidence\": 7,\n  \"feedback\": \"Both Lime slopes are slightly shifted. Check the alignment with the reference image and adjust accordingly.\"\n}"
+    }
+  ]
+}

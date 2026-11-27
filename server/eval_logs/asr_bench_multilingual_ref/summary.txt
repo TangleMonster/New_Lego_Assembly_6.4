@@ -1,0 +1,12 @@
+ASR benchmark — pass=accuracy  device=cuda compute=float16 beam=5
+seed=1234  GSC=700  FSC=800  (20260702_191459)
+
+NOTE: GSC = isolated words -> read kwHit%/wordAcc% (WER/CER inflate on 1-word
+      clips when a model adds filler). FSC = phrases -> read WER%/CER%.
+
+model                ds       n    WER%    CER%  kwHit%  wordAcc%    p50ms    p95ms     RTF  err
+------------------------------------------------------------------------------------------------
+base                 fsc    800    5.03    2.58   84.50     83.50    162.7    196.0   0.067    0
+base                 gsc    700   19.71   15.81   85.00     84.14    137.7    168.0   0.148    0
+small                fsc    800    2.90    1.51   91.50     90.62    221.1    269.0   0.090    0
+small                gsc    700   19.43   17.42   87.43     87.14    186.0    217.5   0.220    0
