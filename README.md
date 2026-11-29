@@ -9,6 +9,12 @@ The thesis asks two questions:
 1. Does **animated demonstration alone** speed up assembly when the medium (MR) is held constant?
 2. Can current **VLMs reliably verify physical assembly states** from a photo of the build?
 
+## Demo
+
+[![Demo video: Immersive LEGO Co-Builder on Meta Quest 3](https://img.youtube.com/vi/M31ASue3g6Q/hqdefault.jpg)](https://youtu.be/M31ASue3g6Q)
+
+*Click the image to watch the demo on YouTube.*
+
 ---
 
 ## Results at a glance
